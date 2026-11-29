@@ -18,7 +18,7 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Perda auditiva no trabalho: direitos, pode ser demitido? | ~30 | 18/11/2026 (Reels: zumbido e perda de audição por barulho) |
 | Adicional noturno de motorista de caminhão (outras verbas) | ~15 | |
 | Metas abusivas, pressão, assédio moral | ~17 | |
-| Pulmão de pedra (silicose) | ~9 | |
+| Pulmão de pedra (silicose) | ~9 | sim (29/11) |
 | Burnout é acidente de trabalho? | ~4 | |
 | Me machuquei no trabalho: quem paga as despesas? | ~5 | 14/11/2026 |
 | Como provar doença ocupacional | ~4 | |
