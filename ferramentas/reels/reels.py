@@ -512,6 +512,9 @@ def tts(text, out, expected=None, voz=None):
         pt = PITCH.get(voz)
         if pt and abs(pt - 1) > 0.01: sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", f"rubberband=pitch={pt}:formant=preserved", out])
         else: shutil.copy(src, out)
+        tp = float(os.environ.get("REELS_VOZ_TEMPO", "1.0"))   # velocidade aplicada depois do cache (não refaz a voz); mantém o tom
+        if abs(tp - 1) > 0.005:
+            tmp = out + ".tempo.wav"; sh(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-af", f"atempo={tp}", tmp]); os.replace(tmp, out)
     if os.path.exists(cp): finish(cp); return
     global _cb, _cb_default
     import torch, soundfile as sf
@@ -537,7 +540,7 @@ def tts(text, out, expected=None, voz=None):
         fin = out + f".t{tent}.wav"
         sh(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
             "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-            f"atempo={os.environ.get('REELS_VOZ_TEMPO', '1.0')},highpass=f=70", "-ar", "22050", fin])
+            "highpass=f=70", "-ar", "22050", fin])
         os.remove(raw)
         sc, got = _check(fin, expected or text)
         print(f"  voz {voz} {os.path.basename(out)} tentativa {tent + 1}: {sc:.2f} | {got.strip()}", flush=True)
