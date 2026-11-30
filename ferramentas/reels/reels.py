@@ -542,7 +542,7 @@ def tts(text, out, expected=None, voz=None):
         sc, got = _check(fin, expected or text)
         print(f"  voz {voz} {os.path.basename(out)} tentativa {tent + 1}: {sc:.2f} | {got.strip()}", flush=True)
         if sc > best[0]: best = (sc, fin)
-        if sc >= 0.86: break
+        if sc >= float(os.environ.get('REELS_VOZ_MIN', '0.86')): break
     shutil.copy(best[1], cp); finish(cp)
     d = os.path.dirname(out) or "."
     for f in os.listdir(d):
