@@ -20,3 +20,12 @@ Posicionamentos: **Advantage+ desativado** (manual). Localização: Brasil / Min
 | Video 5 (desligado) | R$ 27,33 | 0 | — |
 
 Só os 4 ativos: R$ 69,01 / 8 conversas = **R$ 8,63 por conversa** (meta: R$ 13). Com os dois desligados no bolo: R$ 101,56 / 8 = R$ 12,70.
+
+## 30/11/2026 — Conteúdo editado com IA: o que o Meta rotula e o que perde alcance
+- O Meta **detecta automaticamente** anúncios criados ou editados com **ferramentas de IA de terceiros** por sinais do padrão da indústria (C2PA/IPTC) e aplica o rótulo "Informações de IA" dentro de "Sobre este anúncio". Fonte: about.fb.com, "Expanding GenAI Transparency for Meta's Ads Products". Impacto: médio.
+- Quando a edição significativa vem das **ferramentas de IA generativa do próprio Meta**, o rótulo aparece no menu de três pontos ou ao lado de "Patrocinado"; se o resultado inclui **pessoa fotorrealista gerada por IA**, o rótulo vai para o lado de "Patrocinado". Fonte: a mesma. Impacto: alto — é o que "Conteúdos multimédia flexíveis" e a miniatura "Gerada por IA" ativariam.
+- **A punição de alcance é para perfil com PESSOA gerada por IA sem rótulo**: o Instagram passou a exigir o rótulo "perfil gerado por IA" e torna o conteúdo **"não recomendável"** (sem alcance para quem não segue, sem monetização) para quem não rotula. Fonte: MediaPost, "Instagram Limits Reach For Creator Profiles Without 'AI-Generated' Label". Impacto: alto — **não se aplica a nós**: os vídeos são pessoas reais filmadas.
+- Ferramentas de edição que mexem em tamanho ou cor podem **embutir sinal de IA no arquivo**, e os sistemas do Meta leem esse sinal para decidir o rótulo. Fonte: Central de Ajuda do Meta, "Como identificar conteúdo de IA nos produtos Meta". Impacto: médio — por isso conferimos os metadados de cada arquivo.
+
+**Situação dos nossos vídeos (Video 9 e Video 10):** conferidos com ffprobe/grep, **sem metadados C2PA nem sinal de IA**; os anúncios estão **sem selo de IA**. A miniatura "Gerada por IA" que o Meta pré-selecionou foi substituída pela capa do titular, e "Conteúdos multimédia flexíveis" está desligado. Conclusão operacional: **a edição assistida (cortes, legendas, zoom, b-roll, capa) não rotula e não perde alcance**; o que rotularia seria rosto/voz sintéticos, fundo gerado, miniatura de IA do Meta ou as melhorias automáticas do Advantage+ criativo — todos desligados por regra do titular.
+Rotina a manter: conferir os metadados de cada vídeo antes de entregar e conferir o selo no anúncio depois de publicar.
