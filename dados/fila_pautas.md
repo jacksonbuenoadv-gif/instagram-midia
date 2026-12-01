@@ -25,7 +25,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-11-28 | ACIDENTE: "Contrato de experiência: tem estabilidade após acidente?" (publicado 28/11 pela reserva das 8h40, media 18110028878566899) | feito |
 | 2026-11-29 | DOENÇA: "Poeira no trabalho e falta de ar: pode ser silicose?" (publicado 29/11 pela reserva das 8h40, media 17947015203094043) | feito |
 | 2026-11-30 | ACIDENTE: "Acidente com máquina sem proteção: a empresa responde? (NR-12)" (publicado 30/11 pela reserva das 8h40, media 18037196456855593) | feito |
-| 2026-12-01 | ACIDENTE: "Morte no trabalho: quais direitos a família tem?" (pronto em posts/2026-12-01; falta publicar) | pronto |
+| 2026-12-01 | ACIDENTE: "Morte no trabalho: quais direitos a família tem?" (publicado 01/12 pela reserva das 8h40, media 18153161110559863) | feito |
 | 2026-12-02 | ACIDENTE: "Estabilidade após acidente: 5 perguntas e respostas" (pronto em posts/2026-12-02; falta publicar) | pronto |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
