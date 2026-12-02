@@ -1,0 +1,175 @@
+{
+ "tema": "Depressão, ansiedade e burnout por causa do trabalho podem ser doença do trabalho",
+ "estilo": "painel",
+ "voz": "dupla",
+ "legenda": "Depressão, ansiedade ou burnout por causa do trabalho dá direito? 🧠\n\nPode dar. Desde 2023, burnout, depressão e ansiedade estão na lista oficial de doenças relacionadas ao trabalho do Ministério da Saúde (Portaria GM/MS 1.999/2023). Não é automático: é preciso mostrar a ligação com o trabalho (Lei 8.213/91, art. 20). 😔\n\n⚠️ Sinais de alerta:\n😴 Insônia e cansaço que não passa\n💓 Crise de ansiedade antes de ir trabalhar\n😞 Tristeza e vontade de chorar todo dia\n\n✅ O trabalho não precisa ser a única causa: se ajudou a causar ou a piorar, também pode contar (art. 21, I).\n\nVocê pode ter direito a:\n➡️ CAT, como em qualquer doença do trabalho (art. 22)\n➡️ Estabilidade de 12 meses na volta, se ficar afastado pelo INSS por doença do trabalho (art. 118)\n➡️ Indenização, se a empresa teve culpa (Constituição, art. 7º, XXVIII)\n\n📝 Procure um médico, guarde atestados e receitas, e guarde mensagens e e-mails de cobrança.\n\n👉 Me chama no WhatsApp: o contato está no link da bio. Me conta o seu caso que eu te digo o que fazer.\n📲 Manda pra quem tá no limite no trabalho.\n\n🌐 jacksonbueno.adv.br\n👨‍⚖️ Dr. Jackson Bueno · Advogado de acidente de trabalho e doença ocupacional · OAB/MG 211.217\n\n#advogadodoencaocupacional #doencaocupacional #burnout #depressao #ansiedade #saudementalnotrabalho",
+ "beats": [
+  {
+   "kind": "hook",
+   "voz": "mulher",
+   "clip": "digitando_teclado_maos",
+   "clip_start": 1.0,
+   "pill": "SAÚDE MENTAL",
+   "pill_emoji": "🧠",
+   "line1": "DEPRESSÃO",
+   "line2": "NO TRABALHO?",
+   "key": "depressão",
+   "say": "Depressão, ansiedade ou burnout por causa do trabalho?"
+  },
+  {
+   "kind": "cover",
+   "voz": "homem",
+   "clip": "telemarketing_headset",
+   "clip_start": 1.0,
+   "pill": "BURNOUT E ANSIEDADE",
+   "pill_emoji": "🧠",
+   "pre": "Depressão e burnout podem ser",
+   "big1": "DOENÇA DO",
+   "big2": "TRABALHO",
+   "key": "doença",
+   "badge": {
+    "photo": "fotos/jackson-retrato-terno.jpg",
+    "box": [
+     330,
+     80,
+     1030,
+     780
+    ]
+   },
+   "say": "Pois é: isso pode ser doença do trabalho, sim.",
+   "cap": null
+  },
+  {
+   "kind": "montage",
+   "voz": "mulher",
+   "say": "Metas impossíveis, cobrança e humilhação, até a saúde não aguentar mais.",
+   "segments": [
+    {
+     "clip": "costura_maos_maquina",
+     "clip_start": 1.0,
+     "text": "METAS IMPOSSÍVEIS"
+    },
+    {
+     "clip": "maos_massagem_dor",
+     "clip_start": 1.0,
+     "text": "COBRANÇA E HUMILHAÇÃO",
+     "key": "cobrança"
+    },
+    {
+     "clip": "medico_paciente_mascara",
+     "clip_start": 1.0,
+     "text": "ATÉ A SAÚDE NÃO AGUENTAR",
+     "key": "saúde"
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "voz": "homem",
+   "header": "SINAIS DE ALERTA",
+   "n": 1,
+   "total": 3,
+   "emoji": "😴",
+   "title": "INSÔNIA",
+   "sub": "e cansaço que não passa",
+   "say": "Insônia, e um cansaço que não passa nunca."
+  },
+  {
+   "kind": "card",
+   "voz": "mulher",
+   "header": "SINAIS DE ALERTA",
+   "n": 2,
+   "total": 3,
+   "emoji": "💓",
+   "title": "CRISE DE ANSIEDADE",
+   "sub": "só de pensar no serviço",
+   "say": "Coração disparado só de pensar no trabalho."
+  },
+  {
+   "kind": "card",
+   "voz": "homem",
+   "header": "SINAIS DE ALERTA",
+   "n": 3,
+   "total": 3,
+   "emoji": "😞",
+   "title": "TRISTEZA",
+   "sub": "e vontade de chorar todo dia",
+   "say": "E uma tristeza, uma vontade de chorar todo dia."
+  },
+  {
+   "kind": "statement",
+   "voz": "mulher",
+   "badge": "ESTÁ NA LISTA OFICIAL",
+   "badge_emoji": "📋",
+   "lines": [
+    "DEPRESSÃO, ANSIEDADE",
+    "E ESGOTAMENTO"
+   ],
+   "highlight": "BURNOUT",
+   "highlight_key": "burnout",
+   "follow1": "Estão na lista de doenças",
+   "follow2": "ligadas ao trabalho.",
+   "follow_key": "lista",
+   "source": "Portaria GM/MS 1.999/2023",
+   "say": "Olha só: depressão, ansiedade e burnout já estão na lista oficial de doenças ligadas ao trabalho, do Ministério da Saúde."
+  },
+  {
+   "kind": "list",
+   "voz": "homem",
+   "title1": "ADOECEU NO TRABALHO?",
+   "title2": "PODE TER DIREITO A:",
+   "items": [
+    {
+     "tok": "CAT",
+     "label": "Registro da doença",
+     "key": "CAT"
+    },
+    {
+     "tok": "12",
+     "label": "Meses de estabilidade",
+     "key": "estabilidade"
+    },
+    {
+     "tok": "R$",
+     "label": "Indenização",
+     "key": "indenização"
+    }
+   ],
+   "say": "Aí você pode ter direito à CAT, à estabilidade de 12 meses, se ficar afastado pelo INSS por doença do trabalho, e à indenização, se a empresa teve culpa."
+  },
+  {
+   "kind": "check",
+   "voz": "mulher",
+   "kicker": "ADOECEU NO TRABALHO?",
+   "title": "O QUE FAZER",
+   "items": [
+    {
+     "label": "Procure um médico",
+     "key": "médico"
+    },
+    {
+     "label": "Guarde atestados e receitas",
+     "key": "atestados"
+    },
+    {
+     "label": "Guarde as mensagens",
+     "key": "mensagens"
+    }
+   ],
+   "say": "Então faz assim: procure um médico, guarde os atestados e as receitas, e guarde as mensagens de cobrança."
+  },
+  {
+   "kind": "cta",
+   "voz": "homem",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "question": "Quer entender o seu caso?",
+   "site": "WhatsApp: contato na bio",
+   "button": "Envie pra quem tá no limite",
+   "button_emoji": "🧠",
+   "key_site": "WhatsApp",
+   "key_button": "manda",
+   "say": "Quer entender o seu caso? Fala com um advogado de doença ocupacional. Me chama no WhatsApp, o contato tá na bio. E manda este vídeo pra quem tá no limite no trabalho.",
+   "cap": null
+  }
+ ]
+}
