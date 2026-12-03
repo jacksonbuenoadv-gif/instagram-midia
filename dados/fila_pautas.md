@@ -27,6 +27,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-11-30 | ACIDENTE: "Acidente com máquina sem proteção: a empresa responde? (NR-12)" (publicado 30/11 pela reserva das 8h40, media 18037196456855593) | feito |
 | 2026-12-01 | ACIDENTE: "Morte no trabalho: quais direitos a família tem?" (publicado 01/12 pela reserva das 8h40, media 18153161110559863) | feito |
 | 2026-12-02 | ACIDENTE: "Estabilidade após acidente: 5 perguntas e respostas" (pronto em posts/2026-12-02; publicado em 02/12) | feito |
+| 2026-12-03 | DOENÇA: "Perdi audição no trabalho: posso ser demitido?" (publicado 03/12 pela reserva das 8h40, media 18401690662162635) | feito |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
