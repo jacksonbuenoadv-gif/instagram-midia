@@ -21,3 +21,7 @@ Estado no momento da pausa: 5 dias no ar (25 a 29/11), R$ 282,00 gastos, 23 conv
 Pausa de 2 a 3 dias fica abaixo do limite de 7 dias que reinicia a aprendizagem; o conjunto estava como "Ativa", sem selo de aprendizagem. A pausa anterior (18 a 25/11, 7 dias) não degradou o resultado: R$ 12,70 antes, R$ 12,26 depois.
 Pendente: ligar o Advantage+ de posicionamentos. Estava marcado para 1º/12, fica para depois do retorno, para não juntar duas variáveis.
 Correção registrada: a sugestão de pausar o Video 04 foi retirada. Em 30 dias ele está em R$ 9,60 por conversa com 16 conversas — o mais barato da conta com volume real. Os R$ 17,79 citados vinham de 3 conversas em 5 dias (amostra pequena demais).
+| 03/12/2026 05:35 | campanha [MSG] - Acidentes de Trabalho, id 120250674699460049 | **REATIVADA** (status "Ativa") | Claude, a pedido expresso do titular ("Volte com a campanha para o ar") | fim da pausa de 30/11 (3 dias; abaixo do limite de 7 dias que reinicia aprendizagem) |
+
+Conferência: os 4 anúncios (Video 10, Video 9, Vídeo 1, Video 04) estão "Ativa", sem reprovação; 8, Video 6, Video 5, 7 e Vídeo 02 seguem desligados; campanha [MSG] - Doenças Ocupacionais segue desativada. Orçamento R$ 35/dia, posicionamento manual (sem mudança).
+Pendente: ligar o Advantage+ de posicionamentos (aguardando o "sim" do titular, depois de 2 a 3 dias rodando no formato atual). Responder o WhatsApp no mesmo dia; testar o anúncio no próprio Instagram.
