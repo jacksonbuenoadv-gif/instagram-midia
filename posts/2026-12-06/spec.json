@@ -1,0 +1,130 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {
+   "type": "cover",
+   "style": "split",
+   "photo": "fotos/jackson-gravata-mao-no-peito_vertical.jpg",
+   "filter": "pb",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Sou terceirizado e me acidentei: *quem responde?*",
+   "sub": "Seus direitos e o dever de cada empresa."
+  },
+  {
+   "type": "big",
+   "kicker": "RESPOSTA CURTA: SIM",
+   "big": "SIM",
+   "big_label": "é acidente de trabalho",
+   "paragraphs": [
+    "O **terceirizado** é empregado da empresa prestadora e, em regra, tem os mesmos direitos: **CAT, benefício do INSS e estabilidade**.",
+    "A empresa **contratante** também pode responder, dependendo do caso."
+   ],
+   "src": "Lei 8.213/91, arts. 19 e 118"
+  },
+  {
+   "type": "cards",
+   "title": "Quem tem *qual dever?*",
+   "cards": [
+    {
+     "code": "Empresa",
+     "tag": "PRESTADORA (EMPREGA VOCÊ)",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Emitir a CAT"
+      },
+      {
+       "y": true,
+       "text": "EPI e treinamento"
+      },
+      {
+       "y": true,
+       "text": "Exames de saúde"
+      }
+     ]
+    },
+    {
+     "code": "Cliente",
+     "tag": "CONTRATANTE (TOMADORA)",
+     "ok": false,
+     "items": [
+      {
+       "y": true,
+       "text": "Segurança no local"
+      },
+      {
+       "y": true,
+       "text": "Se o serviço é lá dentro"
+      },
+      {
+       "y": true,
+       "text": "Pode ser chamada ao processo"
+      }
+     ]
+    }
+   ],
+   "tip": "Contratante: Lei 6.019/74, art. 5º-A, §3º"
+  },
+  {
+   "type": "text",
+   "kicker": "E A INDENIZAÇÃO?",
+   "title": "Quem *paga?*",
+   "paragraphs": [
+    "A indenização da empresa depende de **dano, ligação com o trabalho e culpa**.",
+    "Em regra, a contratante pode responder de forma **subsidiária**: se a prestadora não pagar. Em alguns casos, a Justiça entende que é de forma **solidária**. Depende das provas."
+   ],
+   "src": "CF, art. 7º, XXVIII; TST, Súmula 331, IV"
+  },
+  {
+   "type": "list",
+   "kicker": "DIREITOS POSSÍVEIS",
+   "title": "O que *pode* ser pedido",
+   "items": [
+    {
+     "b": "Benefício do INSS",
+     "span": "auxílio por incapacidade acidentário (B91), se afastado por mais de 15 dias."
+    },
+    {
+     "b": "Estabilidade de 12 meses",
+     "span": "depois da alta do benefício, se os requisitos forem cumpridos."
+    },
+    {
+     "b": "Indenização",
+     "span": "danos morais, materiais ou estéticos, conforme as provas."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 18, 59 e 118"
+  },
+  {
+   "type": "checklist",
+   "kicker": "O QUE FAZER",
+   "title": "Junte as provas *desde o início*",
+   "items": [
+    {
+     "t": "Exija a CAT",
+     "small": "se a empresa não emitir, você mesmo pode"
+    },
+    {
+     "t": "Guarde atestados, laudos e fotos",
+     "small": "do local e da máquina"
+    },
+    {
+     "t": "Anote quem dava as ordens e onde",
+     "small": "nomes de colegas que viram"
+    },
+    {
+     "t": "Atenção ao prazo",
+     "small": "em regra, até 2 anos após o fim do contrato"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Acidente trabalhando como terceirizado? *Entenda seu caso.*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para quem precisa"
+  }
+ ]
+}
