@@ -86,3 +86,14 @@ Agendados em 26/11/2026 (25/11 a 27/11 08:30 já tinham passado ou estavam ocupa
 | 04/12 | 08:30 | carrossel posts/2026-11-30 |
 
 Agendados em 30/11/2026 (28/11 a 30/11 08:30 e 29/11 17:00 já tinham passado ou estavam ocupados; usados os próximos dias livres). Conferido no TikTok Studio: todos com legenda.
+
+| Data | Hora | Conteúdo |
+|---|---|---|
+| 07/12 | 17:00 | Reels reels/2026-12-02 (selo IA) |
+| 08/12 | 08:30 | carrossel posts/2026-12-01 |
+| 09/12 | 08:30 | carrossel posts/2026-12-02 |
+| 10/12 | 08:30 | carrossel posts/2026-12-03 |
+| 11/12 | 08:30 | carrossel posts/2026-12-06 |
+| 12/12 | 08:30 | carrossel posts/2026-12-07 |
+
+Agendados em 07/12/2026 (horários originais de 02/12 a 07/12 já tinham passado ou estavam ocupados; usados os próximos dias livres). Conferido no TikTok Studio: todos com legenda.
