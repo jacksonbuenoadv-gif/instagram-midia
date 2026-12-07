@@ -29,7 +29,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-12-02 | ACIDENTE: "Estabilidade após acidente: 5 perguntas e respostas" (pronto em posts/2026-12-02; publicado em 02/12) | feito |
 | 2026-12-03 | DOENÇA: "Perdi audição no trabalho: posso ser demitido?" (publicado 03/12 pela reserva das 8h40, media 18401690662162635) | feito |
 | 2026-12-06 | ACIDENTE: "Sou terceirizado e me acidentei: quem responde?" (publicado 06/12 pela reserva das 8h40, media 18126749981284221; sem posts nos dias 04 e 05/12) | feito |
-| 2026-12-07 | DOENÇA: "Dor no ombro por causa do trabalho dá direito?" (bursite/tendinite, CID M75; carrossel, reserva das 8h40) | em andamento |
+| 2026-12-07 | DOENÇA: "Dor no ombro por causa do trabalho dá direito?" (publicado 07/12 pela reserva das 8h40, media 17913849153590533) | feito |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
