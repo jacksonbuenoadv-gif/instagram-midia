@@ -12,7 +12,7 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Advogado de acidente de trabalho (busca por serviço) | ~120 | |
 | Pensão alimentícia: FGTS e rescisão (outras verbas) | ~30 | |
 | Valor de indenização por acidente/doença do trabalho (tabela, sequela, tendinite) | ~40 | 25/11/2026 (tipos de indenização, sem valores) |
-| Bursite é doença ocupacional? / dor no ombro, carregar peso no ombro | ~30 | |
+| Bursite é doença ocupacional? / dor no ombro, carregar peso no ombro | ~30 | 07/12/2026 (carrossel: dor no ombro por causa do trabalho) |
 | Indenização por LER (lesão por esforço repetitivo) | ~25 | 18/11/2026 (LER/DORT: dor e formigamento na mão) |
 | Hérnia de disco: é doença ocupacional? ganhar causa? pode dirigir? | ~35 | |
 | Perda auditiva no trabalho: direitos, pode ser demitido? | ~30 | 18/11/2026 (Reels: zumbido e perda de audição por barulho); 03/12/2026 (carrossel: pode ser demitido?) |

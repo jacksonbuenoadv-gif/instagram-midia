@@ -1,0 +1,16 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "gold", "kicker": "DOENÇA OCUPACIONAL", "title": "Dor no ombro por causa do trabalho: *dá direito?*", "sub": "Bursite, tendinite e lesão no ombro."},
+  {"type": "big", "kicker": "RESPOSTA CURTA: PODE SER", "big": "PODE", "big_label": "ser doença do trabalho", "paragraphs": ["Dor no ombro **causada ou agravada pelo trabalho** pode ser doença ocupacional, mesmo que o trabalho não seja a única causa.", "Depende do diagnóstico, da ligação com a sua função e das provas."], "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "O QUE COSTUMA PESAR", "title": "Quando o trabalho *machuca o ombro?*", "items": [{"b": "Gestos repetitivos", "span": "levantar os braços, empurrar, puxar, pintar, carregar peso."}, {"b": "Postura forçada", "span": "braço acima da altura do ombro por muito tempo."}, {"b": "Ritmo penoso e vibração", "span": "metas apertadas, sem pausas, ou ferramentas que vibram."}], "src": "Decreto 3.048/99, Anexo II, Lista B (lesões do ombro, M75)"},
+  {"type": "cards", "title": "Faz diferença *ter ligação?*", "cards": [
+    {"code": "Com ligação", "tag": "RECONHECIDA COMO DO TRABALHO", "ok": true, "items": [{"y": true, "text": "CAT e benefício acidentário (B91)"}, {"y": true, "text": "Estabilidade de 12 meses, em regra"}, {"y": true, "text": "Pode haver indenização da empresa"}]},
+    {"code": "Sem ligação", "tag": "NÃO RECONHECIDA", "ok": false, "items": [{"y": true, "text": "Benefício comum do INSS (B31)"}, {"y": false, "text": "Em regra, sem estabilidade"}, {"y": false, "text": "Sem indenização por doença do trabalho"}]}
+   ], "tip": "Quem diz em qual caso você está é a perícia, com base nas provas."},
+  {"type": "text", "kicker": "COMO PROVAR", "title": "Laudo e *CAT* ajudam", "paragraphs": ["Peça ao médico para **descrever as suas tarefas** e dizer se o trabalho pode ter causado ou piorado a lesão.", "A empresa deve emitir a **CAT**. Se não emitir, você mesmo pode registrar."], "src": "Lei 8.213/91, art. 22"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Cuide da saúde e *das provas*", "items": [{"t": "Procure um médico", "small": "e conte como é o seu trabalho"}, {"t": "Guarde exames e atestados", "small": "ultrassom, ressonância, laudos"}, {"t": "Registre a CAT", "small": "se a empresa não emitir"}, {"t": "Anote tarefas, peso e horários", "small": "e os nomes de colegas que viram"}]},
+  {"type": "cta", "title": "Dor no ombro *por causa do trabalho?*", "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.", "button": "Envie para quem precisa"}
+ ]
+}
