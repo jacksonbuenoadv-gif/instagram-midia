@@ -1,0 +1,16 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-gravata-recostado.jpg", "filter": "", "kicker": "ACIDENTE DE TRABALHO", "title": "Me acidentei sem EPI: *perco meus direitos?*", "sub": "Luva, bota, capacete, óculos, cinto de segurança."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "NÃO", "big_label": "perde, em regra", "paragraphs": ["Acidente sem EPI **continua sendo acidente de trabalho**. Os direitos do INSS não dependem de quem teve culpa.", "A falta do EPI pode pesar **só na indenização**, e depende do caso."], "src": "Lei 8.213/91, arts. 19 e 118"},
+  {"type": "list", "kicker": "DEVER DA EMPRESA", "title": "O EPI é *obrigação da empresa*", "items": [{"b": "Fornecer de graça", "span": "o EPI certo para o risco e em bom estado."}, {"b": "Treinar e orientar", "span": "explicar como usar e quando trocar."}, {"b": "Fiscalizar o uso", "span": "não basta entregar: tem que cobrar o uso."}], "src": "CLT, arts. 157 e 166 · NR-6 · TST, Súmula 289"},
+  {"type": "cards", "title": "O que *muda* sem EPI?", "cards": [
+    {"code": "INSS", "tag": "BENEFÍCIO E ESTABILIDADE", "ok": true, "items": [{"y": true, "text": "CAT e benefício acidentário (B91)"}, {"y": true, "text": "Estabilidade de 12 meses, em regra"}, {"y": true, "text": "Auxílio-acidente, se ficar sequela"}]},
+    {"code": "Empresa", "tag": "INDENIZAÇÃO", "ok": false, "items": [{"y": true, "text": "Não deu EPI: a culpa pesa contra ela"}, {"y": false, "text": "Culpa dividida pode reduzir o valor"}, {"y": false, "text": "Culpa só sua pode afastar"}]}
+   ], "tip": "Quem decide a culpa é o juiz, com base nas provas do caso."},
+  {"type": "options", "title": "Por que *não usou?*", "intro": "O motivo faz diferença:", "options": [{"b": "Não recebeu", "span": "EPI não entregue, gasto, quebrado ou do tamanho errado: a falha é da empresa."}, {"b": "Se recusou", "span": "Recusar sem motivo o EPI fornecido é falta do empregado."}], "warn": "Recusa sem motivo pode gerar punição e até justa causa (CLT, art. 158)."},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Guarde as *provas*", "items": [{"t": "Fotos do local e do EPI", "small": "ou da falta dele"}, {"t": "Ficha de entrega de EPI", "small": "peça uma cópia à empresa"}, {"t": "CAT, atestados e exames", "small": "se a empresa não emitir a CAT, você pode registrar"}, {"t": "Nomes de colegas que viram", "small": "e mensagens sobre o EPI"}]},
+  {"type": "cta", "title": "Se acidentou *sem EPI?*", "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.", "button": "Envie para quem precisa"}
+ ]
+}
