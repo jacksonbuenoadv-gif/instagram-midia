@@ -1,0 +1,16 @@
+# Narração Google (Fola = mulher, Daro = homem) para o Reels de 15/11/2026 (acidente de trajeto)
+# Uma fala por cena (bNN). Gerar cada fala no AI Studio com a voz indicada e salvar como bNN.wav; depois:
+#   REELS_AUDIO_DIR=<pasta com os bNN.wav> python3 ferramentas/reels/reels.py reels/2026-11-15/spec.json <saida>
+# Siglas por extenso: CAT 'Cate', INSS 'I N S S', B91 'bê noventa e um'.
+
+b00 [Fola] Sofreu um acidente no caminho do trabalho?
+b01 [Daro] Pois é: isso pode ser acidente de trabalho, sim.
+b02 [Fola] Indo de casa pro trabalho, ou voltando pra casa. De moto, de carro, de ônibus, ou até a pé.
+b03 [Fola] Queda de moto no caminho de todo dia.
+b04 [Daro] Batida de carro, na ida ou na volta.
+b05 [Daro] Ser atropelado, a caminho do ponto de ônibus.
+b06 [Fola] E até queda dentro do ônibus, numa freada forte.
+b07 [Daro] E olha só: pra lei, o caminho também conta como acidente de trabalho. Mesmo se a moto ou o carro forem seus.
+b08 [Daro] Se você ficar afastado mais de 15 dias, pode ter direito ao benefício acidentário do I N S S, a 12 meses de estabilidade quando voltar e, se ficar sequela, ao auxílio-acidente.
+b09 [Fola] Então faz assim: peça a Cate. Se a empresa não fizer, você mesmo pode registrar. Guarde o boletim de ocorrência e os atestados, e anote o horário e o trajeto.
+b10 [Daro] Quer entender o seu caso? Me chama no WhatsApp, o contato tá na bio. E manda este vídeo pra quem vai trabalhar de moto.
