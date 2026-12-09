@@ -5,6 +5,8 @@
 Dois Reels por semana (quarta e sábado), publicado às **12h (horário de Brasília)**, e um **story às 18h** do mesmo dia avisando do Reels.
 Português do Brasil, linguagem simples, sem juridiquês. O titular revisa depois e avisa se algo precisar mudar.
 
+> **Série (09/12/2026):** a cada 3 Reels tradicionais, o próximo é um episódio da série "Casos do Dr. Jackson" (veja `reels/serie/README.md`). Episódios da série não entram na alternância painel/história abaixo.
+
 ## Dois formatos de Reels, alternados (pedido do titular, 26/11/2026)
 Os Reels de quarta e sábado alternam entre dois formatos. Tudo o que vale para os dois (publicar às 12h, legenda, primeiro comentário,
 regra dos 90 dias para os clipes, verdade jurídica, `VISIBILIDADE.md`) continua igual.
