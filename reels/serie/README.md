@@ -3,6 +3,9 @@
 Pedido do titular em 09/12/2026. Regra de programação dos Reels (quarta e sábado, 12h):
 **a cada 3 Reels tradicionais (painel/história), o próximo é um episódio da série.** O EP01 foi o primeiro e entra em 09/12/2026.
 
+## Vozes intercaladas
+Episódios ímpares: voz feminina **Fola**; pares: voz masculina **Daro** (Google AI Studio, Gemini TTS). EP01 = Fola, EP02 = Daro, EP03 = Fola…
+
 ## Objetivo de negócio (vale para todo episódio; ver também `VISIBILIDADE.md`)
 1. Atrair clientes organicamente para o **WhatsApp** (o CTA da cena final e a legenda levam ao WhatsApp pelo link do perfil; nunca prometer "grátis").
 2. Ser **encontrado no Google e nas IAs** pelos problemas do trabalhador: primeira linha da legenda = pergunta como se pesquisa, resposta direta com base legal, assinatura
