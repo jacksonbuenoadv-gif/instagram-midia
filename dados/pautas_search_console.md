@@ -14,7 +14,7 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Valor de indenização por acidente/doença do trabalho (tabela, sequela, tendinite) | ~40 | 25/11/2026 (tipos de indenização, sem valores) |
 | Bursite é doença ocupacional? / dor no ombro, carregar peso no ombro | ~30 | 07/12/2026 (carrossel: dor no ombro por causa do trabalho) |
 | Indenização por LER (lesão por esforço repetitivo) | ~25 | 18/11/2026 (LER/DORT: dor e formigamento na mão) |
-| Hérnia de disco: é doença ocupacional? ganhar causa? pode dirigir? | ~35 | |
+| Hérnia de disco: é doença ocupacional? ganhar causa? pode dirigir? | ~35 |09/12/2026 (carrossel: hérnia de disco por causa do trabalho) |
 | Perda auditiva no trabalho: direitos, pode ser demitido? | ~30 | 18/11/2026 (Reels: zumbido e perda de audição por barulho); 03/12/2026 (carrossel: pode ser demitido?) |
 | Adicional noturno de motorista de caminhão (outras verbas) | ~15 | |
 | Metas abusivas, pressão, assédio moral | ~17 | |
