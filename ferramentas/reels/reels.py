@@ -634,7 +634,9 @@ def main():
         b["id"] = f"b{i:02d}"; p = f"{wd}/{b['id']}.wav"
         voz = b.get("voz") or spec.get("voz")
         if spec.get("voz") == "dupla" and not b.get("voz"): voz = "mulher" if i % 2 == 0 else "homem"
-        tts(speakable(b["say"]), p, expected=b["say"], voz=voz)
+        ag = os.environ.get("REELS_AUDIO_DIR")   # narração pronta por cena (ex.: Google AI Studio, vozes Fola/Daro): bNN.wav
+        if ag and os.path.exists(os.path.join(ag, b["id"] + ".wav")): shutil.copy(os.path.join(ag, b["id"] + ".wav"), p)
+        else: tts(speakable(b["say"]), p, expected=b["say"], voz=voz)
         sp = dur_of(p); b["dur"] = round(sp + TAIL.get(b["kind"], 0.22), 3); b["start"] = acc; acc += b["dur"]
         cap = b.get("cap", b["say"]); b["_cap"] = cap
         b["_wt"] = word_times(cap or b["say"], sp - 0.15); b["_ch"] = chunks(b["_wt"])

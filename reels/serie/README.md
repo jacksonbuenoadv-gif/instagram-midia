@@ -21,3 +21,7 @@ Episódios ímpares: voz feminina **Fola**; pares: voz masculina **Daro** (Googl
 
 ## Fila
 Veja `fila.md`.
+
+## Narração Google nos Reels tradicionais (09/12/2026)
+Versões com voz do Google AI Studio (Fola = mulher, Daro = homem) dos Reels 25/11, 28/11 e 02/12 ficam em `reels/<data>/reel_voz_google.mp4`
+(o `reel.mp4` é o publicado e não foi alterado). `reels.py` aceita `REELS_AUDIO_DIR=<pasta com bNN.wav>` para usar narração pronta por cena.
