@@ -1,0 +1,39 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-gravata-notebook-perfil_vertical.jpg", "filter": "duotone",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Hérnia de disco por causa do trabalho *dá direito?*",
+   "sub": "Quando a dor na coluna pode ser doença do trabalho."},
+  {"type": "big", "kicker": "RESPOSTA CURTA: PODE", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Mesmo que o trabalho **não seja a única causa**, se ele **contribuiu** para a hérnia ou a piorou, pode ser tratada como acidente de trabalho.", "Depende do **diagnóstico, da sua função e da perícia**."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "cards", "title": "O que *pesa* na análise",
+   "cards": [
+    {"code": "A favor", "tag": "LIGA AO TRABALHO", "ok": true, "items": [
+      {"y": true, "text": "Levantar peso todo dia"}, {"y": true, "text": "Postura forçada ou horas sentado"}, {"y": true, "text": "Vibração (caminhão, máquina)"}]},
+    {"code": "Contra", "tag": "DIFICULTA O RECONHECIMENTO", "ok": false, "items": [
+      {"y": false, "text": "Sem ligação com as tarefas"}, {"y": false, "text": "Sem exames nem laudos"}, {"y": false, "text": "Sem registro da sua função"}]}
+   ],
+   "tip": "Lei 8.213/91, art. 20, §1º, e art. 21, I"},
+  {"type": "text", "kicker": "SE FOR RECONHECIDA", "title": "O que *muda* para você",
+   "paragraphs": ["Com ligação ao trabalho: **CAT**, benefício acidentário (**B91**, em regra após mais de 15 dias de afastamento), **estabilidade de 12 meses** e, em alguns casos, **indenização**.", "Sem ligação: em regra, benefício comum (**B31**), sem estabilidade."],
+   "src": "Lei 8.213/91, arts. 19, 21, 22 e 118"},
+  {"type": "list", "kicker": "COMO SE PROVA", "title": "O que a *perícia* analisa",
+   "items": [
+    {"b": "Exames e laudos", "span": "ressonância, tomografia e relatório médico com as limitações."},
+    {"b": "Suas tarefas", "span": "peso carregado, posturas, horas na mesma posição e pausas."},
+    {"b": "Ligação com a função", "span": "o perito avalia se o trabalho causou ou agravou a doença."}],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Comece *agora*",
+   "items": [
+    {"t": "Exija a CAT", "small": "se a empresa não emitir, você mesmo pode"},
+    {"t": "Guarde exames e atestados", "small": "com data, e todas as receitas"},
+    {"t": "Peça ao médico para descrever suas tarefas", "small": "peso, postura e horas na mesma posição"},
+    {"t": "Atenção ao prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Dor na coluna por causa do trabalho? *Entenda seu caso.*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
