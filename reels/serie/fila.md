@@ -1,0 +1,8 @@
+# Fila da série "Casos do Dr. Jackson"
+
+| EP | tema | situação | pasta | publicado em |
+|---|---|---|---|---|
+| 01 | Me machuquei no trabalho: quem paga? (salário, remédios, tratamento; CAT, B91, estabilidade) | **publicar em 09/12/2026** (próximo Reels) | reels/2026-12-09 | |
+| 02 | Acidente de trajeto é acidente de trabalho | pronto, aguarda a vez (após 3 Reels tradicionais: previsão qua 23/12/2026). Ao publicar, apagar o Reels repetido reels/2026-11-15 (media_id 18116079781855449) | reels/serie/ep02 | |
+
+Próximos temas sugeridos (sem repetir os já publicados): ver `dados/pautas_search_console.md` e os artigos do blog.
