@@ -1,0 +1,37 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "light",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Perdi um dedo no trabalho: *quais são meus direitos?*",
+   "sub": "Amputação, mesmo parcial: INSS, emprego e indenização."},
+  {"type": "big", "kicker": "PERDI SÓ A PONTA DO DEDO. CONTA?", "big": "PODE", "big_label": "dar auxílio-acidente",
+   "paragraphs": ["Se a sequela **reduzir sua capacidade** para o trabalho de sempre, o INSS pode pagar 50% do salário de benefício, **mesmo com você trabalhando**.", "Para o STJ, vale **ainda que a lesão seja mínima**."],
+   "src": "Lei 8.213/91, art. 86 · STJ, Tema 416"},
+  {"type": "list", "kicker": "LOGO DEPOIS DO ACIDENTE", "title": "O que a empresa *deve fazer*",
+   "items": [
+    {"b": "Emitir a CAT", "span": "até o 1º dia útil seguinte. Se não emitir, você mesmo pode registrar."},
+    {"b": "Encaminhar ao INSS", "span": "acima de 15 dias de afastamento, cabe o benefício por acidente (B91)."},
+    {"b": "Depositar o FGTS", "span": "o depósito continua durante o afastamento acidentário."}],
+   "src": "Lei 8.213/91, arts. 22 e 60 · Lei 8.036/90, art. 15, §5º"},
+  {"type": "text", "kicker": "ESTABILIDADE", "title": "Posso ser *demitido?*",
+   "paragraphs": ["Em regra, quem se afastou por **mais de 15 dias** e recebeu o B91 tem **12 meses de estabilidade** depois da alta.", "Dispensa sem justa causa nesse período pode gerar **reintegração ou indenização**."],
+   "src": "Lei 8.213/91, art. 118 · Súmula 378 do TST"},
+  {"type": "options", "title": "A empresa *indeniza?*",
+   "intro": "Pode ter que indenizar, em regra, quando há **culpa dela** ou a **atividade é de risco**.",
+   "options": [
+    {"b": "Dano moral e estético", "span": "pelo sofrimento e pela marca no corpo. Os dois podem ser somados."},
+    {"b": "Pensão e despesas", "span": "se a capacidade de trabalho diminuiu, além dos gastos com tratamento."}],
+   "warn": "Não há valor fixo nem resultado garantido. Base: CF, art. 7º, XXVIII; CC, arts. 927 e 950; Súmula 387 do STJ."},
+  {"type": "checklist", "kicker": "O QUE GUARDAR", "title": "Reúna as *provas*",
+   "items": [
+    {"t": "Cópia da CAT", "small": "confira a data e a descrição do acidente"},
+    {"t": "Prontuário e laudos", "small": "do primeiro atendimento até a alta"},
+    {"t": "Fotos e testemunhas", "small": "da máquina, do local e de quem viu"},
+    {"t": "Atenção ao prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Perdeu um dedo no serviço? *Entenda.*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
