@@ -1,0 +1,36 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-escritorio-mao-no-queixo.jpg", "filter": "quente",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Dor no joelho por causa do trabalho *dá direito?*",
+   "sub": "Agachar, ajoelhar, subir escada, carregar peso."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Se o trabalho **causou ou piorou** o problema no joelho, ele pode ser tratado como **acidente de trabalho**, mesmo sem ser a única causa.", "Só a dor não basta: é preciso **diagnóstico e perícia**."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "NO DIA A DIA", "title": "O que a perícia *costuma olhar*",
+   "items": [
+    {"b": "Ajoelhar e agachar", "span": "como pedreiro, azulejista, mecânico e eletricista."},
+    {"b": "Escada e peso", "span": "como carregador, entregador e quem trabalha em estoque."},
+    {"b": "Ritmo e repetição", "span": "movimento repetido, posição forçada e falta de pausa."}],
+   "src": "Exemplos. Cada função é avaliada no caso concreto."},
+  {"type": "options", "title": "Artrose ou *menisco?*", "intro": "O nome no laudo não encerra a questão:",
+   "options": [
+    {"b": "Artrose", "span": "Costuma ser vista como desgaste. Se o trabalho agravou, isso pode ser reconhecido."},
+    {"b": "Menisco", "span": "Torção ou queda em serviço pode ser acidente de trabalho. Registre na hora."}],
+   "warn": "Bursite no joelho está na lista do INSS, ligada a posições forçadas e repetição (Decreto 3.048/99, Anexo II)."},
+  {"type": "text", "kicker": "SE FOR DO TRABALHO", "title": "O que *muda* para você",
+   "paragraphs": ["Pode haver **CAT**, benefício acidentário (**B91**, em regra após mais de 15 dias afastado) e **estabilidade de 12 meses** depois da alta.", "Ficou sequela que reduz a capacidade? Pode caber **auxílio-acidente**. Com culpa da empresa ou atividade de risco, também **indenização**."],
+   "src": "Lei 8.213/91, arts. 86 e 118 · CF, art. 7º, XXVIII"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Junte as *provas*",
+   "items": [
+    {"t": "Exames, laudos e atestados", "small": "todos com data"},
+    {"t": "Suas tarefas por escrito", "small": "peso, escadas e tempo ajoelhado ou em pé"},
+    {"t": "CAT", "small": "se a empresa não emitir, você mesmo pode registrar"},
+    {"t": "Fique de olho no prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Dor no joelho *e o trabalho pesado?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
