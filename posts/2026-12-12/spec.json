@@ -1,0 +1,39 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "classic",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Caí no trabalho: *quais são meus direitos?*",
+   "sub": "Queda de escada, andaime, telhado ou escorregão."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ter vários direitos",
+   "paragraphs": ["Queda a serviço que causa **lesão** e tira ou reduz sua capacidade de trabalhar é **acidente de trabalho**.", "Não precisa ser de grande altura: **escorregão** também pode contar."],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "list", "kicker": "NA HORA", "title": "O que fazer *depois da queda*",
+   "items": [
+    {"b": "Procure atendimento", "span": "e diga ao médico que a queda foi no trabalho."},
+    {"b": "Avise a empresa", "span": "de preferência por escrito, para ficar registrado."},
+    {"b": "Peça a CAT", "span": "prazo: 1º dia útil seguinte. Se a empresa não emitir, você mesmo pode."}],
+   "src": "Lei 8.213/91, art. 22"},
+  {"type": "text", "kicker": "SE VOCÊ SE AFASTAR", "title": "O que *muda* para você",
+   "paragraphs": ["Mais de 15 dias: pode haver **benefício acidentário (B91)**, com **FGTS** depositado. Depois da alta, em regra, **12 meses de estabilidade**.", "Ficou sequela que reduz a capacidade? Pode caber **auxílio-acidente**. O INSS não exige culpa da empresa."],
+   "src": "Lei 8.213/91, arts. 86 e 118 · Lei 8.036/90, art. 15, §5º"},
+  {"type": "cards", "title": "E a *indenização?*",
+   "cards": [
+    {"code": "A favor", "tag": "FALHA DA EMPRESA", "ok": true, "items": [
+      {"y": true, "text": "Falta de guarda-corpo"}, {"y": true, "text": "Altura sem cinto e ancoragem (NR-35)"}, {"y": true, "text": "Falta de treinamento"}]},
+    {"code": "Contra", "tag": "PODE PESAR", "ok": false, "items": [
+      {"y": false, "text": "Culpa só do trabalhador"}, {"y": false, "text": "Culpa dos dois pode reduzir o valor"}, {"y": false, "text": "Falta de provas"}]}
+   ],
+   "tip": "Em atividade de risco, a empresa pode responder mesmo sem culpa (STF, Tema 932)."},
+  {"type": "checklist", "kicker": "PROVAS", "title": "Guarde *desde já*",
+   "items": [
+    {"t": "CAT, prontuário e exames", "small": "com data e hora do atendimento"},
+    {"t": "Fotos do local", "small": "escada, andaime, piso e falta de proteção"},
+    {"t": "Testemunhas", "small": "nome e contato de quem viu a queda"},
+    {"t": "Atenção ao prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Caiu trabalhando? *Entenda seu caso.*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para quem precisa"}
+ ]
+}
