@@ -35,7 +35,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-12-10 | ACIDENTE: "Perdi um dedo no trabalho: quais são meus direitos?" (publicado 10/12 pela reserva das 8h40, media 18119521382041248) | feito |
 | 2026-12-11 | DOENÇA: "Dor no joelho por causa do trabalho dá direito?" (carrossel, reserva das 8h40) | feito |
 | 2026-12-12 | ACIDENTE: "Caí no trabalho: quais são meus direitos?" (queda; publicado 12/12 pela reserva das 8h40, media 18107271353342441) | feito |
-| 2026-12-13 | DOENÇA: "Alergia na pele por causa do trabalho dá direito?" (limpeza, graxa, óleo, borracha; reserva das 8h40) | pronto |
+| 2026-12-13 | DOENÇA: "Alergia na pele por causa do trabalho dá direito?" (limpeza, graxa, óleo, borracha; publicado 13/12 pela reserva das 8h40, media 18154455748561979) | feito |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
