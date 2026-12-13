@@ -1,0 +1,43 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-escritorio-com-caneta_vertical.jpg", "filter": "pb",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Alergia na pele pelo trabalho *dá direito?*",
+   "sub": "Mãos que coçam, ardem ou racham no serviço."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Se o serviço **causou ou piorou** a alergia, ela pode ser tratada como **acidente de trabalho**, mesmo sem ser a única causa.", "Só coceira não basta: é preciso **diagnóstico e perícia**."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "NO DIA A DIA", "title": "O que pode *atacar a pele*",
+   "items": [
+    {"b": "Produtos de limpeza", "span": "detergentes e outros químicos na faxina, cozinha e lavanderia."},
+    {"b": "Óleo, graxa e solvente", "span": "em oficinas, manutenção e indústria."},
+    {"b": "Cimento", "span": "na obra, para pedreiros e serventes."},
+    {"b": "Borracha", "span": "a própria luva pode dar alergia em algumas pessoas."}],
+   "src": "Exemplos. Cada caso precisa de avaliação médica."},
+  {"type": "options", "title": "Alergia ou *irritação?*", "intro": "As duas podem ter relação com o trabalho:",
+   "options": [
+    {"b": "Alergia", "span": "A pele fica sensível a uma substância. Pode surgir depois de muito tempo de contato."},
+    {"b": "Irritação", "span": "O produto agride a pele: arde, resseca e racha."}],
+   "warn": "Melhora na folga e piora no serviço? Anote. O dermatologista pode pedir o teste de contato."},
+  {"type": "list", "kicker": "DEVER DA EMPRESA", "title": "A empresa precisa *proteger você*",
+   "items": [
+    {"b": "Proteção sem custo", "span": "EPI adequado ao risco e em bom estado (CLT, art. 166)."},
+    {"b": "Ficha de segurança", "span": "acesso à ficha dos produtos químicos usados (NR-26)."},
+    {"b": "Treinamento", "span": "sobre os riscos e o uso seguro de cada produto (NR-26)."}],
+   "src": "Entregar a luva, sozinho, nem sempre afasta o problema."},
+  {"type": "text", "kicker": "SE FOR DO TRABALHO", "title": "O que *muda* para você",
+   "paragraphs": ["Pode haver **CAT**, benefício acidentário (**B91**, em regra após mais de 15 dias afastado) e **estabilidade de 12 meses** depois da alta.", "Ficou sequela que reduz a capacidade para a sua função? Pode caber **auxílio-acidente**. Indenização depende, em regra, de culpa da empresa ou atividade de risco."],
+   "src": "Lei 8.213/91, arts. 86 e 118 · CF, art. 7º, XXVIII"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Junte as *provas*",
+   "items": [
+    {"t": "Laudo e atestados do médico", "small": "todos com data"},
+    {"t": "Nome dos produtos usados", "small": "foto do rótulo e pedido da ficha de segurança"},
+    {"t": "Fotos da pele", "small": "nos dias de crise e nas folgas"},
+    {"t": "CAT", "small": "se a empresa não emitir, você mesmo pode registrar"}]},
+  {"type": "cta", "title": "Alergia que *volta no serviço?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
