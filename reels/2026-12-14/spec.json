@@ -1,0 +1,213 @@
+{
+ "estilo": "historia",
+ "tema": "Formigamento na mão por causa do trabalho (doença ocupacional: tendinite, túnel do carpo, LER/DORT)",
+ "legenda": "Formigamento na mão por causa do trabalho dá direito? ✋ Advogado em BH, interior de MG e todo o Brasil\n\nPode dar. Se o trabalho causou ou piorou o problema (tendinite, túnel do carpo, LER/DORT), ele pode ser doença do trabalho, que a lei trata como acidente de trabalho (Lei 8.213/91, arts. 20 e 21, I).\n\n⚠️ Fique atento:\n• mão formigando ou dormente, principalmente à noite\n• dor no punho\n• mão sem força, objetos caindo\n\n✅ Procure um médico, peça a CAT e guarde exames, laudos e atestados. Se a empresa não emitir a CAT, você mesmo pode registrar (art. 22, § 2º).\n\n❓ Só descobri depois da demissão. Ainda posso?\nPode ser que sim. Para o TST (Tema 125), quando a ligação com o trabalho é reconhecida depois da saída, a estabilidade não exige afastamento anterior.\n\n❓ A empresa tem que indenizar?\nQuando ela tem culpa, pode ter que pagar indenização (Constituição, art. 7º, XXVIII).\n\n❓ Tem prazo?\nTem. Em regra, até 2 anos depois de sair da empresa, e a data em que você soube da doença pode influenciar. Não deixe para depois.\n\nCada caso depende das provas e da perícia.\n\n👉 Me chama no WhatsApp pelo link do perfil e conta o seu caso.\n📲 Manda pra quem sente isso.\n🌐 jacksonbueno.adv.br\n👨‍⚖️ Dr. Jackson Bueno · Advogado de acidente de trabalho e doença ocupacional · OAB/MG 211.217\n📍 Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020\n\n#advogadodoencaocupacional #doencaocupacional #formigamentonamao #tuneldocarpo #lerdort #acidentedetrabalho",
+ "voz": "mulher",
+ "beats": [
+  {
+   "kind": "cover",
+   "clip": "maos_segurando_punho",
+   "kicker": "DOR E DORMÊNCIA",
+   "say": "Sua mão formiga ou fica dormente? Pois saiba que isso pode ser doença do trabalho.",
+   "parts": [
+    {
+     "t": "Formigamento na *mão*?",
+     "k": "mão"
+    },
+    {
+     "t": "Pode ser *doença do trabalho*",
+     "k": "doença"
+    }
+   ],
+   "badge": {
+    "photo": "fotos/jackson-escritorio-com-caneta.jpg",
+    "box": [
+     250,
+     75,
+     670,
+     495
+    ],
+    "pos": [
+     850,
+     460
+    ]
+   }
+  },
+  {
+   "kind": "papel",
+   "clip": "homem_dormindo_sobre_braco",
+   "rot": -3,
+   "kicker": "MUITA GENTE PENSA ASSIM",
+   "say": "Muita gente acha que é só cansaço. Que dormiu em cima do braço, e vai passar.",
+   "parts": [
+    {
+     "t": "“É só *cansaço*, vai passar”",
+     "k": "cansaço"
+    }
+   ],
+   "sticker": {
+    "big": "SERÁ?",
+    "bigsize": 62,
+    "small": "CUIDADO",
+    "pos": [
+     850,
+     380
+    ],
+    "k": "passar",
+    "rot": 9
+   }
+  },
+  {
+   "kind": "foto",
+   "clip": "punho_massagem_close",
+   "kicker": "PODE SER",
+   "say": "Só que, se isso não passa, pode ser uma tendinite, ou a síndrome do túnel do carpo, de tanto repetir movimento no serviço.",
+   "parts": [
+    {
+     "t": "*Tendinite* ou *túnel do carpo*",
+     "k": "tendinite"
+    }
+   ],
+   "sub": {
+    "t": "Lesão por esforço repetitivo (LER/DORT)",
+    "k": "repetir"
+   }
+  },
+  {
+   "kind": "foto",
+   "clip": "operaria_linha_producao",
+   "kicker": "ONDE APARECE",
+   "say": "Na linha de produção, no caixa, na cozinha, no estoque e na digitação.",
+   "parts": [
+    {
+     "t": "O mesmo movimento *o dia inteiro*",
+     "k": "linha"
+    }
+   ],
+   "sub": {
+    "t": "Fábrica, caixa, cozinha, estoque, digitação",
+    "k": "caixa"
+   }
+  },
+  {
+   "kind": "foto",
+   "clip": "leitor_codigo_barras",
+   "kicker": "A LEI DIZ",
+   "say": "E a lei diz que doença do trabalho vale como acidente de trabalho.",
+   "parts": [
+    {
+     "t": "Doença do trabalho vale como *acidente de trabalho*",
+     "k": "vale"
+    }
+   ],
+   "src": "Lei 8.213/91, art. 20"
+  },
+  {
+   "kind": "foto",
+   "clip": "cozinha_cortando_cenoura",
+   "say": "E o trabalho não precisa ser a única causa. Se ele ajudou a piorar, já pode contar.",
+   "parts": [
+    {
+     "t": "Não precisa ser a *única causa*",
+     "k": "única"
+    }
+   ],
+   "sub": {
+    "t": "Se o trabalho ajudou a piorar, pode contar",
+    "k": "piorar"
+   },
+   "src": "Lei 8.213/91, art. 21, I"
+  },
+  {
+   "kind": "papel",
+   "clip": "documentos_prancheta",
+   "rot": 3,
+   "kicker": "O QUE FAZER",
+   "say": "A empresa precisa emitir a CAT. Se ela não emitir, você mesmo pode registrar.",
+   "parts": [
+    {
+     "t": "A empresa precisa emitir a *CAT*",
+     "k": "empresa"
+    }
+   ],
+   "sub": {
+    "t": "Se ela não emitir, você mesmo pode registrar",
+    "k": "registrar"
+   },
+   "stamp": {
+    "t": "CAT",
+    "pos": [
+     800,
+     380
+    ],
+    "k": "CAT",
+    "rot": -8,
+    "size": 56,
+    "fill": true
+   }
+  },
+  {
+   "kind": "foto",
+   "clip": "mulher_preocupada_notebook",
+   "say": "Dependendo do caso, há estabilidade de doze meses, até se a doença só aparecer depois da demissão. E se a empresa teve culpa, indenização.",
+   "parts": [
+    {
+     "t": "*Estabilidade* e *indenização*",
+     "k": "estabilidade"
+    }
+   ],
+   "sub": {
+    "t": "Até quando a doença aparece depois da demissão",
+    "k": "demissão"
+   },
+   "src": "Lei 8.213/91, art. 118 · CF, art. 7º, XXVIII",
+   "stamp": {
+    "t": "DEPENDE DE\nCADA CASO",
+    "pos": [
+     770,
+     560
+    ],
+    "k": "caso",
+    "rot": -7,
+    "size": 40,
+    "fill": true
+   }
+  },
+  {
+   "kind": "papel",
+   "clip": "medica_raio_x_consulta",
+   "rot": -2,
+   "kicker": "GUARDE AS PROVAS",
+   "say": "Guarde tudo: exames, laudos, atestados e anote o que você faz no serviço.",
+   "parts": [
+    {
+     "t": "Exames e laudos",
+     "k": "exames"
+    },
+    {
+     "t": "Atestados",
+     "k": "atestados"
+    },
+    {
+     "t": "O que você *faz no serviço*",
+     "k": "anote"
+    }
+   ],
+   "size": 70
+  },
+  {
+   "kind": "fecho",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "say": "Chama o Doutor Jackson Bueno, advogado de doença do trabalho, no WhatsApp. O contato tá na bio.",
+   "parts": [
+    {
+     "t": "Sua mão está *assim*?",
+     "k": "chama"
+    }
+   ],
+   "button": "Chamar no WhatsApp",
+   "note": "BH, interior de MG e online  •  contato na bio",
+   "button_k": "WhatsApp"
+  }
+ ]
+}

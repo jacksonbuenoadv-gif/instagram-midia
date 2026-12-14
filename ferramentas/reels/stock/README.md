@@ -46,6 +46,20 @@ Reduzidos para 720x1280, 30 fps, sem áudio. Use o nome do arquivo sem `.mp4` no
 | medica_exames_papel | médica analisando exames na mesa | exames, laudo, atestado | 7579338 |
 | trabalhador_estresse_maos | homem estressado com as mãos na cabeça no trabalho | ansiedade, burnout, depressão | 7640684 |
 | homem_cabeca_nas_maos | homem sentado com a cabeça nas mãos | depressão, crise de pânico, burnout | 8555702 |
+| mao_punho_alongando | homem alongando o punho com a mão estendida para a câmera | dor no punho, formigamento, LER, tendinite | 6111098 |
+| homem_dormindo_sobre_braco | homem deitado dormindo em cima do braço | dormência à noite, cansaço, insônia | 5983688 |
+| maos_segurando_punho | mãos segurando o próprio punho (close) | túnel do carpo, punho, formigamento | 4150996 |
+| operaria_linha_producao | operária de touca dobrando peças em fábrica têxtil | fábrica, linha de produção, LER | 31529028 |
+| cozinha_cortando_cenoura | mãos cortando cenoura com faca | cozinha, movimento repetitivo, corte | 5645055 |
+| leitor_codigo_barras | mão usando leitor de código de barras no estoque | estoque, caixa, movimento repetitivo | 4292903 |
+| caixa_mercado_atendimento | atendimento no caixa com cesta de compras | caixa de mercado, comércio | 8421356 |
+| documentos_prancheta | documentos e prancheta sobre a mesa | CAT, documentos, provas | 8814707 |
+| medica_raio_x_consulta | médica analisando resultado com radiografia na mesa | exames, laudo, consulta | 7579844 |
+| mao_assinando_documento | mão de pessoa mais velha assinando documento | assinatura, documentos, demissão | 8439245 |
+| mulher_preocupada_notebook | mulher preocupada com a mão na cabeça diante do notebook | preocupação, demissão, estresse | 6032110 |
+| punho_massagem_close | massagem no punho e na mão (close) | dor no punho, formigamento | 4215603 |
+| assinatura_caneta_close | caneta assinando documento (close) | documentos, contrato, rescisão | 7578633 |
+| mulher_cansada_escritorio | mulher cansada esfregando o rosto no escritório | cansaço, estresse, burnout | 5717001 |
 
 Para ampliar o banco: `python3 ferramentas/reels/baixar_clip.py <link do Pexels> <nome> "<o que mostra>" "<bom para>"`
 (baixa, reduz para 720x1280/30 fps sem áudio e acrescenta a linha nesta tabela). Exige acesso a www.pexels.com e videos.pexels.com;
