@@ -263,8 +263,30 @@ def s_fecho(t, dur, b, gt):
         put(img, fn, cl(q * 1.5), dy=(1 - q) * 40)
     return img
 
-reels.R.update(cover=s_foto, foto=s_foto, papel=s_papel, texto=s_texto, fecho=s_fecho)
-reels.TAIL.update({"fecho": 2.0, "foto": 0.4, "papel": 0.7, "texto": 0.4})
+def s_impacto(t, dur, b, gt):
+    """Capa de impacto (titular, 14/12/2026): vídeo em tela cheia, foco vermelho na dor, título gigante e pílula vermelha."""
+    fr = sframe(b["clip"], t * 0.85, b.get("clip_start", 0)).convert("RGB")
+    img = ImageEnhance.Color(fr).enhance(0.22); img = ImageEnhance.Contrast(img).enhance(1.25); img = ImageEnhance.Brightness(img).enhance(0.82)
+    yy, xx = np.mgrid[0:H, 0:W]; px, py = b.get("dor", (540, 640))
+    g = np.clip(1 - np.sqrt((xx - px) ** 2 + (yy - py) ** 2) / 430, 0, 1)[..., None] ** 1.6 * (0.8 + 0.2 * math.sin(t * 6))
+    a = np.asarray(img, float); a = a * (1 - g * 0.6) + np.array((214, 40, 32), float) * g * 0.6
+    ys = np.arange(H) / H
+    k = np.interp(ys, [0, 0.17, 0.24, 0.42, 0.60, 1.0], [0.9, 0.55, 0.0, 0.25, 0.93, 1.0])[:, None, None]
+    a = a * (1 - k) + np.array(BG0, float) * k
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); header(img, y=300)
+    if b.get("badge"): badge(img, b["badge"], t + 1)
+    d = ImageDraw.Draw(img); lines = b["big"]; sz = 260; X = 90; TW = W - 180
+    while sz > 90 and any(sum(wlen(w, sz) for w in parse(l)) + PF(800, sz).getlength(" ") * (len(parse(l)) - 1) > TW for l in lines): sz -= 2
+    y = 1330 - int(sz * 1.02) * len(lines)
+    for l in lines:
+        words = parse(l); base = y + int(sz * 0.9)
+        draw_line(d, X, base + 6, words, sz, (0, 0, 0), (0, 0, 0)); draw_line(d, X, base, words, sz, PERG, GOLD); y += int(sz * 1.02)
+    f = fit(b["selo"], 800, TW - 60, 58); w = d.textlength(b["selo"], font=f) + 60
+    d.rounded_rectangle((X, 1372, X + w, 1486), 16, fill=(190, 30, 30)); d.text((X + 30, 1429), b["selo"], font=f, fill=(255, 255, 255), anchor="lm")
+    return img
+
+reels.R.update(impacto=s_impacto, cover=s_foto, foto=s_foto, papel=s_papel, texto=s_texto, fecho=s_fecho)
+reels.TAIL.update({"impacto": 0.4, "fecho": 2.0, "foto": 0.4, "papel": 0.7, "texto": 0.4})
 
 # ---------------- legendas, rodapé, story, trilha ----------------
 def captions(img, t, b):

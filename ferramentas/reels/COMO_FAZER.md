@@ -15,6 +15,13 @@ Português do Brasil, linguagem simples, sem juridiquês. O titular revisa depoi
 > **Pronúncia: CAT se fala "Cáti"** (no texto enviado à voz escreva "Cáti"; na tela e na legenda continua "CAT").
 > prontos, NÃO publique e avise o titular por PushNotification.
 
+## Capa e vídeo (ordem do titular, 14/12/2026)
+
+- **Capa de impacto**: a pessoa tem que parar só de ver. No estilo história, a primeira cena é `"kind": "impacto"` (`estilo_historia.py`): vídeo em tela cheia do problema, foco vermelho pulsando no ponto da dor (`dor`), título gigante de 2 linhas com 2 a 4 palavras, nas palavras do trabalhador (ex.: SUA MÃO / *FORMIGA?*), pílula vermelha com a promessa sem garantia (`selo`, ex.: PODE SER DO TRABALHO) e a foto do titular só no selo redondo. Tudo dentro do recorte 3:4 (y 240 a 1680).
+- **Vídeo em todas as cenas**: nenhuma cena de fundo liso, papel ou espaço vazio. Use `"kind": "foto"` com um clipe diferente em cada cena, ligado ao que se fala.
+- **Elegância**: paleta azul-escuro, dourado e pergaminho, vídeo dessaturado, vermelho só no foco da dor e na pílula da capa. Sem poluir: no máximo um carimbo por vídeo.
+- Antes de publicar, conferir a capa e uma prévia de todas as cenas (`--preview`).
+
 ## Dois formatos de Reels, alternados (pedido do titular, 26/11/2026)
 Os Reels de quarta e sábado alternam entre dois formatos. Tudo o que vale para os dois (publicar às 12h, legenda, primeiro comentário,
 regra dos 90 dias para os clipes, verdade jurídica, `VISIBILIDADE.md`) continua igual.

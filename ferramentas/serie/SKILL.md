@@ -17,6 +17,13 @@ Modelos aprovados: `exemplos/capa_ep01.jpg`, `exemplos/capa_ep02.jpg` e `exemplo
 > **Pronúncia: CAT se fala "Cáti"** (no texto enviado à voz escreva "Cáti"; na tela e na legenda continua "CAT").
 > prontos, NÃO publique e avise o titular por PushNotification.
 
+## Capa e vídeo (ordem do titular, 14/12/2026)
+
+- **Capa de impacto**: a pessoa tem que parar só de ver. No estilo história, a primeira cena é `"kind": "impacto"` (`estilo_historia.py`): vídeo em tela cheia do problema, foco vermelho pulsando no ponto da dor (`dor`), título gigante de 2 linhas com 2 a 4 palavras, nas palavras do trabalhador (ex.: SUA MÃO / *FORMIGA?*), pílula vermelha com a promessa sem garantia (`selo`, ex.: PODE SER DO TRABALHO) e a foto do titular só no selo redondo. Tudo dentro do recorte 3:4 (y 240 a 1680).
+- **Vídeo em todas as cenas**: nenhuma cena de fundo liso, papel ou espaço vazio. Use `"kind": "foto"` com um clipe diferente em cada cena, ligado ao que se fala.
+- **Elegância**: paleta azul-escuro, dourado e pergaminho, vídeo dessaturado, vermelho só no foco da dor e na pílula da capa. Sem poluir: no máximo um carimbo por vídeo.
+- Antes de publicar, conferir a capa e uma prévia de todas as cenas (`--preview`).
+
 ## Versão 2 (09/12/2026): TELA CHEIA, voz Gemini "Fola" e CTA qualificado (vale no lugar do que diz o contrário abaixo)
 Pedido do titular: vídeo em **tela cheia** (sem o "quadrado"/palco), **mais animação**, **CTA que faça a pessoa chamar** e **capa que fale por si**. Salvar tudo na pasta `ANIMACAO` (`C:\Users\Jackson Bueno\Documents\Jackson Bueno Advogados Projetos\VIDEOS\ANIMACAO`) sem perguntar, com `device_commit_files`.
 - **Vozes intercaladas (regra do titular, 09/12/2026):** os episódios alternam voz feminina e masculina. Ímpares (EP01, EP03…) = feminina **Fola**; pares (EP02, EP04…) = masculina **Daro** ("Confident and clear · Low pitch"). No AI Studio: painel direito → Speaker settings → escolher a voz (filtro Gender: Masculine/Feminine; deixe Language em "All languages", o filtro Portuguese esconde as vozes). Arquivos de voz: `epNN_voz_fola.wav` / `epNN_voz_daro.wav`.

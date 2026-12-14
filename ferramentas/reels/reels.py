@@ -650,7 +650,7 @@ def main():
             img = img.resize((sw, shh), Image.BILINEAR).crop(((sw - W) // 2, (shh - H) // 2, (sw - W) // 2 + W, (shh - H) // 2 + H))
         return chrome(img, b["start"] + t, total)
     # capa e story
-    cov = [b for b in beats if b["kind"] == "cover"]
+    cov = [b for b in beats if b["kind"] in ("cover", "impacto")]
     if cov:
         cb = cov[0]; cb["_still"] = True; capa = frame(cb, cb["dur"] - 0.05); cb["_still"] = False
     else: capa = frame(beats[0], beats[0]["dur"] * 0.8)
@@ -675,7 +675,7 @@ def main():
     hits = []
     for b in beats:
         if b["kind"] == "hook": hits.append(b["start"] + t_of(b, b.get("key"), 0.4))
-        if b["kind"] == "cover": hits.append(b["start"] + 0.1)
+        if b["kind"] in ("cover", "impacto"): hits.append(b["start"] + 0.1)
     make_music(total, [b["start"] for b in beats[1:]], hits, wd, seed=len(spec.get("tema", "")))
     ins, flt = [], []
     for k, b in enumerate(beats):
