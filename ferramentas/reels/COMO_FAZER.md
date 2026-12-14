@@ -12,6 +12,7 @@ Português do Brasil, linguagem simples, sem juridiquês. O titular revisa depoi
 > navegador do app no computador do titular): **Fola** (mulher) e **Daro** (homem), a mais humana possível: fala de conversa,
 > frases curtas, pausas e entonação naturais, instrução de estilo pedindo tom caloroso, sem ar de locutor.
 > **Proibido Chatterbox, Piper ou outra voz sintética, mesmo como reserva.** Sem acesso ao AI Studio: deixe roteiro e legenda
+> **Pronúncia: CAT se fala "Cáti"** (no texto enviado à voz escreva "Cáti"; na tela e na legenda continua "CAT").
 > prontos, NÃO publique e avise o titular por PushNotification.
 
 ## Dois formatos de Reels, alternados (pedido do titular, 26/11/2026)

@@ -14,6 +14,7 @@ Modelos aprovados: `exemplos/capa_ep01.jpg`, `exemplos/capa_ep02.jpg` e `exemplo
 > navegador do app no computador do titular): **Fola** (mulher) e **Daro** (homem), a mais humana possível: fala de conversa,
 > frases curtas, pausas e entonação naturais, instrução de estilo pedindo tom caloroso, sem ar de locutor.
 > **Proibido Chatterbox, Piper ou outra voz sintética, mesmo como reserva.** Sem acesso ao AI Studio: deixe roteiro e legenda
+> **Pronúncia: CAT se fala "Cáti"** (no texto enviado à voz escreva "Cáti"; na tela e na legenda continua "CAT").
 > prontos, NÃO publique e avise o titular por PushNotification.
 
 ## Versão 2 (09/12/2026): TELA CHEIA, voz Gemini "Fola" e CTA qualificado (vale no lugar do que diz o contrário abaixo)
@@ -25,7 +26,7 @@ Pedido do titular: vídeo em **tela cheia** (sem o "quadrado"/palco), **mais ani
 - **Numeração dos episódios:** EP01 = "Me machuquei no trabalho. Quem paga?"; EP02 = "Acidente de trajeto". Os próximos seguem em sequência.
 - **Final em separado:** depois da cena de CTA, uma cena de encerramento só com a marca (selo JB, "Jackson Bueno Advogados", "Direito do Acidentado", OAB/MG 211.217, site), 3 s, com fade in e fade out para preto (`outro()` nos exemplos). Não misturar a marca com a cena do CTA.
 - **Sem cabeçalho no vídeo:** não desenhe o selo JB, o nome "Jackson Bueno Advogados" nem a frase "Direito do Acidentado" no topo das cenas (poluído). Só o rodapé discreto (@ e site). A marca aparece **grande na cena final** (selo JB + nome + "Direito do Acidentado · OAB/MG 211.217").
-- **Pronúncia:** CAT é falada "Cate" (no `falado.txt` escreva "Cate"; na legenda da tela continua "CAT"; vale para TODOS os episódios, sempre). `split.py` já mapeia CAT→Cate. Depois de baixar o áudio, confira que a CAT não saiu soletrada; se saiu, troque a grafia falada (ex.: "Káti") e gere de novo.
+- **Pronúncia:** CAT é falada "Cáti" (no `falado.txt` escreva "Cáti"; na legenda da tela continua "CAT"; vale para TODOS os episódios, sempre). `split.py` já mapeia CAT→Cate. Depois de baixar o áudio, confira que a CAT não saiu soletrada; se saiu, troque a grafia falada (ex.: "Káti") e gere de novo.
 - **CTA qualificado (última cena):** título "Isso aconteceu *com você?*" ou "Sua saúde *vem primeiro.*", faixa vermelha "NÃO ASSINE NADA antes de falar com um advogado", balões de WhatsApp ("Conte a sua história", "Orientação sobre o seu caso", "Online em todo o Brasil"), botão verde pulsando "Fale com o escritório" e "Link no perfil". Não prometer "grátis"; o site diz "receba uma orientação sobre o seu caso".
 - **Capa PADRÃO (aprovada pelo titular em 09/12/2026, vale para todos os vídeos):** `scripts/capa3.py`, opção A, modelo em `exemplos/Capa EP01 quem paga.jpg`: cena do tema em tela cheia com degradê escuro no topo e na base; etiqueta pequena dourada "CASOS DO DR. JACKSON · EP. NN"; linha 1 em MAIÚSCULAS Montserrat 900 branca com contorno preto grosso; linha 2 (a pergunta/palavra-chave) em MAIÚSCULAS 900 azul-marinho sobre faixa amarela (255,196,30) arredondada; só o site embaixo. Nada além disso (sem pílulas, cartões, botão, OAB). Uso: `capa(out, ep, l1, l2, "A")` em `capa3.py` (ajuste `cena()` para o tema).
 - Arquivos de saída: `Reels EPNN <tema> - tela cheia.mp4`, `Capa EPNN <tema>.jpg`, `Legenda EPNN <tema>.txt`.

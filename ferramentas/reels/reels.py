@@ -102,7 +102,7 @@ def P(w, s):
     return _fc[k]
 
 # ---------------- pronúncia ----------------
-PRON = [(r"\bINSS\b", "í ene ésse ésse"), (r"\bFGTS\b", "éfe gê tê ésse"), (r"\bCAT\b", "cát"), (r"\bB91\b", "bê noventa e um"),
+PRON = [(r"\bINSS\b", "í ene ésse ésse"), (r"\bFGTS\b", "éfe gê tê ésse"), (r"\bCAT\b", "cáti"), (r"\bB91\b", "bê noventa e um"),
         (r"\bB31\b", "bê trinta e um"), (r"\bB94\b", "bê noventa e quatro"), (r"\bLER\b", "lér"), (r"\bDORT\b", "dórt"),
         (r"\bPAIR\b", "pair"), (r"\bEPI\b", "ê pê í"), (r"\bCID\b", "cid"), (r"\bNR\b", "ene érre"), (r"\bTST\b", "tê ésse tê"),
         (r"jacksonbueno\.adv\.br", "jéquisson buêno, ponto a dê vê, ponto bê érre"), (r"\bJackson\b", "Jéquisson"),
