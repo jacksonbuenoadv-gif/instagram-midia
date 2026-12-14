@@ -2,7 +2,7 @@
 import json, sys, os, re, subprocess, difflib, unicodedata, numpy as np, soundfile as sf
 d = sys.argv[1]; os.chdir(d); os.makedirs("audio", exist_ok=True)
 L = json.load(open("linhas.json"))
-REP = {"RH":"érre agá","CAT":"Cate","EPI":"é pê í","INSS":"I N S S","B91":"bê noventa e um","B31":"bê trinta e um","FGTS":"F G T S","SAMU":"Samu","SUS":"Sus","BO":"bê ó","CLT":"cê éle tê"}
+REP = {"RH":"érre agá","CAT":"Cáti","EPI":"é pê í","INSS":"I N S S","B91":"bê noventa e um","B31":"bê trinta e um","FGTS":"F G T S","SAMU":"Samu","SUS":"Sus","BO":"bê ó","CLT":"cê éle tê"}
 def spoken(w):
     core = re.sub(r"[^\wÀ-ÿ]", "", w); pre = w[:len(w)-len(w.lstrip("¿("))]
     return REP.get(core, w)
