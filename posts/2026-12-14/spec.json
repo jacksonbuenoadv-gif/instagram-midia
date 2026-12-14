@@ -1,0 +1,42 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-escritorio-maos-na-cintura.jpg", "filter": "",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Fui assaltado no trabalho: *quais são meus direitos?*",
+   "sub": "Motorista, caminhoneiro, motoboy, loja e posto."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "SIM", "big_label": "pode ser acidente",
+   "paragraphs": ["Se o assalto causa **lesão** e acontece no local e horário de trabalho, a lei trata como **acidente de trabalho**.", "Vale também para quem está **a serviço na rua ou em viagem**."],
+   "src": "Lei 8.213/91, arts. 19 e 21"},
+  {"type": "text", "kicker": "SEM FERIMENTO?", "title": "O *trauma* também conta",
+   "paragraphs": ["Medo intenso, insônia, crises de pânico ou **estresse pós-traumático** depois do assalto podem ser doença ligada ao trabalho.", "Procure atendimento e **conte o que aconteceu** ao médico ou psicólogo."],
+   "src": "Portaria GM/MS 1.999/2023 (CID F43.1)"},
+  {"type": "list", "kicker": "O QUE FAZER", "title": "Depois do *assalto*",
+   "items": [
+    {"b": "Busque atendimento", "span": "mesmo que pareça estar tudo bem."},
+    {"b": "Registre o boletim de ocorrência", "span": "e avise a empresa por escrito."},
+    {"b": "Peça a CAT", "span": "prazo: 1º dia útil seguinte. Se a empresa não emitir, você mesmo pode."}],
+   "src": "Lei 8.213/91, art. 22"},
+  {"type": "text", "kicker": "SE VOCÊ SE AFASTAR", "title": "O que *muda* para você",
+   "paragraphs": ["Mais de 15 dias: pode haver **benefício acidentário (B91)**, com **FGTS** depositado. Depois da alta, em regra, **12 meses de estabilidade**.", "Ficou sequela que reduz a capacidade para o seu trabalho? Pode caber **auxílio-acidente**."],
+   "src": "Lei 8.213/91, arts. 86 e 118 · Lei 8.036/90, art. 15, §5º"},
+  {"type": "cards", "title": "A empresa *indeniza?*",
+   "cards": [
+    {"code": "A favor", "tag": "PODE PESAR", "ok": true, "items": [
+      {"y": true, "text": "Transporte de cargas"}, {"y": true, "text": "Vigilância e transporte de valores"}, {"y": true, "text": "Falha de segurança da empresa"}]},
+    {"code": "Atenção", "tag": "DEPENDE", "ok": false, "items": [
+      {"y": false, "text": "Não é automático"}, {"y": false, "text": "Sem risco especial, em regra exige culpa"}, {"y": false, "text": "Sem provas, fica difícil"}]}
+   ],
+   "tip": "Em atividade de risco, a empresa pode responder mesmo sem culpa (STF, Tema 932)."},
+  {"type": "checklist", "kicker": "PROVAS", "title": "Guarde *desde já*",
+   "items": [
+    {"t": "Boletim de ocorrência e CAT", "small": "com data, hora e local do assalto"},
+    {"t": "Atestados, laudos e receitas", "small": "inclusive de psicólogo ou psiquiatra"},
+    {"t": "Provas do serviço", "small": "rota, rastreador, mensagens e testemunhas"},
+    {"t": "Atenção ao prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Assaltado trabalhando? *Entenda seu caso.*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho em BH, interior de MG e todo o Brasil.",
+   "button": "Envie para quem precisa"}
+ ]
+}
