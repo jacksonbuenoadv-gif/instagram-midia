@@ -9,6 +9,13 @@ Vídeo vertical 1080x1920, 60 a 100 s, em estilo "bonequinho 3D" desenhado em c�
 
 Modelos aprovados: `exemplos/capa_ep01.jpg`, `exemplos/capa_ep02.jpg` e `exemplos/quadro_ep02.jpg`. Antes de começar, abra-os com Read. O modelo de cenas mais completo é `exemplos/ep02_cenas_completo.py` (EP02, "Me machuquei no trabalho. Quem paga?", refeito em 08/12/2026 a pedido do titular).
 
+> ## REGRA DE NARRAÇÃO (ordem do titular, 14/12/2026). Vale acima de qualquer outro trecho deste guia e do texto da tarefa
+> Toda narração usa **voz da biblioteca do Google AI Studio** (https://aistudio.google.com/generate-speech, conta jacksonbueno.adv@gmail.com,
+> navegador do app no computador do titular): **Fola** (mulher) e **Daro** (homem), a mais humana possível: fala de conversa,
+> frases curtas, pausas e entonação naturais, instrução de estilo pedindo tom caloroso, sem ar de locutor.
+> **Proibido Chatterbox, Piper ou outra voz sintética, mesmo como reserva.** Sem acesso ao AI Studio: deixe roteiro e legenda
+> prontos, NÃO publique e avise o titular por PushNotification.
+
 ## Versão 2 (09/12/2026): TELA CHEIA, voz Gemini "Fola" e CTA qualificado (vale no lugar do que diz o contrário abaixo)
 Pedido do titular: vídeo em **tela cheia** (sem o "quadrado"/palco), **mais animação**, **CTA que faça a pessoa chamar** e **capa que fale por si**. Salvar tudo na pasta `ANIMACAO` (`C:\Users\Jackson Bueno\Documents\Jackson Bueno Advogados Projetos\VIDEOS\ANIMACAO`) sem perguntar, com `device_commit_files`.
 - **Vozes intercaladas (regra do titular, 09/12/2026):** os episódios alternam voz feminina e masculina. Ímpares (EP01, EP03…) = feminina **Fola**; pares (EP02, EP04…) = masculina **Daro** ("Confident and clear · Low pitch"). No AI Studio: painel direito → Speaker settings → escolher a voz (filtro Gender: Masculine/Feminine; deixe Language em "All languages", o filtro Portuguese esconde as vozes). Arquivos de voz: `epNN_voz_fola.wav` / `epNN_voz_daro.wav`.

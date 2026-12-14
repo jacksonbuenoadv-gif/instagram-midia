@@ -7,6 +7,13 @@ Português do Brasil, linguagem simples, sem juridiquês. O titular revisa depoi
 
 > **Série (09/12/2026):** a cada 3 Reels tradicionais, o próximo é um episódio da série "Casos do Dr. Jackson" (veja `reels/serie/README.md`). Episódios da série não entram na alternância painel/história abaixo.
 
+> ## REGRA DE NARRAÇÃO (ordem do titular, 14/12/2026). Vale acima de qualquer outro trecho deste guia e do texto da tarefa
+> Toda narração usa **voz da biblioteca do Google AI Studio** (https://aistudio.google.com/generate-speech, conta jacksonbueno.adv@gmail.com,
+> navegador do app no computador do titular): **Fola** (mulher) e **Daro** (homem), a mais humana possível: fala de conversa,
+> frases curtas, pausas e entonação naturais, instrução de estilo pedindo tom caloroso, sem ar de locutor.
+> **Proibido Chatterbox, Piper ou outra voz sintética, mesmo como reserva.** Sem acesso ao AI Studio: deixe roteiro e legenda
+> prontos, NÃO publique e avise o titular por PushNotification.
+
 ## Dois formatos de Reels, alternados (pedido do titular, 26/11/2026)
 Os Reels de quarta e sábado alternam entre dois formatos. Tudo o que vale para os dois (publicar às 12h, legenda, primeiro comentário,
 regra dos 90 dias para os clipes, verdade jurídica, `VISIBILIDADE.md`) continua igual.
