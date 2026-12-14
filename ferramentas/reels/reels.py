@@ -615,7 +615,7 @@ def checar_clipes(spec_path, beats):
     ant = sorted(d for d in os.listdir(base) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and lim <= d < hoje
                  and os.path.exists(os.path.join(base, d, "spec.json")))
     for d in ant:
-        velhos = set(_clipes(json.load(open(os.path.join(base, d, "spec.json")))["beats"]))
+        velhos = set(_clipes(json.load(open(os.path.join(base, d, "spec.json"))).get("beats", [])))
         comuns = sorted(velhos & set(usados))
         if comuns: erros.append(f"já usados no Reels de {d}: " + ", ".join(comuns))
     if erros:

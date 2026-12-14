@@ -1,0 +1,175 @@
+{
+ "tema": "Formigamento na mão por causa do trabalho dá direito? Pode ser doença ocupacional",
+ "estilo": "historia",
+ "voz": "mulher",
+ "legenda": "Formigamento na mão por causa do trabalho dá direito? ✋\n\nPode dar. Dormência que não passa pode ser síndrome do túnel do carpo e, se o trabalho causou ou ajudou a piorar, a lei pode tratar como doença do trabalho (Lei 8.213/91, arts. 20 e 21, I).\n\n⚠️ Sinais de alerta:\n🌙 Mão que adormece à noite\n🤏 Perda de força para segurar objetos\n🔁 Piora com movimento repetido\n\nDependendo do caso:\n➡️ CAT (art. 22)\n➡️ Estabilidade de 12 meses (art. 118)\n➡️ Indenização, se a empresa teve culpa (Constituição, art. 7º, XXVIII)\n\n📝 Procure um médico, guarde exames e atestados e anote o que você faz no serviço.\n\n👉 Quer entender o seu caso? Me chama no WhatsApp pelo link da bio.\n📲 Manda pra quem sente a mão formigar no trabalho.\n\n🌐 jacksonbueno.adv.br\n👨‍⚖️ Dr. Jackson Bueno · Advogado de acidente de trabalho e doença ocupacional · OAB/MG 211.217\n📍 Belo Horizonte/MG · atendimento em todo o Brasil\n\n#advogadodoencaocupacional #doencaocupacional #tuneldocarpo #ler #dort #formigamentonamao #direitodotrabalhador",
+ "beats": [
+  {
+   "kind": "cover",
+   "clip": "maos_massagem_dor",
+   "clip_start": 1.0,
+   "kicker": "DOR NO PUNHO E NA MÃO",
+   "parts": [
+    {
+     "t": "*Formigamento* na mão?",
+     "k": "formigamento"
+    },
+    {
+     "t": "O *trabalho* pode ser a causa",
+     "k": "trabalho"
+    }
+   ],
+   "badge": {
+    "photo": "fotos/jackson-gravata-recostado.jpg",
+    "box": [
+     330,
+     170,
+     770,
+     610
+    ],
+    "pos": [
+     870,
+     700
+    ]
+   },
+   "say": "Formigamento na mão por causa do trabalho dá direito?"
+  },
+  {
+   "kind": "papel",
+   "clip": "digitando_teclado_maos",
+   "clip_start": 1.0,
+   "rot": -3,
+   "kicker": "MUITA GENTE PENSA ASSIM",
+   "parts": [
+    {
+     "t": "“É só *cansaço*”",
+     "k": "cansaço"
+    }
+   ],
+   "sticker": {
+    "big": "NÃO",
+    "small": "É BEM ASSIM",
+    "pos": [
+     850,
+     380
+    ],
+    "k": "trabalhando",
+    "rot": 9
+   },
+   "say": "Muita gente pensa que é só cansaço. Dorme, sacode a mão, e segue trabalhando."
+  },
+  {
+   "kind": "texto",
+   "kicker": "ATENÇÃO AO SINAL",
+   "parts": [
+    {
+     "t": "Dormência que *não passa*",
+     "k": "dormência"
+    },
+    {
+     "t": "pode ser *túnel do carpo*",
+     "k": "síndrome"
+    }
+   ],
+   "say": "Só que dormência que não passa pode ser a síndrome do túnel do carpo, uma lesão do punho."
+  },
+  {
+   "kind": "texto",
+   "kicker": "A LEI DIZ",
+   "parts": [
+    {
+     "t": "Se o trabalho *causou* ou *piorou*,",
+     "k": "causou"
+    },
+    {
+     "t": "pode ser *doença do trabalho*",
+     "k": "lei"
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I",
+   "say": "E olha: se o trabalho causou, ou ajudou a piorar, a lei pode considerar doença do trabalho."
+  },
+  {
+   "kind": "foto",
+   "clip": "costura_maos_maquina",
+   "clip_start": 1.0,
+   "kicker": "FIQUE ATENTO",
+   "parts": [
+    {
+     "t": "Mesmo movimento *o dia inteiro*",
+     "k": "movimento"
+    }
+   ],
+   "sub": {
+    "t": "Produção, frigorífico, computador",
+    "k": "produção"
+   },
+   "say": "Quem faz o mesmo movimento o dia inteiro, na produção, no frigorífico ou no computador, precisa ficar atento."
+  },
+  {
+   "kind": "texto",
+   "kicker": "REGISTRO",
+   "parts": [
+    {
+     "t": "A empresa deve emitir a *CAT*",
+     "k": "empresa"
+    }
+   ],
+   "sub": {
+    "t": "Se não emitir: você, o sindicato ou o médico podem registrar",
+    "k": "ela"
+   },
+   "src": "Lei 8.213/91, art. 22",
+   "say": "Nesse caso, a empresa deve emitir a Cáti. E, se ela não emitir, você, o sindicato ou o médico podem registrar.",
+   "cap": "Nesse caso, a empresa deve emitir a CAT. E, se ela não emitir, você, o sindicato ou o médico podem registrar."
+  },
+  {
+   "kind": "texto",
+   "kicker": "DEPENDENDO DO CASO",
+   "parts": [
+    {
+     "t": "*Estabilidade* de 12 meses",
+     "k": "estabilidade"
+    },
+    {
+     "t": "e *indenização*, se houve culpa",
+     "k": "indenização"
+    }
+   ],
+   "src": "Lei 8.213/91, art. 118 · Constituição, art. 7º, XXVIII",
+   "say": "Dependendo do caso, você pode ter direito à estabilidade de doze meses. E à indenização, se a empresa teve culpa."
+  },
+  {
+   "kind": "texto",
+   "kicker": "GUARDE AS PROVAS",
+   "parts": [
+    {
+     "t": "Procure um *médico*",
+     "k": "médico"
+    },
+    {
+     "t": "Guarde *exames* e atestados",
+     "k": "exames"
+    },
+    {
+     "t": "Anote o que você *faz*",
+     "k": "anote"
+    }
+   ],
+   "size": 84,
+   "say": "Então faz assim: procure um médico, guarde os exames e os atestados, e anote o que você faz no serviço."
+  },
+  {
+   "kind": "fecho",
+   "photo": "fotos/jackson-gravata-olhar-camera.jpg",
+   "parts": [
+    {
+     "t": "Quer entender o *seu caso*?",
+     "k": "entender"
+    }
+   ],
+   "button_k": "WhatsApp",
+   "say": "Quer entender o seu caso? Me chama no WhatsApp, o contato tá na bio."
+  }
+ ]
+}
