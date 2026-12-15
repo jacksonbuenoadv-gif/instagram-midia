@@ -2,6 +2,7 @@
 
 | data | hora | problema |
 |---|---|---|
+| 2026-12-15 | 13:37 | travada: IG · Post do feed · diário 6h45 |
 | 2026-12-14 | 11:06 | travada: IG · Post do feed · diário 6h45 |
 | 2026-12-14 | 11:06 | travada: IG · Relatório semanal · seg 7h20 |
 | 2026-12-12 | 11:06 | falhou: IG · Reels · qua e sáb 12h às 11:10 (limite de uso) |
