@@ -1,0 +1,43 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-escritorio-maos-unidas-notebook_vertical.jpg", "filter": "duotone",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Descobri a doença *depois de sair* da empresa. Tenho direito?",
+   "sub": "Dor, formigamento ou perda de audição que só apareceu depois da demissão."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "haver direitos",
+   "paragraphs": ["Se a doença **tem ligação com o trabalho** que você fazia, descobrir depois da demissão **não apaga** o direito.", "O TST admite **estabilidade de 12 meses** quando a doença é constatada depois da dispensa e tem relação com o contrato."],
+   "src": "Lei 8.213/91, art. 118 · Súmula 378, II, TST"},
+  {"type": "cards", "title": "O que *ajuda* e o que *pesa*",
+   "cards": [
+    {"code": "AJUDA", "tag": "provas a favor", "ok": true, "items": [
+      {"y": true, "text": "Sintomas ou exames de quando ainda trabalhava"},
+      {"y": true, "text": "Função com esforço, ruído, poeira ou pressão"},
+      {"y": true, "text": "Laudo ligando a doença ao serviço"}]},
+    {"code": "PESA", "tag": "dificulta o caso", "ok": false, "items": [
+      {"y": false, "text": "Doença sem relação com a função"},
+      {"y": false, "text": "Nenhum documento da época do contrato"},
+      {"y": false, "text": "Deixar o tempo passar"}]}],
+   "tip": "Cada caso depende de perícia e de provas."},
+  {"type": "list", "kicker": "O QUE PODE SER PEDIDO", "title": "Caminhos para *buscar seus direitos*",
+   "items": [
+    {"b": "Reintegração ou salários", "span": "do período da estabilidade, conforme o caso."},
+    {"b": "Indenização", "span": "por dano moral, material ou pensão, em regra se houver culpa da empresa ou atividade de risco."},
+    {"b": "Benefício e CAT", "span": "no INSS, se a doença for reconhecida como do trabalho."},
+    {"b": "Dispensa discriminatória", "span": "se a doença for grave e a demissão tiver esse motivo."}],
+   "src": "Lei 8.213/91, arts. 20 e 21 · Lei 9.029/95 · Súmula 443 TST"},
+  {"type": "checklist", "kicker": "O QUE FAZER AGORA", "title": "Junte as *provas*",
+   "items": [
+    {"t": "Exames e laudos com data", "small": "do mais antigo ao mais recente"},
+    {"t": "ASO e documentos da empresa", "small": "admissional, periódicos e demissional"},
+    {"t": "Provas da sua função", "small": "horário, tarefas, ruído, peso, repetição"},
+    {"t": "CAT", "small": "se a empresa não emitiu, você, o médico ou o sindicato podem registrar"}]},
+  {"type": "text", "kicker": "ATENÇÃO AO PRAZO", "title": "Não deixe *para depois*",
+   "paragraphs": ["Para ir à Justiça do Trabalho, o limite é de **2 anos depois do fim do contrato**. Em regra, a contagem leva em conta **quando você soube da doença**.", "Quanto antes você agir, **mais fácil é provar** a ligação com o trabalho."],
+   "src": "CF, art. 7º, XXIX · Lei 8.213/91, art. 22, §2º"},
+  {"type": "cta", "title": "Descobriu a doença *depois da demissão?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
