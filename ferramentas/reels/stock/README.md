@@ -46,6 +46,53 @@ Reduzidos para 720x1280, 30 fps, sem áudio. Use o nome do arquivo sem `.mp4` no
 | medica_exames_papel | médica analisando exames na mesa | exames, laudo, atestado | 7579338 |
 | trabalhador_estresse_maos | homem estressado com as mãos na cabeça no trabalho | ansiedade, burnout, depressão | 7640684 |
 | homem_cabeca_nas_maos | homem sentado com a cabeça nas mãos | depressão, crise de pânico, burnout | 8555702 |
+| escada_homem_subindo | homem subindo em escada dobrável em casa | queda de escada | 7647463 |
+| reforma_trabalhador_macacao | trabalhador de macacão sobre escada na obra | obra, queda, reforma | 6195529 |
+| escada_pintor_parede | trabalhador em pé no alto de escada na parede | queda de escada, altura | 6474181 |
+| mao_enfaixada_homem | homem com a mão enfaixada olhando o ferimento | corte, acidente na mão | 6520250 |
+| mao_curativo_repouso | homem com curativo na mão em repouso | acidente na mão, afastamento | 6520252 |
+| tornozelo_imobilizado | mãos ajustando tornozeleira no pé machucado | queda, torção, fratura | 7986039 |
+| torno_mecanico_maos | mãos operando torno mecânico | acidente com máquina, metalúrgico | 35772589 |
+| serra_fita_luva | mão com luva cortando em máquina de serra | frigorífico, máquina, amputação | 40624671 |
+| metalurgico_torno | operador em torno na oficina industrial | indústria, máquina | 29837690 |
+| fabrica_cnc_corredor | trabalhador no corredor de fábrica com máquinas | indústria | 40005831 |
+| caminhao_vermelho_cidade | caminhão e carros em rua | caminhoneiro, trânsito | 27555381 |
+| patio_carretas_entardecer | carretas paradas em pátio ao entardecer | caminhoneiro, jornada, espera | 34479231 |
+| tunel_mina_iluminado | galeria subterrânea iluminada com degraus | mineração, silicose | 37003842 |
+| acougueiro_cortando_carne | trabalhador de avental cortando carne | frigorífico, açougue, LER | 8477266 |
+| carne_moida_maos | mãos com luva manipulando carne | frigorífico | 39519845 |
+| acougueiro_luvas_peca | açougueiro segurando peça de carne | frigorífico | 8477216 |
+| moto_por_do_sol_cidade | motociclista parado na cidade ao pôr do sol | motoboy, trajeto | 35674878 |
+| moto_retrovisor_rua | visão do guidão e retrovisor de moto na rua | acidente de moto, trajeto | 29977292 |
+| professora_lousa_alunos | professora escrevendo na lousa com alunos | professores, voz, ombro | 5897650 |
+| professora_escrevendo_costas | professora de costas escrevendo no quadro | professores, dor no ombro | 5897643 |
+| professora_explicando | professora falando para alunos | professores, perda da voz | 5904545 |
+| callcenter_headset_equipe | atendentes com headset no call center | telemarketing | 7683268 |
+| callcenter_digitando | atendentes digitando com headset | telemarketing, LER | 8865597 |
+| callcenter_supervisor | atendente digitando e supervisor atrás | metas, assédio moral | 8865592 |
+| atendente_headset_cansado | atendente com headset levando a mão ao ouvido | telemarketing, audição, estresse | 7686341 |
+| costas_bandagem | homem de costas com bandagens na coluna | dor nas costas, hérnia | 6095375 |
+| empilhadeira_armazem | trabalhador sobre empilhadeira no armazém | queda, armazém, logística | 41467079 |
+| esmerilhadeira_faiscas | operário de capacete cortando metal com faíscas | indústria, ruído, corte | 30172575 |
+| solda_estaleiro | soldador em galpão industrial | solda, fumos, indústria | 37778149 |
+| solda_ferragem_noite | trabalhador soldando ferragem | solda, obra | 36179482 |
+| medico_conversa_corredor | médico conversando no corredor do hospital | atestado, laudo | 6130239 |
+| paciente_leito_hospital | paciente deitada em leito de hospital | internação, acidente grave | 6130226 |
+| equipe_saude_paramentada | profissionais de saúde paramentados | enfermagem | 6998542 |
+| braco_soro_leito | braço com acesso venoso no leito | internação | 6688055 |
+| assinatura_documento_mesa | mãos assinando documento | rescisão, contrato, CAT | 8731553 |
+| assinatura_papel_close | mãos assinando papel em close | documentos, demissão | 34719410 |
+| enfermeira_prancheta | enfermeira com prancheta no hospital | enfermagem | 6130561 |
+| enfermeira_bracos_cruzados | enfermeira de braços cruzados | enfermagem | 6130562 |
+| enfermagem_plantao_noite | equipe de enfermagem em plantão | adicional noturno, enfermagem | 8460288 |
+| torre_trabalhador_altura | trabalhador no topo de torre metálica | trabalho em altura | 33089559 |
+| poste_eletricista_cidade | eletricista pendurado em poste | choque, periculosidade | 31647956 |
+| alpinista_industrial_fachada | trabalhadores em cordas na fachada | trabalho em altura | 35183516 |
+| cesto_aereo_eletricista | trabalhador em cesto aéreo no poste | eletricista, altura | 34679311 |
+| esfregao_piso_close | esfregão limpando o piso | piso molhado, escorregão | 6195518 |
+| faxineira_balde | mulher de macacão limpando com balde | limpeza, insalubridade | 6195519 |
+| equipe_poste_rede | equipe de rede trabalhando em poste | eletricidade, risco | 31044647 |
+| caminhao_cesto_rua | caminhão com cesto aéreo na rua | eletricidade, altura | 40746397 |
 
 Para ampliar o banco: `python3 ferramentas/reels/baixar_clip.py <link do Pexels> <nome> "<o que mostra>" "<bom para>"`
 (baixa, reduz para 720x1280/30 fps sem áudio e acrescenta a linha nesta tabela). Exige acesso a www.pexels.com e videos.pexels.com;
