@@ -139,6 +139,13 @@ Crie `reels/<AAAA-MM-DD>/spec.json` seguindo o modelo `reels/2026-11-12/spec.jso
   Se não houver clipes inéditos suficientes, gere com `--permitir-repetidos` e acrescente à notificação final
   "(vídeos repetidos: não consegui baixar clipes novos — liberar pexels.com nas configurações)".
 
+> **Ordem do titular (16/12/2026): não repetir vídeos.** Antes de cada Reels, confira quantos clipes do banco não foram usados nos últimos 90 dias.
+> Se não houver um inédito e ligado à fala para CADA cena, busque clipes novos ANTES de escrever o spec (não use `--permitir-repetidos` sem tentar).
+> Como buscar (funciona): no navegador integrado, abra `https://www.pexels.com/search/videos/<termo em inglês>/?orientation=portrait`;
+> pelo `javascript_tool`, leia o JSON `__NEXT_DATA__` da página e pegue os links `video_files` 720x1280 (`videos.pexels.com/video-files/...mp4`).
+> Depois, `python3 ferramentas/reels/baixar_clip.py <link .mp4> <nome> "<mostra>" "<bom para>"` (videos.pexels.com é acessível daqui; www.pexels.com não).
+> Confira o quadro (sem marca, texto estrangeiro ou cena chocante), apague os `_conferir_*.jpg` e faça commit. Meta: banco com 150 clipes ou mais.
+
 ## 4. Legenda (copy)
 Curta, fácil de ler, com ícones e hashtags. Modelo:
 ```
