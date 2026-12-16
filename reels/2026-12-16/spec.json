@@ -1,0 +1,180 @@
+{
+ "tema": "Caiu no trabalho: a empresa tem que indenizar?",
+ "estilo": "historia",
+ "voz": "dupla",
+ "legenda": "Caiu no trabalho e se machucou? A empresa tem que indenizar? 🦺\n\nPode ter que indenizar, se teve culpa ou se a atividade é de risco (Constituição, art. 7º, XXVIII; STF, Tema 932). Depende do caso.\n\n⚠️ O que saber:\n🦺 Queda a serviço que causa lesão e afeta a capacidade de trabalho é acidente de trabalho (Lei 8.213/91, art. 19)\n📋 A empresa deve emitir a CAT até o 1º dia útil seguinte (art. 22)\n📆 Em regra, 12 meses de estabilidade após o afastamento acidentário (art. 118; Súmula 378 do TST)\n\n📝 Guarde atestados, exames, fotos do local e o nome de quem viu.\n\n👉 Quer entender o seu caso? Me chama no WhatsApp pelo link da bio.\n📲 Manda pra quem trabalha em altura.\n\n🌐 jacksonbueno.adv.br\n👨‍⚖️ Dr. Jackson Bueno · Advogado de acidente de trabalho e doença ocupacional · OAB/MG 211.217\n📍 Belo Horizonte/MG · atendimento em todo o Brasil\n\n#advogadoacidentedetrabalho #acidentedetrabalho #quedanotrabalho #construcaocivil #trabalhoemaltura #direitodotrabalhador",
+ "beats": [
+  {
+   "kind": "impacto",
+   "voz": "mulher",
+   "clip": "obra_ferragem_laje",
+   "clip_start": 1.0,
+   "big": [
+    "CAIU NO",
+    "*TRABALHO?*"
+   ],
+   "selo": "A EMPRESA PODE TER QUE PAGAR",
+   "dor": [
+    540,
+    640
+   ],
+   "badge": {
+    "photo": "fotos/jackson-gravata-recostado.jpg",
+    "box": [
+     330,
+     170,
+     770,
+     610
+    ],
+    "pos": [
+     870,
+     700
+    ]
+   },
+   "say": "Caiu no trabalho e se machucou? A empresa tem que indenizar?",
+   "cap": null
+  },
+  {
+   "kind": "foto",
+   "voz": "homem",
+   "clip": "obra_escoras_peao",
+   "clip_start": 1.0,
+   "kicker": "A RESPOSTA",
+   "parts": [
+    {
+     "t": "Pode ter que *indenizar*",
+     "k": "indenizar"
+    },
+    {
+     "t": "Depende do *caso*",
+     "k": "depende"
+    }
+   ],
+   "say": "Pode ter que indenizar, sim. Mas depende do caso."
+  },
+  {
+   "kind": "foto",
+   "voz": "mulher",
+   "clip": "obra_peao_abaixado",
+   "clip_start": 1.0,
+   "kicker": "ATENÇÃO",
+   "parts": [
+    {
+     "t": "Queda a serviço é *acidente de trabalho*",
+     "k": "acidente"
+    }
+   ],
+   "say": "E queda no serviço, que machuca e te atrapalha de trabalhar, é acidente de trabalho.",
+   "src": "Lei 8.213/91, art. 19"
+  },
+  {
+   "kind": "foto",
+   "voz": "homem",
+   "clip": "obra_equipe_concreto",
+   "clip_start": 1.0,
+   "kicker": "TRABALHO EM ALTURA",
+   "parts": [
+    {
+     "t": "Acima de *2 metros*",
+     "k": "dois"
+    },
+    {
+     "t": "treinamento e *proteção*",
+     "k": "proteção"
+    }
+   ],
+   "say": "Acima de dois metros, com risco de cair, a empresa precisa dar treinamento e proteção contra queda.",
+   "src": "NR-35"
+  },
+  {
+   "kind": "foto",
+   "voz": "mulher",
+   "clip": "medica_exames_papel",
+   "clip_start": 1.0,
+   "kicker": "REGISTRO",
+   "parts": [
+    {
+     "t": "A empresa deve emitir a *CAT*",
+     "k": "empresa"
+    }
+   ],
+   "say": "A empresa tem que emitir a Cáti até o primeiro dia útil seguinte. Se não emitir, você, o sindicato ou o médico podem registrar.",
+   "cap": "A empresa tem que emitir a CAT até o primeiro dia útil seguinte. Se não emitir, você, o sindicato ou o médico podem registrar.",
+   "sub": {
+    "t": "Se não emitir: você, o sindicato ou o médico",
+    "k": "sindicato"
+   },
+   "src": "Lei 8.213/91, art. 22"
+  },
+  {
+   "kind": "foto",
+   "voz": "homem",
+   "clip": "armazem_caixa_pesada",
+   "clip_start": 1.0,
+   "kicker": "EM REGRA",
+   "parts": [
+    {
+     "t": "*Estabilidade* de 12 meses",
+     "k": "estabilidade"
+    }
+   ],
+   "say": "Em regra, quem fica mais de quinze dias afastado, recebendo o benefício por acidente, tem doze meses de estabilidade depois que volta.",
+   "src": "Lei 8.213/91, art. 118 · TST, Súmula 378"
+  },
+  {
+   "kind": "foto",
+   "voz": "mulher",
+   "clip": "carregando_caixas",
+   "clip_start": 1.0,
+   "kicker": "INDENIZAÇÃO",
+   "parts": [
+    {
+     "t": "Se houve *culpa* da empresa",
+     "k": "culpa"
+    },
+    {
+     "t": "ou atividade de *risco*",
+     "k": "risco"
+    }
+   ],
+   "say": "E a indenização pode valer se a empresa teve culpa, ou se a atividade é de risco.",
+   "src": "Constituição, art. 7º, XXVIII · STF, Tema 932"
+  },
+  {
+   "kind": "foto",
+   "voz": "homem",
+   "clip": "medico_consulta",
+   "clip_start": 1.0,
+   "kicker": "GUARDE AS PROVAS",
+   "parts": [
+    {
+     "t": "*Atestados* e exames",
+     "k": "atestados"
+    },
+    {
+     "t": "*Fotos* do local",
+     "k": "fotos"
+    },
+    {
+     "t": "Nome de *quem viu*",
+     "k": "viu"
+    }
+   ],
+   "say": "Então guarda tudo: atestados, exames, fotos do local e o nome de quem viu a queda.",
+   "size": 84
+  },
+  {
+   "kind": "fecho",
+   "voz": "mulher",
+   "photo": "fotos/jackson-gravata-olhar-camera.jpg",
+   "parts": [
+    {
+     "t": "Quer entender o *seu caso*?",
+     "k": "entender"
+    }
+   ],
+   "button_k": "WhatsApp",
+   "say": "Quer entender o seu caso? Me chama no WhatsApp, o contato tá na bio. E manda pra quem trabalha em altura."
+  }
+ ]
+}
