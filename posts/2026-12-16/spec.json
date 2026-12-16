@@ -1,0 +1,46 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-gravata-olhar-camera.jpg", "filter": "quente",
+   "kicker": "ACIDENTE DE TRAJETO",
+   "title": "Bati de moto *indo para o trabalho.* Tenho direito?",
+   "sub": "Vale também para a volta para casa."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "SIM", "big_label": "em regra, há direitos",
+   "paragraphs": ["O acidente no caminho de casa para o trabalho, ou na volta, é **equiparado a acidente de trabalho**.", "Vale para **qualquer meio de transporte**, inclusive a sua própria moto."],
+   "src": "Lei 8.213/91, art. 21, IV, d"},
+  {"type": "list", "kicker": "COM CARTEIRA ASSINADA", "title": "O que você *pode ter*",
+   "items": [
+    {"b": "CAT", "span": "o registro oficial do acidente."},
+    {"b": "Benefício B91", "span": "se ficar mais de 15 dias afastado, sem carência."},
+    {"b": "Estabilidade de 12 meses", "span": "depois que o benefício B91 termina."},
+    {"b": "Auxílio-acidente", "span": "se ficar sequela que reduza sua capacidade de trabalho."}],
+   "src": "Lei 8.213/91, arts. 22, 26, 59, 86 e 118 · Súmula 378 TST"},
+  {"type": "options", "title": "E a empresa *paga indenização?*",
+   "intro": "Não é automático. Veja a diferença:",
+   "options": [
+    {"b": "No trajeto", "span": "Em regra, a empresa só responde se contribuiu para o acidente. Ex.: transporte fornecido por ela."},
+    {"b": "Em serviço", "span": "Motoboy em entrega: a atividade de risco pode gerar responsabilidade mesmo sem culpa (STF, Tema 932)."}],
+   "warn": "Quem causou a batida também pode ter de indenizar (Código Civil, arts. 186 e 927)."},
+  {"type": "cards", "title": "O que *ajuda* e o que *pesa*",
+   "cards": [
+    {"code": "AJUDA", "tag": "provas a favor", "ok": true, "items": [
+      {"y": true, "text": "Horário compatível com a sua jornada"},
+      {"y": true, "text": "Caminho que você costuma fazer"},
+      {"y": true, "text": "Socorro, boletim e testemunhas"}]},
+    {"code": "PESA", "tag": "dificulta o caso", "ok": false, "items": [
+      {"y": false, "text": "Desvio grande por motivo pessoal"},
+      {"y": false, "text": "Horário sem ligação com o serviço"},
+      {"y": false, "text": "Nenhum registro do que aconteceu"}]}],
+   "tip": "Cada caso depende das provas."},
+  {"type": "checklist", "kicker": "O QUE FAZER AGORA", "title": "Junte as *provas*",
+   "items": [
+    {"t": "Prontuário e exames", "small": "conte no atendimento que ia ou voltava do trabalho"},
+    {"t": "Boletim de ocorrência", "small": "com horário e local da batida"},
+    {"t": "Fotos, mensagens e testemunhas", "small": "ponto, localização do celular, quem socorreu"},
+    {"t": "CAT", "small": "se a empresa não emitir, você, o médico ou o sindicato podem registrar"}]},
+  {"type": "cta", "title": "Sofreu acidente *indo para o trabalho?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho.",
+   "button": "Envie para um colega de moto"}
+ ]
+}
