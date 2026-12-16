@@ -7,3 +7,4 @@
 | 2026-12-14 | 11:06 | travada: IG · Relatório semanal · seg 7h20 |
 | 2026-12-12 | 11:06 | falhou: IG · Reels · qua e sáb 12h às 11:10 (limite de uso) |
 | 2026-12-12 | 11:06 | falhou: IG · Story do Reels · qua e sáb 18h às 17:57 (limite de uso) |
+| 2026-12-16 | 09:37 | travada: IG · Responder comentários · diário 19h40 |
