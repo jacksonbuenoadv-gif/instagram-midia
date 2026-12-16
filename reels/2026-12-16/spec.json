@@ -61,7 +61,7 @@
    "parts": [
     {
      "t": "Queda a serviço é *acidente de trabalho*",
-     "k": "acidente"
+     "k": "queda"
     }
    ],
    "say": "E queda no serviço, que machuca e te atrapalha de trabalhar, é acidente de trabalho.",
@@ -115,7 +115,7 @@
    "parts": [
     {
      "t": "*Estabilidade* de 12 meses",
-     "k": "estabilidade"
+     "k": "regra"
     }
    ],
    "say": "Em regra, quem fica mais de quinze dias afastado, recebendo o benefício por acidente, tem doze meses de estabilidade depois que volta.",
