@@ -1,0 +1,50 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-escritorio-olhando-notebook_vertical.jpg", "filter": "",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Perdi a voz por causa do trabalho. *Tenho direito?*",
+   "sub": "Rouquidão em professores, telemarketing e quem fala o dia todo."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Se o trabalho **causou ou ajudou a piorar** o problema na voz, ele pode ser tratado como **acidente de trabalho**.", "Não precisa ser a única causa. Quem confirma a ligação é a **perícia**, com base em provas."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "SINAIS DE SOBRECARGA", "title": "O que *força a voz*",
+   "items": [
+    {"b": "Falar muito sem pausa", "span": "aulas, ligações, atendimento ou vendas em sequência."},
+    {"b": "Falar por cima do barulho", "span": "sala barulhenta, turma cheia ou acústica ruim."},
+    {"b": "Ar irritante", "span": "poeira, fumaça, solventes ou ar muito seco."},
+    {"b": "Pressão e metas", "span": "sem tempo para beber água ou descansar a voz."}],
+   "src": "Portaria GM/MS 1.999/2023 (nódulos e distúrbios da voz)"},
+  {"type": "cards", "title": "O que *ajuda* e o que *pesa*",
+   "cards": [
+    {"code": "AJUDA", "tag": "provas a favor", "ok": true, "items": [
+      {"y": true, "text": "Exame das cordas vocais e laudo médico"},
+      {"y": true, "text": "Atestados por rouquidão durante o contrato"},
+      {"y": true, "text": "Prova de jornada, turmas ou volume de ligações"}]},
+    {"code": "PESA", "tag": "dificulta o caso", "ok": false, "items": [
+      {"y": false, "text": "Rouquidão passageira, sem afetar o trabalho"},
+      {"y": false, "text": "Outra causa que explique tudo sozinha"},
+      {"y": false, "text": "Nenhum registro médico da época"}]}],
+   "tip": "Cada caso depende de perícia e de provas."},
+  {"type": "list", "kicker": "PARA QUEM É CLT", "title": "O que você *pode ter direito*",
+   "items": [
+    {"b": "Benefício B91", "span": "do INSS, se o afastamento passar de 15 dias."},
+    {"b": "Estabilidade de 12 meses", "span": "em regra, após o fim do B91."},
+    {"b": "Auxílio-acidente", "span": "se ficar sequela que reduza a capacidade para o seu trabalho."},
+    {"b": "Indenização", "span": "em regra, se houver culpa da empresa ou atividade de risco."}],
+   "src": "Lei 8.213/91, arts. 59, 86 e 118 · Súmula 378 TST"},
+  {"type": "checklist", "kicker": "O QUE FAZER AGORA", "title": "Cuide da voz e das *provas*",
+   "items": [
+    {"t": "Procure um otorrino", "small": "principalmente se a rouquidão passar de duas semanas"},
+    {"t": "Peça a CAT", "small": "se a empresa negar, você, o médico ou o sindicato podem registrar"},
+    {"t": "Guarde laudos e atestados", "small": "e os exames da empresa (ASO)"},
+    {"t": "Anote a sua rotina", "small": "horas falando, pausas, barulho e colegas que viram"}]},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Prazo e *diferenças*",
+   "paragraphs": ["**Telemarketing:** a NR-17 manda dar água de graça e adotar cuidados com a voz.", "**Professor concursado:** servidor com regime próprio segue outras regras.", "**Justiça do Trabalho:** em regra, até **2 anos depois do fim do contrato**."],
+   "src": "NR-17, Anexo II · CF, art. 7º, XXIX"},
+  {"type": "cta", "title": "Sua voz falhou *por causa do trabalho?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para um colega"}
+ ]
+}
