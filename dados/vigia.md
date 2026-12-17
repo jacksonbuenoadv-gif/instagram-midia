@@ -9,3 +9,4 @@
 | 2026-12-12 | 11:06 | falhou: IG · Story do Reels · qua e sáb 18h às 17:57 (limite de uso) |
 | 2026-12-16 | 09:37 | travada: IG · Responder comentários · diário 19h40 |
 | 2026-12-16 | 13:37 | travada: IG · Post do feed · diário 6h45 |
+| 2026-12-17 | 09:37 | travada: IG · Responder comentários · diário 19h40 |
