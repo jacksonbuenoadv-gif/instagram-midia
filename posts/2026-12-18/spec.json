@@ -1,0 +1,49 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-gravata-mao-na-gravata.jpg", "filter": "pb",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me acidentei sem carteira assinada. *Tenho direito?*",
+   "sub": "Trabalho informal, sem registro ou \"sem contrato\"."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ter direito, sim",
+   "paragraphs": ["A falta de registro **não apaga o acidente** nem o vínculo de quem trabalhava de fato para a empresa.", "O primeiro passo é **provar que existia trabalho**. Depois, o caso segue como acidente de trabalho."],
+   "src": "Lei 8.213/91, art. 19 · CLT, arts. 2º e 3º"},
+  {"type": "list", "kicker": "VÍNCULO SEM REGISTRO", "title": "Quando há *vínculo*, mesmo sem carteira",
+   "items": [
+    {"b": "Trabalho com rotina", "span": "dias e horários que se repetem."},
+    {"b": "Recebimento", "span": "salário, diária ou Pix, mesmo \"por fora\"."},
+    {"b": "Ordens e cobrança", "span": "alguém manda, fiscaliza e cobra."},
+    {"b": "Você mesmo faz o serviço", "span": "não manda outra pessoa no seu lugar."}],
+   "src": "CLT, art. 3º"},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Quem se acidenta sem registro pode agir em duas frentes.",
+   "options": [
+    {"b": "Comunicar o acidente (CAT)", "span": "Se a empresa não emitir, você, o médico ou o sindicato podem registrar."},
+    {"b": "Ação trabalhista", "span": "Pede o reconhecimento do vínculo, as verbas e, se for o caso, a indenização."}],
+   "warn": "Cada caso depende de provas. Não há resultado garantido."},
+  {"type": "checklist", "kicker": "PROVAS", "title": "Junte as *provas* desde já",
+   "items": [
+    {"t": "Conversas e áudios", "small": "ordens, escalas, horários e cobranças"},
+    {"t": "Comprovantes de pagamento", "small": "Pix, transferências, recibos e extratos"},
+    {"t": "Registro médico do acidente", "small": "prontuário, atestados e fotos do local"},
+    {"t": "Nome de testemunhas", "small": "colegas, clientes ou vizinhos que viram"}]},
+  {"type": "cards", "title": "O que *ajuda* e o que *pesa*",
+   "cards": [
+    {"code": "AJUDA", "tag": "se o vínculo for provado", "ok": true, "items": [
+      {"y": true, "text": "Registro retroativo e verbas do contrato"},
+      {"y": true, "text": "Estabilidade de 12 meses, em regra, após o B91"},
+      {"y": true, "text": "Indenização, se houver culpa da empresa"}]},
+    {"code": "PESA", "tag": "dificulta o caso", "ok": false, "items": [
+      {"y": false, "text": "Nenhuma prova de que você trabalhava ali"},
+      {"y": false, "text": "Serviço de um dia só, sem rotina"},
+      {"y": false, "text": "Deixar o tempo passar e perder provas"}]}],
+   "tip": "Cada caso depende de perícia e de provas."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Prazo e *cuidados*",
+   "paragraphs": ["**Prazo:** em regra, até **2 anos depois do fim do trabalho**, olhando os últimos 5 anos.", "**Justiça do Trabalho:** é ela que julga a indenização por acidente de trabalho.", "**Autônomo de verdade** (sem ordens nem horário) tem outro caminho. Depende da análise."],
+   "src": "CF, art. 7º, XXIX · Súmula Vinculante 22 do STF"},
+  {"type": "cta", "title": "Se acidentou *sem registro?*",
+   "text": "Não assine nada sem entender. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"}
+ ]
+}

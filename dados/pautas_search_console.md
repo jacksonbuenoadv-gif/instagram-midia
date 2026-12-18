@@ -30,5 +30,6 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Descobri a doença depois de sair da empresa: tenho direito? (estabilidade Súmula 378, II; busca de pergunta) | — | 15/12/2026 |
 | Bati de moto indo para o trabalho: tenho direito? (acidente de trajeto, motoboy; busca de pergunta) | — | 16/12/2026 |
 | Perdi a voz por causa do trabalho: tenho direito? (rouquidão, nódulo vocal; professores e telemarketing; busca de pergunta) | — | 17/12/2026 |
+| Me acidentei sem carteira assinada: tenho direito? (vínculo sem registro, CAT, ação trabalhista; busca de pergunta) | — | 18/12/2026 |
 
 Atualize a coluna "Já postado?" quando publicar um tema.
