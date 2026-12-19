@@ -1,0 +1,6 @@
+media_id: 18028305686715409
+link: https://www.instagram.com/p/DhIQDpyiJaK/
+publicado: 2026-12-19 (reserva das 8h40)
+ATENCAO: a legenda publicada ficou errada ("sha256:PLACEHOLDER") por erro de execucao. O Windsor (login do Instagram) nao edita nem apaga midia.
+O texto correto esta em legenda.txt e foi colocado como primeiro comentario (comment id 18129810085931040). Comentario de engajamento: 18005923224059452.
+Acao do titular: editar a legenda no app do Instagram colando o conteudo de legenda.txt e, depois, apagar o comentario com o texto repetido.

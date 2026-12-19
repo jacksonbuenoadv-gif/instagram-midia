@@ -41,7 +41,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-12-16 | ACIDENTE: "Bati de moto indo para o trabalho: tenho direito?" (acidente de trajeto; publicado 16/12 pela reserva das 8h40, media 18125985416323640) | feito |
 | 2026-12-17 | DOENÇA: "Perdi a voz por causa do trabalho: tenho direito?" (rouquidão; professores e telemarketing; publicado 17/12 pela reserva das 8h40, media 17959451676267050) | feito |
 | 2026-12-18 | ACIDENTE: "Me acidentei sem carteira assinada: tenho direito?" (vínculo sem registro, CAT, ação trabalhista; publicado 18/12 pela reserva das 8h40) | feito |
-| 2026-12-19 | DOENÇA: "Dor no pescoço por causa do trabalho dá direito?" (cervicalgia; Portaria GM/MS 1.999/2023; publicado 19/12 pela reserva das 8h40) | feito |
+| 2026-12-19 | DOENÇA: "Dor no pescoço por causa do trabalho dá direito?" (cervicalgia; Portaria GM/MS 1.999/2023; publicado 19/12 pela reserva das 8h40, media 18028305686715409; LEGENDA PUBLICADA ERRADA, corrigir no app com posts/2026-12-19/legenda.txt) | feito |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
