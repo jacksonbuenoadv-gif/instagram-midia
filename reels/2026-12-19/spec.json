@@ -1,0 +1,175 @@
+{
+ "tema": "Falta de ar e tosse por poeira no trabalho pode ser silicose (doença do trabalho)",
+ "estilo": "painel",
+ "voz": "mulher",
+ "legenda": "Falta de ar e tosse por causa da poeira do trabalho dá direito? 😮‍💨\n\nPode dar. A silicose, causada pela poeira de sílica (mineração, fundição, obra, pedreira), é doença do trabalho e pode aparecer anos depois de começar a respirar poeira (Lei 8.213/91, art. 20, e Decreto 3.048/99, Anexo II). Cada caso depende de exames e do histórico de trabalho. 🏭\n\n⚠️ Sinais de alerta:\n😮 Falta de ar até pra subir uma escada\n🤧 Tosse que não passa\n😔 Cansaço e aperto no peito\n\n✅ O trabalho não precisa ser a única causa: se ajudou a causar ou a piorar a doença, também pode contar (art. 21, I).\n\nVocê pode ter direito a:\n➡️ CAT, como em qualquer doença do trabalho (art. 22)\n➡️ Estabilidade de 12 meses, quando há afastamento por doença do trabalho (art. 118)\n➡️ Indenização, se a empresa teve culpa (Constituição, art. 7º, XXVIII)\n\n📝 Procure um médico e faça exames, guarde os laudos e anote onde e por quanto tempo você trabalhou com poeira.\n\n👉 Me chama no WhatsApp: o contato está no link da bio. Me conta o seu caso que eu te digo o que fazer.\n📲 Manda pra quem trabalha com poeira.\n\n🌐 jacksonbueno.adv.br\n👨‍⚖️ Dr. Jackson Bueno · Advogado de acidente de trabalho e doença ocupacional · OAB/MG 211.217\n📍 Belo Horizonte/MG · atendimento em todo o Brasil\n\n#advogadodoencaocupacional #doencaocupacional #silicose #faltadear #mineracao #saudedotrabalhador",
+ "beats": [
+  {
+   "kind": "hook",
+   "clip": "esmerilhadeira_faiscas",
+   "clip_start": 1.0,
+   "pill": "POEIRA NO PULMÃO",
+   "pill_emoji": "😮",
+   "line1": "FALTA DE AR",
+   "line2": "NO TRABALHO?",
+   "key": "falta",
+   "say": "Falta de ar e tosse por causa da poeira do trabalho?",
+   "voz": "mulher"
+  },
+  {
+   "kind": "cover",
+   "clip": "tunel_mina_iluminado",
+   "clip_start": 1.0,
+   "pill": "POEIRA E FALTA DE AR",
+   "pill_emoji": "😮",
+   "pre": "Falta de ar por poeira pode ser",
+   "big1": "DOENÇA DO",
+   "big2": "TRABALHO",
+   "key": "doença",
+   "badge": {
+    "photo": "fotos/jackson-retrato-terno.jpg",
+    "box": [
+     330,
+     80,
+     1030,
+     780
+    ]
+   },
+   "say": "Pois é: isso pode ser doença do trabalho, sim.",
+   "cap": null,
+   "voz": "mulher"
+  },
+  {
+   "kind": "montage",
+   "say": "Poeira de mina, de metal, de solda, e você respirando isso todo dia.",
+   "segments": [
+    {
+     "clip": "fabrica_cnc_corredor",
+     "clip_start": 1.0,
+     "text": "POEIRA DE MINA"
+    },
+    {
+     "clip": "metalurgico_torno",
+     "clip_start": 1.0,
+     "text": "POEIRA DE METAL",
+     "key": "metal"
+    },
+    {
+     "clip": "solda_estaleiro",
+     "clip_start": 1.0,
+     "text": "FUMAÇA DE SOLDA",
+     "key": "solda"
+    }
+   ],
+   "voz": "mulher"
+  },
+  {
+   "kind": "card",
+   "header": "SINAIS DE ALERTA",
+   "n": 1,
+   "total": 3,
+   "emoji": "😮",
+   "title": "FALTA DE AR",
+   "sub": "até pra subir escada",
+   "say": "Falta de ar até pra subir uma escada.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "card",
+   "header": "SINAIS DE ALERTA",
+   "n": 2,
+   "total": 3,
+   "emoji": "🤧",
+   "title": "TOSSE",
+   "sub": "que não passa",
+   "say": "Uma tosse que não passa nunca.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "card",
+   "header": "SINAIS DE ALERTA",
+   "n": 3,
+   "total": 3,
+   "emoji": "😔",
+   "title": "CANSAÇO",
+   "sub": "e aperto no peito",
+   "say": "E um cansaço, com aperto no peito.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "statement",
+   "badge": "DOENÇA DO TRABALHO",
+   "badge_emoji": "📋",
+   "lines": [
+    "POEIRA NO PULMÃO",
+    "PODE ADOECER"
+   ],
+   "highlight": "SILICOSE",
+   "highlight_key": "silicose",
+   "follow1": "Pode aparecer anos depois",
+   "follow2": "de respirar poeira.",
+   "follow_key": "anos",
+   "source": "Lei 8.213/91, art. 20",
+   "say": "Olha só: a silicose, causada pela poeira de sílica, é doença do trabalho, e pode aparecer anos depois.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "list",
+   "title1": "ADOECEU PELA POEIRA?",
+   "title2": "PODE TER DIREITO A:",
+   "items": [
+    {
+     "tok": "CAT",
+     "label": "Registro da doença",
+     "key": "CAT"
+    },
+    {
+     "tok": "12",
+     "label": "Meses de estabilidade",
+     "key": "estabilidade"
+    },
+    {
+     "tok": "R$",
+     "label": "Indenização",
+     "key": "indenização"
+    }
+   ],
+   "say": "Aí você pode ter direito à CAT, à estabilidade de 12 meses, se houver afastamento por doença do trabalho, e à indenização, se a empresa teve culpa.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "check",
+   "kicker": "ADOECEU PELA POEIRA?",
+   "title": "O QUE FAZER",
+   "items": [
+    {
+     "label": "Procure um médico",
+     "key": "médico"
+    },
+    {
+     "label": "Guarde exames e laudos",
+     "key": "laudos"
+    },
+    {
+     "label": "Anote onde trabalhou",
+     "key": "anote"
+    }
+   ],
+   "say": "Então faz assim: procure um médico e faça os exames, guarde os laudos, e anote onde você trabalhou com poeira.",
+   "voz": "mulher"
+  },
+  {
+   "kind": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "question": "Quer entender o seu caso?",
+   "site": "WhatsApp: contato na bio",
+   "button": "Envie pra quem trabalha com poeira",
+   "button_emoji": "⛏️",
+   "key_site": "WhatsApp",
+   "key_button": "manda",
+   "say": "Quer entender o seu caso? Fala com um advogado de doença ocupacional. Me chama no WhatsApp, o contato tá na bio. E manda este vídeo pra quem trabalha com poeira.",
+   "cap": null,
+   "voz": "mulher"
+  }
+ ]
+}
