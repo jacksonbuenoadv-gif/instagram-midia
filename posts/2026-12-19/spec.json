@@ -1,0 +1,36 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "gold",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Dor no pescoço por causa do trabalho *dá direito?*",
+   "sub": "Computador, volante, peso, linha de produção."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Se o trabalho **causou ou piorou** a dor no pescoço, ela pode ser **doença ocupacional**, mesmo sem ser a única causa.", "Só a dor não basta: é preciso **diagnóstico e perícia**."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "NO DIA A DIA", "title": "O que a perícia *costuma olhar*",
+   "items": [
+    {"b": "Postura forçada", "span": "pescoço inclinado por horas, como em telemarketing, caixa e escritório."},
+    {"b": "Peso e esforço", "span": "carregar, levantar e empurrar, como em estoque, obra e indústria."},
+    {"b": "Repetição e vibração", "span": "movimento repetido, falta de pausa, volante e estrada."}],
+   "src": "Exemplos. Cada função é avaliada no caso concreto."},
+  {"type": "options", "title": "Só dor ou *hérnia?*", "intro": "O nome no exame muda o que se discute:",
+   "options": [
+    {"b": "Dor (cervicalgia)", "span": "Pode ter ligação com a postura e o esforço do trabalho, mas a perícia precisa confirmar."},
+    {"b": "Hérnia ou desgaste", "span": "Se o trabalho agravou, isso pode ser reconhecido. Exame de imagem ajuda, mas não decide sozinho."}],
+   "warn": "A lista de doenças relacionadas ao trabalho do Ministério da Saúde cita cervicalgia e problemas de disco cervical entre os ligados a esforço e postura (Portaria GM/MS 1.999/2023)."},
+  {"type": "text", "kicker": "SE FOR DO TRABALHO", "title": "O que *muda* para você",
+   "paragraphs": ["Pode haver **CAT**, benefício acidentário (**B91**, em regra após mais de 15 dias afastado) e **estabilidade de 12 meses** depois da alta.", "Ficou sequela que reduz a capacidade? Pode caber **auxílio-acidente**. Com culpa da empresa ou atividade de risco, também **indenização**."],
+   "src": "Lei 8.213/91, arts. 86 e 118 · CF, art. 7º, XXVIII"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Junte as *provas*",
+   "items": [
+    {"t": "Exames, laudos e atestados", "small": "todos com data"},
+    {"t": "Sua rotina por escrito", "small": "tempo sentado, peso e pausas"},
+    {"t": "CAT", "small": "se a empresa não emitir, você mesmo pode registrar"},
+    {"t": "Fique de olho no prazo", "small": "em regra, até 2 anos após o fim do contrato"}]},
+  {"type": "cta", "title": "Dor no pescoço *e o trabalho todo dia?*",
+   "text": "Cada caso depende de provas e não há resultado garantido. Envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para quem precisa"}
+ ]
+}
