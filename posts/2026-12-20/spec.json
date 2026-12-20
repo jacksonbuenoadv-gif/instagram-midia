@@ -1,0 +1,49 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-gravata-maos-unidas_vertical.jpg", "filter": "",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Levei choque elétrico no trabalho. *Tenho direito?*",
+   "sub": "Eletricista ou não: o que a lei diz."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser acidente de trabalho",
+   "paragraphs": ["Choque elétrico durante o serviço, com **lesão ou perda da capacidade para o trabalho**, é acidente de trabalho.", "Vale para o eletricista e para quem leva choque em máquina ou fiação."],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "list", "kicker": "O CHOQUE PODE DEIXAR", "title": "Nem sempre o *estrago* aparece na hora",
+   "items": [
+    {"b": "Queimaduras", "span": "na pele, e às vezes por dentro."},
+    {"b": "Formigamento e dormência", "span": "ou perda de força em braço e mão."},
+    {"b": "Tontura e desmaio", "span": "dor de cabeça e mal-estar."},
+    {"b": "Problema no coração", "span": "como batimento irregular (arritmia)."}],
+   "src": "Procure um médico, mesmo se sentir bem"},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Depois do choque, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "CAT, B91 (em regra, após 15 dias afastado), estabilidade de 12 meses e auxílio-acidente."},
+    {"b": "Empresa", "span": "Indenização por danos morais, materiais e estéticos, em regra com culpa."}],
+   "warn": "Cada caso depende de provas e perícia. Não há resultado garantido."},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Logo depois do *choque*",
+   "items": [
+    {"t": "Vá ao médico", "small": "mesmo sem marca e guarde atestados e exames"},
+    {"t": "Exija a CAT", "small": "a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t": "Se ela não emitir", "small": "você, o médico ou o sindicato podem registrar"},
+    {"t": "Junte provas", "small": "fotos do local, testemunhas e ordens recebidas"}]},
+  {"type": "cards", "title": "O que a empresa *deveria* ter feito",
+   "cards": [
+    {"code": "DEVER", "tag": "segurança em eletricidade (NR-10)", "ok": true, "items": [
+      {"y": true, "text": "Treinar e autorizar quem mexe na rede"},
+      {"y": true, "text": "Desligar a energia antes do serviço"},
+      {"y": true, "text": "Dar EPI e ferramenta adequados"}]},
+    {"code": "FALHA", "tag": "pode pesar contra a empresa", "ok": false, "items": [
+      {"y": false, "text": "Mandar fazer sem treinamento"},
+      {"y": false, "text": "Serviço com a rede ligada, sem aviso"},
+      {"y": false, "text": "EPI velho, faltando ou sem uso"}]}],
+   "tip": "A culpa da empresa depende de prova e perícia."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Adicional e *prazo*",
+   "paragraphs": ["**Periculosidade:** quem trabalha com energia elétrica pode ter direito ao adicional, conforme a atividade e a NR-16.", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos. Não deixe o tempo passar.", "**Justiça do Trabalho:** julga a indenização contra a empresa."],
+   "src": "CLT, art. 193, I · CF, art. 7º, XXVIII e XXIX"},
+  {"type": "cta", "title": "Levou *choque* no trabalho?",
+   "text": "Guarde atestados e provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"}
+ ]
+}
