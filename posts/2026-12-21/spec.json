@@ -1,0 +1,48 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "classic",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Tendinite por causa do trabalho. *Dá direito?*",
+   "sub": "Punho, cotovelo ou ombro: o que a lei diz."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Tendinite **causada ou agravada pelo trabalho** é equiparada a acidente de trabalho.", "O trabalho não precisa ser a única causa. Basta ter contribuído."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "O QUE PODE CAUSAR", "title": "Quando o *serviço* machuca o tendão",
+   "items": [
+    {"b": "Movimento repetido", "span": "o dia todo, com as mãos, punhos ou braços."},
+    {"b": "Força e peso", "span": "carregar, puxar, apertar ou levantar."},
+    {"b": "Vibração", "span": "como furadeira, esmerilhadeira e marteletes."}],
+   "src": "Lista de Doenças Relacionadas ao Trabalho (Portaria GM/MS 1.999/2023)"},
+  {"type": "cards", "title": "Tem *ligação* com o trabalho?",
+   "cards": [
+    {"code": "SIM", "tag": "pode ser doença do trabalho", "ok": true, "items": [
+      {"y": true, "text": "O serviço causou a lesão"},
+      {"y": true, "text": "O serviço agravou ou acelerou"},
+      {"y": true, "text": "A perícia confirma a ligação"}]},
+    {"code": "NÃO", "tag": "em regra, não conta", "ok": false, "items": [
+      {"y": false, "text": "Desgaste só da idade"},
+      {"y": false, "text": "Doença degenerativa sem relação com o serviço"},
+      {"y": false, "text": "Quadro que não limita o trabalho"}]}],
+   "tip": "Quem decide é a perícia, com as provas da sua rotina de trabalho."},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Sentiu *dor* no tendão?",
+   "items": [
+    {"t": "Vá ao médico", "small": "conte como é o seu serviço e guarde atestados e exames"},
+    {"t": "Exija a CAT", "small": "a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t": "Se ela não emitir", "small": "você, o médico ou o sindicato podem registrar"},
+    {"t": "Junte provas", "small": "função, jornada, tarefas repetidas e testemunhas"}]},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com a tendinite ligada ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91. Depois da alta, 12 meses de estabilidade. Com sequela, auxílio-acidente."},
+    {"b": "Empresa", "span": "Indenização por danos morais e materiais, em regra quando há culpa, como falta de pausas ou de ergonomia."}],
+   "warn": "Cada caso depende de provas e perícia. Não há resultado garantido."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Estabilidade:** 12 meses após o fim do benefício acidentário (art. 118).", "**Auxílio-acidente:** quando fica sequela que reduz a capacidade para o trabalho (art. 86).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos. Não deixe o tempo passar."],
+   "src": "Lei 8.213/91 · CF, art. 7º, XXVIII e XXIX"},
+  {"type": "cta", "title": "Tendinite por causa do *trabalho*?",
+   "text": "Guarde atestados e provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"}
+ ]
+}
