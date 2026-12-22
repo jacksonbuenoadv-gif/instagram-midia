@@ -34,5 +34,6 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Dor no pescoço por causa do trabalho dá direito? (cervicalgia, postura, peso; busca de pergunta) | — | 19/12/2026 |
 | Levei choque elétrico no trabalho: tenho direito? (choque, eletricista, NR-10, periculosidade; busca de pergunta) | — | 20/12/2026 |
 | Tendinite por causa do trabalho dá direito? (punho, cotovelo, ombro; epicondilite, tenossinovite; busca de pergunta) | — | 21/12/2026 |
+| Me queimei no trabalho: tenho direito? (queimadura, óleo quente, vapor, solda, químicos; dano estético; busca de pergunta) | — | 22/12/2026 |
 
 Atualize a coluna "Já postado?" quando publicar um tema.
