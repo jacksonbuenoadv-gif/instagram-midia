@@ -1,0 +1,48 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-gravata-bracos-cruzados.jpg", "filter": "duotone",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me queimei no trabalho. *Tenho direito?*",
+   "sub": "Óleo quente, vapor, fogo, solda ou produto químico."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "SIM", "big_label": "acidente de trabalho",
+   "paragraphs": ["Queimadura sofrida **a serviço da empresa**, em regra, é acidente de trabalho.", "Vale para fogo, óleo quente, vapor, calor e produto químico."],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "list", "kicker": "ONDE ACONTECE", "title": "Onde a queimadura *acontece* mais",
+   "items": [
+    {"b": "Cozinha e frigorífico", "span": "óleo quente, vapor e água fervendo."},
+    {"b": "Solda, forno e caldeira", "span": "fogo, calor e metal quente."},
+    {"b": "Químicos e inflamáveis", "span": "ácido, soda, combustível e solvente."}],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Se queimou, *guarde* tudo",
+   "items": [
+    {"t": "Procure atendimento", "small": "guarde laudos, receitas, exames e atestados"},
+    {"t": "Exija a CAT", "small": "a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t": "Se ela não emitir", "small": "você, o médico ou o sindicato podem registrar"},
+    {"t": "Junte provas", "small": "fotos das lesões, do local e nomes de testemunhas"}]},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com a queimadura ligada ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91. Depois da alta, 12 meses de estabilidade. Com sequela, auxílio-acidente."},
+    {"b": "Empresa", "span": "Indenização por danos morais, estéticos e materiais, em regra quando há culpa, como falta de EPI ou de treinamento."}],
+   "warn": "Cada caso depende de provas e perícia. Não há resultado garantido."},
+  {"type": "cards", "title": "A *cicatriz* conta?",
+   "cards": [
+    {"code": "SIM", "tag": "pode pesar na indenização", "ok": true, "items": [
+      {"y": true, "text": "Cicatriz ou marca visível"},
+      {"y": true, "text": "Dor, trauma e medo de voltar"},
+      {"y": true, "text": "Gastos com tratamento"}]},
+    {"code": "NÃO", "tag": "em regra, não conta", "ok": false, "items": [
+      {"y": false, "text": "Lesão leve, sem marca"},
+      {"y": false, "text": "Queimadura sem ligação com o trabalho"},
+      {"y": false, "text": "Culpa só do trabalhador, provada"}]}],
+   "tip": "Dano moral e dano estético podem ser pedidos juntos (Súmula 387 do STJ)."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Estabilidade:** 12 meses após o fim do benefício acidentário (Lei 8.213/91, art. 118).", "**Tratamento e pensão:** o Código Civil prevê despesas, lucros cessantes e pensão se a capacidade de trabalho diminuir (arts. 949 e 950).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos. Não deixe o tempo passar."],
+   "src": "Lei 8.213/91 · Código Civil · CF, art. 7º, XXVIII e XXIX"},
+  {"type": "cta", "title": "Se queimou no *trabalho*?",
+   "text": "Guarde laudos e provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"}
+ ]
+}
