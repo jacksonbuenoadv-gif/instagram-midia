@@ -2,3 +2,5 @@ media_id: 18174630829465842
 publicado_em: 2026-12-23 12:01:40 -0300 (America/Sao_Paulo)
 link_video: raw.githubusercontent.com
 formato: serie (EP02 Casos do Dr. Jackson, voz Daro)
+comentario_id: 18135608683834260
+pendente: Reels antigo reels/2026-11-15 (media 18116079781855449) tem o mesmo tema; NAO apagado, aguarda decisao do titular
