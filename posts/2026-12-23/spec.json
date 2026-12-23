@@ -1,0 +1,48 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-gravata-frontal-mesa_vertical.jpg", "filter": "pb",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Varizes por causa do trabalho? *Tenho direito?*",
+   "sub": "Dor, peso e inchaço nas pernas."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença ocupacional",
+   "paragraphs": ["Varizes **ligadas ao trabalho** podem ser reconhecidas como doença ocupacional.", "Cada caso depende de perícia e de provas."],
+   "src": "Lei 8.213/91, arts. 20 e 21"},
+  {"type": "list", "kicker": "QUEM CORRE MAIS RISCO", "title": "O que *pesa* na sua rotina",
+   "items": [
+    {"b": "Carregar peso", "span": "estoque, obra, frigorífico, descarga e entregas."},
+    {"b": "Fazer muita força", "span": "esforço pesado e repetido ao longo da jornada."},
+    {"b": "Ficar muito tempo em pé", "span": "caixa, cozinha, fábrica e vigilância. O perito analisa a rotina."}],
+   "src": "Portaria GM/MS 1.999/2023: força e carga manual"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Com varizes, *guarde* tudo",
+   "items": [
+    {"t": "Procure um médico", "small": "guarde laudos, exames, receitas e atestados"},
+    {"t": "Conte a sua rotina", "small": "peça que o relatório cite função, jornada e esforço"},
+    {"t": "Peça a CAT", "small": "se a empresa não emitir, você, o médico ou o sindicato podem"},
+    {"t": "Junte provas", "small": "descrição do cargo, exames da empresa e colegas na mesma função"}]},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com varizes ligadas ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91. Depois da alta, 12 meses de estabilidade. Com sequela, auxílio-acidente."},
+    {"b": "Empresa", "span": "Indenização por danos morais e materiais, em regra quando há culpa, como falta de ergonomia ou de pausas."}],
+   "warn": "Cada caso depende de provas e perícia. Não há resultado garantido."},
+  {"type": "cards", "title": "Quando o trabalho *conta*?",
+   "cards": [
+    {"code": "SIM", "tag": "pode contar", "ok": true, "items": [
+      {"y": true, "text": "Peso ou força no dia a dia"},
+      {"y": true, "text": "Jornada longa e sem pausas"},
+      {"y": true, "text": "Piorou depois da função"}]},
+    {"code": "NÃO", "tag": "em regra, não conta", "ok": false, "items": [
+      {"y": false, "text": "Sem ligação com a rotina"},
+      {"y": false, "text": "Pouco esforço na função"},
+      {"y": false, "text": "Perícia sem nexo com o trabalho"}]}],
+   "tip": "O trabalho não precisa ser a única causa: se contribuiu diretamente, também pode contar (art. 21, I)."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Estabilidade:** 12 meses após o fim do benefício acidentário (Lei 8.213/91, art. 118; TST, Súmula 378, II).", "**Auxílio-acidente:** com sequela que reduza a capacidade para o trabalho, pode caber o benefício (art. 86).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos. Não deixe o tempo passar."],
+   "src": "Lei 8.213/91 · Portaria GM/MS 1.999/2023 · CF, art. 7º, XXIX"},
+  {"type": "cta", "title": "Varizes por causa do *trabalho*?",
+   "text": "Guarde laudos e provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"}
+ ]
+}
