@@ -1,0 +1,48 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-gravata-recostado.jpg", "filter": "quente",
+   "kicker": "CAMINHONEIRO",
+   "title": "Me machuquei na carga. *Tenho direito?*",
+   "sub": "Carregar, descarregar, amarrar a lona ou cair da carroceria."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "SIM", "big_label": "acidente de trabalho",
+   "paragraphs": ["Se você é **empregado** e se machucou **a serviço da empresa**, em regra é acidente de trabalho.", "Vale ao carregar, descarregar, amarrar a lona ou subir e descer da carroceria."],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "list", "kicker": "ONDE ACONTECE", "title": "Onde o caminhoneiro *se machuca* mais",
+   "items": [
+    {"b": "Carga e descarga", "span": "peso, esforço e carga que cai."},
+    {"b": "Lona e carroceria", "span": "queda de altura ao amarrar ou subir."},
+    {"b": "Pátio e doca", "span": "manobra, empilhadeira e atropelamento."}],
+   "src": "Lei 8.213/91, art. 19"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Se machucou, *guarde* tudo",
+   "items": [
+    {"t": "Procure atendimento", "small": "guarde laudos, receitas, exames e atestados"},
+    {"t": "Exija a CAT", "small": "a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t": "Se ela não emitir", "small": "você, o médico ou o sindicato podem registrar"},
+    {"t": "Junte provas", "small": "fotos do local, testemunhas e mensagens da viagem"}]},
+  {"type": "cards", "title": "Empregado ou *autônomo*?",
+   "cards": [
+    {"code": "CLT", "tag": "empregado, carteira assinada", "ok": true, "items": [
+      {"y": true, "text": "CAT emitida pela empresa"},
+      {"y": true, "text": "Benefício do INSS (B91)"},
+      {"y": true, "text": "12 meses de estabilidade"}]},
+    {"code": "INSS", "tag": "autônomo que contribui", "ok": false, "items": [
+      {"y": true, "text": "Benefício do INSS, se contribui"},
+      {"y": false, "text": "Sem auxílio-acidente"},
+      {"y": false, "text": "Sem estabilidade no emprego"}]}],
+   "tip": "Se há patrão, horário e ordens, o caso merece análise individual."},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com o acidente ligado ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91. Com sequela que reduz a capacidade de trabalho, auxílio-acidente."},
+    {"b": "Empresa", "span": "Indenização por danos morais, estéticos e materiais, em regra quando há culpa, como falta de treinamento ou de EPI."}],
+   "warn": "Cada caso depende de provas e perícia. Não há resultado garantido."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Estabilidade:** 12 meses após o fim do benefício acidentário (Lei 8.213/91, art. 118).", "**Auxílio-acidente:** só para empregado, doméstico, avulso e segurado especial (arts. 18, §1º, e 86).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos. Não deixe o tempo passar."],
+   "src": "Lei 8.213/91 · CF, art. 7º, XXVIII e XXIX"},
+  {"type": "cta", "title": "Se machucou na *carga*?",
+   "text": "Guarde laudos e provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega caminhoneiro"}
+ ]
+}
