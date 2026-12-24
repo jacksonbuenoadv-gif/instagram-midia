@@ -46,7 +46,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | 2026-12-21 | DOENÇA: "Tendinite por causa do trabalho dá direito?" (punho, cotovelo, ombro; Lei 8.213/91 arts. 20, 21 I, 22 §2º, 86, 118; Portaria GM/MS 1.999/2023; publicado 21/12 pela reserva das 8h40, media 18122449229101564) | feito |
 | 2026-12-22 | ACIDENTE: "Me queimei no trabalho: tenho direito?" (queimadura; Lei 8.213/91 arts. 19, 22, 86, 118; CC arts. 949 e 950; Súmula 387 STJ; publicado 22/12 pela reserva das 8h40, media 18112581572257679) | feito |
 | 2026-12-23 | DOENÇA: "Varizes por causa do trabalho dá direito?" (varizes dos membros inferiores; Lei 8.213/91 arts. 20, 21 I, 86, 118; Portaria GM/MS 1.999/2023; TST Súmula 378, II; publicado 23/12 pela reserva das 8h40, media 18144485107680362) | feito |
-| 2026-12-24 | ACIDENTE (caminhoneiro): "Caminhoneiro se machucou na carga ou na descarga: tem direito?" (carga/descarga, lona, carroceria; empregado x autônomo; Lei 8.213/91 arts. 18 §1º, 19, 22 §2º, 86, 118; CF art. 7º XXVIII e XXIX; publicado 24/12 pela reserva das 8h40) | feito |
+| 2026-12-24 | ACIDENTE (caminhoneiro): "Caminhoneiro se machucou na carga ou na descarga: tem direito?" (carga/descarga, lona, carroceria; empregado x autônomo; Lei 8.213/91 arts. 18 §1º, 19, 22 §2º, 86, 118; CF art. 7º XXVIII e XXIX; publicado 24/12 pela reserva das 8h40, media 18351873679278741) | feito |
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
