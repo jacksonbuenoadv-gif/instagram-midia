@@ -17,7 +17,7 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Hérnia de disco: é doença ocupacional? ganhar causa? pode dirigir? | ~35 |09/12/2026 (carrossel: hérnia de disco por causa do trabalho) |
 | Perda auditiva no trabalho: direitos, pode ser demitido? | ~30 | 18/11/2026 (Reels: zumbido e perda de audição por barulho); 03/12/2026 (carrossel: pode ser demitido?) |
 | Adicional noturno de motorista de caminhão (outras verbas) | ~15 | |
-| Metas abusivas, pressão, assédio moral | ~17 | |
+| Metas abusivas, pressão, assédio moral | ~17 | 25/12/2026 (carrossel: metas abusivas me adoeceram) |
 | Pulmão de pedra (silicose) | ~9 | sim (29/11) |
 | Burnout é acidente de trabalho? | ~4 | 02/12/2026 (Reels: depressão, ansiedade e burnout) |
 | Me machuquei no trabalho: quem paga as despesas? | ~5 | 14/11/2026 |
