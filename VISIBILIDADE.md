@@ -29,7 +29,7 @@ Dados iguais em todo lugar fazem o Google e as IAs reconhecerem que é a mesma p
 4. **Texto na tela e fala com as palavras-chave** (o Instagram, o TikTok e o YouTube leem a legenda automática e o texto
    do vídeo para a busca interna). No Reels, a palavra-chave aparece nos 3 primeiros segundos.
 5. **Site sempre citado** (jacksonbueno.adv.br): é a fonte que o Google e as IAs indicam.
-6. **Hashtags poucas e específicas** (4 a 7), sempre com uma de serviço: `#advogadoacidentedetrabalho` ou
+6. **Hashtags poucas e específicas** (4 ou 5; o Instagram limita a 5), sempre com uma de serviço: `#advogadoacidentedetrabalho` ou
    `#advogadodoencaocupacional`, mais as do tema.
 7. **Palavras do povo + termo técnico** juntos: "dor no punho (LER/tendinite)", "zumbido (perda auditiva)".
 8. **Nome de arquivo e título com a palavra-chave** sempre que a plataforma usar isso (ex.: TikTok usa o nome do arquivo).
@@ -44,3 +44,6 @@ Dados iguais em todo lugar fazem o Google e as IAs reconhecerem que é a mesma p
 ## Sugestões ao titular (fora do alcance das tarefas automáticas)
 Quando surgir uma oportunidade que dependa dele (perfil do Google Meu Negócio, nome do perfil no Instagram com a
 palavra-chave, artigo no site, canal no YouTube, avaliações), anote em `dados/sugestoes_visibilidade.md` com data.
+
+## Legendas e temas dos vídeos
+Os 7 pontos do texto e a nota de cada tema estão em `dados/regra_pauta.md` (aprovados pelo titular em 25/12/2026).
