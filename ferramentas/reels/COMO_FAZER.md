@@ -4,6 +4,7 @@
 > **1. Se existir `reels/<hoje>/reel.mp4` sem `publicado.txt`, o Reels de hoje JÁ ESTÁ PRONTO:** não produza outro e não refaça. Confira os links raw, espere até 12:00 e publique com `reel.mp4`, `capa.jpg` e `legenda.txt`; use `primeiro_comentario` do spec.json; grave `publicado.txt`; atualize `reels/serie/fila.md`.
 > **2. Calendário:** quarta = novela "Casos do Dr. Jackson" (45 a 60 s; continua a história, com conflito e frase da empresa); sábado = alterna "O que acontece com o seu corpo" (animação da doença do trabalho) e "A empresa disse..." (20 a 30 s: frase da empresa e virada). A contagem "1 episódio a cada 3" e a alternância painel/história não valem mais.
 > **3. Imagem:** motor `ferramentas/cinema/cinema.py` (personagens, cenários, câmera, luz); modelo completo em `ferramentas/cinema/ep03.py`. Título escrito já no quadro 0; corte a cada 1 a 2,5 s; um texto por vez, centralizado, blocos de 2 a 4 palavras que façam sentido sozinhos; margens de 150 px; personagem no centro; sem selo, pílula ou cartões empilhados. Site discreto no rodapé.
+> **3b. Crachá:** o personagem do Dr. Jackson usa SEMPRE o crachá legível "JACKSON BUENO · ADVOGADO" (já está no motor); a legenda nunca pode cobrir o crachá.
 > **4. Som:** -14 LUFS (loudnorm), voz do AI Studio.
 > **5. Final:** pedir para mandar a quem precisa, depois WhatsApp; cartela final com próximo episódio, WhatsApp (31) 99979-2020 e site.
 > **6. Legenda:** WhatsApp (31) 99979-2020 escrito e "link do perfil" (link na legenda não é clicável). Base legal na legenda; na fala, no máximo uma lei.

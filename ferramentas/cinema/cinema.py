@@ -70,6 +70,10 @@ def person(c, who, x, y, s=1., mood="neutro", mouth=0, blink=0, look=(0, 0), aL=
         poly(c, [(-52, -334), (52, -334), (0, -196)]); fill(c, (238, 238, 242)); poly(c, [(-13, -330), (13, -330), (19, -214), (0, -190), (-19, -214)]); fill(c, lin(-19, 0, 19, 0, [(0, (196, 44, 48)), (1, (120, 18, 28))]))
         for sg in (-1, 1): poly(c, [(sg * 54, -336), (sg * 82, -318), (sg * 46, -250), (0, -176)]); fill(c, lt(P["top"], -.25 if sg > 0 else .07))
         ell(c, 0, -152, 6, 6); fill(c, (14, 20, 38))
+        # crachá (ordem do titular, 25/12/2026): sempre legível, em todo plano do personagem Dr. Jackson
+        for sg in (-1, 1): c.move_to(sg * 50, -338); c.line_to(sg * 12, -300); stroke(c, GOLD, 7)
+        rr(c, -72, -300, 144, 104, 12); c.save(); c.translate(3, 5); c.restore(); fill(c, (6, 8, 18), .45); rr(c, -74, -304, 148, 104, 12); fill(c, (252, 250, 244)); rr(c, -74, -304, 148, 104, 12); stroke(c, GOLD, 4)
+        ctext(c, "JACKSON", 0, -282, 27, (16, 24, 44), 800); ctext(c, "BUENO", 0, -254, 27, (16, 24, 44), 800); c.rectangle(-72, -234, 144, 32); fill(c, (16, 24, 44)); ctext(c, "ADVOGADO", 0, -219, 21, GOLD, 800)
     elif who == "rh":
         poly(c, [(-36, -336), (36, -336), (0, -274)]); fill(c, lt(sk, -.12)); ell(c, 0, -268, 8, 8); fill(c, GOLD)
     else:
