@@ -1,0 +1,49 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "split", "photo": "fotos/jackson-gravata-notebook-perfil_vertical.jpg", "filter": "",
+   "kicker": "DOENÇA DO TRABALHO",
+   "title": "Meta abusiva me adoeceu. *Tenho direito?*",
+   "sub": "Ansiedade, depressão, burnout e insônia por pressão no trabalho."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Doença mental **causada ou agravada pelo trabalho**, em regra, é equiparada a acidente de trabalho.", "O trabalho **não precisa ser a única causa**: basta ter contribuído."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "O QUE É META ABUSIVA", "title": "Ter meta *não é* o problema",
+   "intro": "O abuso está no jeito de cobrar:",
+   "items": [
+    {"b": "Meta impossível", "span": "não dá para cumprir na jornada normal."},
+    {"b": "Cobrança com humilhação", "span": "gritos, ranking público, ameaça de demissão."},
+    {"b": "Sem pausa e sem hora", "span": "cobrança fora do expediente e pausas cortadas."}],
+   "src": "CLT, arts. 223-B e 223-C"},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Comece guardando as *provas*",
+   "items": [
+    {"t": "Procure atendimento", "small": "guarde laudos, receitas, exames e atestados"},
+    {"t": "Guarde as cobranças", "small": "mensagens, e-mails, prints de metas e rankings"},
+    {"t": "Faça uma linha do tempo", "small": "datas, sintomas, o que foi dito e quem viu"},
+    {"t": "Exija a CAT", "small": "se a empresa não emitir, você, o médico ou o sindicato podem"}]},
+  {"type": "cards", "title": "Tem *ligação* com o trabalho?",
+   "cards": [
+    {"code": "SIM", "tag": "pode ser doença do trabalho", "ok": true, "items": [
+      {"y": true, "text": "O trabalho causou a doença"},
+      {"y": true, "text": "O trabalho agravou o quadro"},
+      {"y": true, "text": "A perícia confirma a ligação"}]},
+    {"code": "NÃO", "tag": "em regra, não conta", "ok": false, "items": [
+      {"y": false, "text": "A causa é só de fora do trabalho"},
+      {"y": false, "text": "Não gera incapacidade"},
+      {"y": false, "text": "Sem prova da ligação"}]}],
+   "tip": "Já ter ansiedade antes não tira o direito: se o trabalho agravou, pode contar."},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com a doença ligada ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91. Depois da alta, 12 meses de estabilidade."},
+    {"b": "Empresa", "span": "Indenização por danos morais e materiais, em regra quando há abuso ou culpa. Em casos graves, rescisão indireta."}],
+   "warn": "Não peça demissão sem orientação. Cada caso depende de provas e perícia."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Empresa:** desde 26/05/2026, a NR-1 exige avaliar também os riscos psicossociais, como pressão e sobrecarga.", "**Estabilidade:** 12 meses após o fim do benefício acidentário (art. 118).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos."],
+   "src": "Lei 8.213/91 · NR-1 · CF, art. 7º, XXIX"},
+  {"type": "cta", "title": "A pressão no trabalho *te adoeceu*?",
+   "text": "Guarde laudos e mensagens e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para um colega que precisa"}
+ ]
+}
