@@ -8,4 +8,4 @@
 
 Próximos temas sugeridos (sem repetir os já publicados): ver `dados/pautas_search_console.md` e os artigos do blog.
 
-Regra: vozes intercaladas (EP ímpar = Fola, EP par = Daro). Padrão cinema: ver o topo de `ferramentas/reels/COMO_FAZER.md`. EP04 = quarta, 30/12, voz Daro (a produzir).
+Regra: vozes intercaladas (EP ímpar = Fola, EP par = Daro). Padrão cinema: ver o topo de `ferramentas/reels/COMO_FAZER.md`. EP04 = sábado, 02/01/2027, voz Daro (a produzir).
