@@ -1,5 +1,14 @@
 # Reels semanal do @jacksonbueno.adv — passo a passo
 
+> ## PADRÃO CINEMA (aprovado pelo titular em 25/12/2026). Vale acima de qualquer outro trecho deste guia e do texto da tarefa
+> **1. Se existir `reels/<hoje>/reel.mp4` sem `publicado.txt`, o Reels de hoje JÁ ESTÁ PRONTO:** não produza outro e não refaça. Confira os links raw, espere até 12:00 e publique com `reel.mp4`, `capa.jpg` e `legenda.txt`; use `primeiro_comentario` do spec.json; grave `publicado.txt`; atualize `reels/serie/fila.md`.
+> **2. Calendário:** quarta = novela "Casos do Dr. Jackson" (45 a 60 s; continua a história, com conflito e frase da empresa); sábado = alterna "O que acontece com o seu corpo" (animação da doença do trabalho) e "A empresa disse..." (20 a 30 s: frase da empresa e virada). A contagem "1 episódio a cada 3" e a alternância painel/história não valem mais.
+> **3. Imagem:** motor `ferramentas/cinema/cinema.py` (personagens, cenários, câmera, luz); modelo completo em `ferramentas/cinema/ep03.py`. Título escrito já no quadro 0; corte a cada 1 a 2,5 s; um texto por vez, centralizado, blocos de 2 a 4 palavras que façam sentido sozinhos; margens de 150 px; personagem no centro; sem selo, pílula ou cartões empilhados. Site discreto no rodapé.
+> **4. Som:** -14 LUFS (loudnorm), voz do AI Studio.
+> **5. Final:** pedir para mandar a quem precisa, depois WhatsApp; cartela final com próximo episódio, WhatsApp (31) 99979-2020 e site.
+> **6. Legenda:** WhatsApp (31) 99979-2020 escrito e "link do perfil" (link na legenda não é clicável). Base legal na legenda; na fala, no máximo uma lei.
+> **7. Conferir** com `--folha` (dois quadros por plano) e `--capa` antes de gerar. Arquivo final abaixo de 60 MB.
+
 > **Regra universal do titular (14/11/2026):** antes de produzir qualquer coisa, leia e aplique `VISIBILIDADE.md` (na raiz do repositório): cada peça deve ajudar o Dr. Jackson Bueno a aparecer nas buscas do Google, das IAs e das redes pelos serviços dele.
 
 Dois Reels por semana (quarta e sábado), publicado às **12h (horário de Brasília)**, e um **story às 18h** do mesmo dia avisando do Reels.
