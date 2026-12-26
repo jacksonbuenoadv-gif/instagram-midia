@@ -1,0 +1,29 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type":"cover","style":"gold","kicker":"ACIDENTE DE TRABALHO","title":"A empresa disse que a culpa foi minha. *Perco meus direitos?*","sub":"Acidente de trabalho e culpa do trabalhador."},
+  {"type":"big","kicker":"RESPOSTA CURTA","big":"NÃO","big_label":"por si só","paragraphs":["Errar no serviço, em regra, **não tira** o seu direito aos benefícios do INSS.","O que a culpa pode mudar é a **indenização contra a empresa**."],"src":"Lei 8.213/91, art. 19"},
+  {"type":"cards","title":"Culpa *pesa* onde?","cards":[
+    {"code":"INSS","tag":"em regra, não depende de culpa","ok":true,"items":[{"y":true,"text":"Benefício acidentário (B91)"},{"y":true,"text":"Auxílio-acidente, se houver sequela"},{"y":true,"text":"Estabilidade de 12 meses"}]},
+    {"code":"EMPRESA","tag":"aqui a culpa é analisada","ok":false,"items":[{"y":true,"text":"Culpa da empresa: pode haver indenização"},{"y":true,"text":"Culpa dos dois: indenização pode ser menor"},{"y":false,"text":"Culpa só sua, provada: em regra, sem indenização"}]}
+   ],"tip":"Quem decide a culpa é o juiz, com provas, e não a empresa."},
+  {"type":"list","kicker":"QUANDO A EMPRESA RESPONDE","title":"A empresa *responde* mesmo assim","intro":"Mesmo com erro seu, ela pode ter falhado antes:","items":[
+    {"b":"Faltou EPI ou treinamento","span":"proteger e treinar o trabalhador é dever da empresa."},
+    {"b":"Máquina ou local inseguro","span":"sem proteção, manutenção ou sinalização."},
+    {"b":"Atividade de risco","span":"em alguns casos, pode responder mesmo sem culpa (STF, Tema 932)."}],"src":"Lei 8.213/91, art. 19, §1º · CC, art. 927 · STF, Tema 932"},
+  {"type":"options","title":"Culpa *sua* ou culpa de *todos*?","intro":"A diferença muda o resultado da indenização.","options":[
+    {"b":"Culpa só sua","span":"Se for provada, em regra a empresa não paga indenização. O INSS continua."},
+    {"b":"Culpa dos dois","span":"A indenização pode continuar, mas menor, conforme a gravidade de cada culpa (CC, art. 945)."}],"warn":"Dizer que a culpa foi sua não encerra o assunto. Cada caso depende de provas."},
+  {"type":"checklist","kicker":"O QUE FAZER","title":"Se disseram que a culpa foi *sua*","items":[
+    {"t":"Leia antes de assinar","small":"peça cópia de qualquer papel sobre o acidente"},
+    {"t":"Exija a CAT","small":"a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t":"Guarde as provas","small":"fotos, mensagens, laudos e nomes de testemunhas"},
+    {"t":"Reúna os documentos","small":"ficha de EPI, treinamentos e ASO"}]},
+  {"type":"text","kicker":"BASE LEGAL E PRAZO","title":"O que a lei *diz*","paragraphs":[
+    "**CAT:** se a empresa não emitir, você, o médico ou o sindicato podem registrar (Lei 8.213/91, art. 22).",
+    "**Indenização:** em regra, exige culpa ou dolo da empresa (CF, art. 7º, XXVIII).",
+    "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos (CF, art. 7º, XXIX)."],"src":"Lei 8.213/91 · CF · Código Civil · STF"},
+  {"type":"cta","title":"Puseram a *culpa* em você?","text":"Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.","button":"Envie para um colega"}
+ ]
+}
