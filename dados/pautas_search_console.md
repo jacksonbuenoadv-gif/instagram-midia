@@ -37,5 +37,6 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Me queimei no trabalho: tenho direito? (queimadura, óleo quente, vapor, solda, químicos; dano estético; busca de pergunta) | — | 22/12/2026 |
 | Varizes por causa do trabalho dá direito? (varizes dos membros inferiores, peso, força, trabalho em pé; busca de pergunta) | — | 23/12/2026 |
 | Caminhoneiro se machucou na carga/descarga: tem direito? (lona, carroceria, pátio; empregado x autônomo; busca de pergunta) | — | 24/12/2026 |
+| A empresa disse que a culpa do acidente foi minha: perco meus direitos? (culpa exclusiva e concorrente, CAT, INSS x indenização; busca de pergunta) | — | 26/12/2026 |
 
 Atualize a coluna "Já postado?" quando publicar um tema.
