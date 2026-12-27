@@ -1,0 +1,49 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type": "cover", "style": "photo", "photo": "fotos/jackson-escritorio-mao-no-queixo.jpg", "filter": "duotone",
+   "kicker": "DOENÇA DO TRABALHO",
+   "title": "Falta de ar por causa do trabalho? *Tenho direito?*",
+   "sub": "Tosse, chiado, asma e rinite por poeira, gases e produtos químicos."},
+  {"type": "big", "kicker": "RESPOSTA CURTA", "big": "PODE", "big_label": "ser doença do trabalho",
+   "paragraphs": ["Doença respiratória **causada ou agravada pelo trabalho**, em regra, é equiparada a acidente de trabalho.", "O trabalho **não precisa ser a única causa**: basta ter contribuído."],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"},
+  {"type": "list", "kicker": "SINAIS DE ALERTA", "title": "O corpo *avisa* primeiro",
+   "intro": "Procure um médico se isso acontece com você:",
+   "items": [
+    {"b": "Tosse e chiado", "span": "que pioram durante o serviço."},
+    {"b": "Falta de ar, nariz entupido", "span": "ou garganta ardendo perto de poeira, gases ou produtos."},
+    {"b": "Melhora fora do trabalho", "span": "no fim de semana ou nas férias."}],
+   "src": "Só o médico faz o diagnóstico"},
+  {"type": "cards", "title": "O trabalho tem *ligação*?",
+   "cards": [
+    {"code": "SIM", "tag": "pode ser doença do trabalho", "ok": true, "items": [
+      {"y": true, "text": "Exposição a poeira, gás ou químico"},
+      {"y": true, "text": "O quadro piora no serviço"},
+      {"y": true, "text": "Laudo ou perícia confirma"}]},
+    {"code": "NÃO", "tag": "em regra, não conta", "ok": false, "items": [
+      {"y": false, "text": "A causa é só de fora do trabalho"},
+      {"y": false, "text": "Sem exame ou laudo médico"},
+      {"y": false, "text": "Sem prova da exposição"}]}],
+   "tip": "Já ter asma ou rinite antes não tira o direito: se o trabalho agravou, pode contar."},
+  {"type": "checklist", "kicker": "O QUE FAZER", "title": "Comece guardando as *provas*",
+   "items": [
+    {"t": "Consulte um médico", "small": "guarde laudos, exames, receitas e atestados"},
+    {"t": "Peça os documentos", "small": "ASO, PPP e a ficha dos produtos que você usa"},
+    {"t": "Anote tudo", "small": "o que respira, datas, sintomas e colegas que viram"},
+    {"t": "Exija a CAT", "small": "se a empresa não emitir, você, o médico ou o sindicato podem"}]},
+  {"type": "options", "title": "Dois *caminhos*, que podem andar juntos",
+   "intro": "Com a doença ligada ao trabalho, há o que pedir ao INSS e o que cobrar da empresa.",
+   "options": [
+    {"b": "INSS", "span": "Afastado por mais de 15 dias, em regra, B91 se houver ligação. Depois da alta, 12 meses de estabilidade."},
+    {"b": "Empresa", "span": "Indenização por danos morais e materiais, em regra quando há culpa, como falta de proteção, ventilação ou treino."}],
+   "warn": "Não peça demissão sem orientação. Cada caso depende de provas e perícia."},
+  {"type": "text", "kicker": "ATENÇÃO", "title": "Base legal e *prazo*",
+   "paragraphs": ["**Lista oficial:** asma, rinite e bronquite aparecem ligadas a poeiras, gases e químicos na lista do Ministério da Saúde.", "**Estabilidade:** 12 meses após o fim do benefício acidentário (art. 118).", "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos."],
+   "src": "Lei 8.213/91 · Portaria GM/MS 1.999/2023 · CF, art. 7º, XXIX"},
+  {"type": "cta", "title": "O trabalho tirou o seu *fôlego*?",
+   "text": "Guarde laudos e exames e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para um colega do setor"}
+ ]
+}
