@@ -49,7 +49,9 @@ def limb(c, pts, w, col):
 CH = dict(carlos=dict(skin=(224, 166, 122), hair=(66, 40, 26), top=(38, 100, 176), leg=(50, 54, 66), shoe=(40, 32, 28)),
           rh=dict(skin=(236, 190, 156), hair=(52, 30, 30), top=(140, 34, 58), leg=(40, 40, 52), shoe=(28, 22, 24)),
           jackson=dict(skin=(146, 94, 64), hair=(26, 20, 20), top=(30, 44, 78), leg=(26, 36, 62), shoe=(22, 18, 18)),
-          maria=dict(skin=(150, 98, 70), hair=(34, 24, 24), top=(30, 122, 110), leg=(46, 52, 68), shoe=(36, 30, 30)))
+          maria=dict(skin=(150, 98, 70), hair=(34, 24, 24), top=(30, 122, 110), leg=(46, 52, 68), shoe=(36, 30, 30)),
+          medico=dict(skin=(230, 184, 148), hair=(120, 122, 130), top=(236, 240, 246), leg=(60, 90, 130), shoe=(40, 40, 46)),
+          sindicato=dict(skin=(120, 78, 54), hair=(38, 30, 28), top=(196, 60, 44), leg=(50, 54, 66), shoe=(34, 28, 26)))
 def person(c, who, x, y, s=1., mood="neutro", mouth=0, blink=0, look=(0, 0), aL=(10, 6), aR=(10, 6), sling=False, bob=0, tilt=0, hold=None, sweat=0, walk=0, shadow=True, helmet=False):
     P = CH[who]; sk = P["skin"]; c.save(); c.translate(x, y); c.scale(s, s)
     if shadow: ell(c, 0, -2, 170, 22); c.set_source(rad(0, 0, 170, [(0, (4, 6, 16), .55), (1, (4, 6, 16), 0)])); c.fill()
@@ -76,6 +78,11 @@ def person(c, who, x, y, s=1., mood="neutro", mouth=0, blink=0, look=(0, 0), aL=
         ctext(c, "JACKSON", 0, -282, 27, (16, 24, 44), 800); ctext(c, "BUENO", 0, -254, 27, (16, 24, 44), 800); c.rectangle(-72, -234, 144, 32); fill(c, (16, 24, 44)); ctext(c, "ADVOGADO", 0, -219, 21, GOLD, 800)
     elif who == "rh":
         poly(c, [(-36, -336), (36, -336), (0, -274)]); fill(c, lt(sk, -.12)); ell(c, 0, -268, 8, 8); fill(c, GOLD)
+    elif who == "medico":
+        poly(c, [(-40, -338), (40, -338), (0, -250)]); fill(c, (92, 150, 196)); c.move_to(0, -250); c.line_to(0, -122); stroke(c, (176, 186, 202), 4)
+        c.move_to(-56, -334); c.curve_to(-62, -270, -40, -236, 0, -232); c.curve_to(40, -236, 62, -270, 56, -334); stroke(c, (44, 52, 70), 9); ell(c, 34, -214, 17, 17); vol(c, (190, 198, 212), 17, -231, 34, 34); c.move_to(20, -236); c.line_to(34, -222); stroke(c, (44, 52, 70), 8); rr(c, -82, -236, 44, 8, 4); fill(c, (210, 50, 54)); rr(c, -64, -254, 8, 44, 4); fill(c, (210, 50, 54))
+    elif who == "sindicato":
+        poly(c, [(-40, -336), (40, -336), (0, -270)]); fill(c, (246, 244, 238)); rr(c, -70, -236, 140, 44, 8); fill(c, (246, 244, 238)); ctext(c, "SINDICATO", 0, -214, 22, (150, 34, 26), 800)
     else:
         poly(c, [(-40, -336), (40, -336), (0, -286)]); fill(c, lt(P["top"], -.35))
         c.save(); rr(c, -106, -340, 212, 224, 74); c.clip(); c.rectangle(-106, -226, 212, 24); fill(c, (240, 140, 40)); c.rectangle(-106, -219, 212, 10); fill(c, (246, 244, 232)); c.restore()
@@ -111,7 +118,7 @@ def person(c, who, x, y, s=1., mood="neutro", mouth=0, blink=0, look=(0, 0), aL=
     hx = lx * 5
     if helmet:
         c.arc(hx, -486, 130, math.pi, 2 * math.pi); c.line_to(hx + 126, -482); c.line_to(hx - 126, -482); c.close_path(); vol(c, (210, 44, 44), -132, -596, 264, 160); rr(c, hx - 128, -506, 256, 26, 13); vol(c, (40, 42, 50), hx - 128, -506, 256, 26)
-    elif who == "carlos":
+    elif who in ("carlos", "medico", "sindicato"):
         c.move_to(hx - 122, -438); c.curve_to(hx - 142, -590, hx - 40, -604, hx + 6, -596); c.curve_to(hx + 92, -606, hx + 140, -560, hx + 122, -438)
         c.curve_to(hx + 112, -470, hx + 104, -492, hx + 92, -506); c.curve_to(hx + 40, -496, hx + 10, -510, hx - 14, -528); c.curve_to(hx - 24, -506, hx - 60, -500, hx - 92, -502); c.curve_to(hx - 106, -484, hx - 112, -466, hx - 122, -438); c.close_path(); vol(c, P["hair"], -134, -606, 268, 190)
     elif who == "jackson":
@@ -197,6 +204,17 @@ def rh_sala(c):
         for y in range(350, 970, 30): c.rectangle(X, y, 124, 10); fill(c, (90, 104, 126), .55)
     for sg in (-1, 1): rr(c, 540 + sg * 430 - 70, 900, 140, 400, 8); vol(c, (84, 92, 110), 540 + sg * 430 - 70, 900, 140, 400); [(rr(c, 540 + sg * 430 - 22, 960 + i * 110, 44, 10, 5), fill(c, (190, 196, 208))) for i in range(3)]
     floor(c, 1300, (92, 96, 110), (36, 40, 54)); glow(c, 540, 620, 620, (232, 240, 255), .30)
+def fabrica(c):
+    c.rectangle(0, 0, W, H); fill(c, lin(0, 0, 0, 1300, [(0, (46, 58, 78)), (1, (122, 134, 148))]))
+    for i in range(4): X = 110 + i * 226; c.rectangle(X, 270, 180, 250); fill(c, lin(0, 270, 0, 520, [(0, (176, 206, 226)), (1, (240, 230, 200))])); c.rectangle(X + 86, 270, 8, 250); c.rectangle(X, 390, 180, 8); fill(c, (60, 72, 92))
+    c.rectangle(0, 180, W, 34); fill(c, (222, 160, 50)); c.rectangle(0, 214, W, 10); fill(c, (120, 84, 26))
+    for x, w, h, col in ((40, 270, 560, (70, 104, 132)), (770, 270, 640, (84, 110, 104))):
+        rr(c, x, 1280 - h, w, h, 18); vol(c, col, x, 1280 - h, w, h); rr(c, x + 40, 1320 - h, w - 80, 130, 10); fill(c, (24, 32, 46)); [(ell(c, x + 70 + i * 62, 1500 - h, 17, 17), fill(c, cc)) for i, cc in enumerate(((214, 60, 54), (240, 190, 80), (60, 170, 100)))]; c.rectangle(x, 1240, w, 40)
+        fill(c, (236, 180, 40)); [(poly(c, [(x + i * 60, 1280), (x + 26 + i * 60, 1280), (x + 48 + i * 60, 1240), (x + 22 + i * 60, 1240)]), fill(c, (30, 32, 40))) for i in range(4)]
+    floor(c, 1280, (112, 118, 128), (44, 50, 64)); glow(c, 540, 700, 640, (255, 240, 210), .30)
+def casa_noite(c):
+    casa(c); c.rectangle(0, 0, W, H); fill(c, (14, 20, 52), .50); c.save(); rr(c, 300, 380, 480, 560, 10); c.clip(); c.rectangle(300, 380, 480, 560); fill(c, lin(0, 380, 0, 940, [(0, (16, 24, 58)), (1, (52, 64, 112))])); ell(c, 660, 520, 46, 46); fill(c, (250, 240, 206)); [(ell(c, 330 + (i * 97) % 420, 420 + (i * 61) % 330, 3, 3), fill(c, WHITE, .8)) for i in range(16)]; c.restore()
+    c.rectangle(532, 380, 16, 560); c.rectangle(300, 640, 480, 14); fill(c, (150, 150, 170)); rr(c, 300, 380, 480, 560, 10); stroke(c, (150, 150, 170), 22); glow(c, 160, 760, 520, (255, 190, 100), .55)
 def escritorio(c):
     c.rectangle(0, 0, W, H); fill(c, lin(0, 0, 0, 1300, [(0, (30, 26, 34)), (1, (66, 48, 42))])); r = np.random.default_rng(8)
     for sg in (-1, 1):

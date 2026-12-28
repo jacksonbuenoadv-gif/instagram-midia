@@ -15,3 +15,11 @@ Ressalvas: amostra pequena; posts recentes tiveram menos tempo para acumular alc
 |---|---|---|---|---|---|
 | 07 a 13/12 | 368 (em 14/12) | 13 | 3.116 | sem EPI (44) | caí no trabalho (14) |
 | 30/11 a 06/12 | | 7 | 1.471 | | |
+
+## Resultado dos vídeos no padrão novo (lido em 28/12/2026, 13h)
+| vídeo | alcance | tempo médio | pulou no início | curtidas | envios | salvos |
+|---|---|---|---|---|---|---|
+| EP02 trajeto (23/12, 5 dias) | 1.212 | 17,5 s | 43% | 84 | 14 | 18 |
+| EP03 voltou do INSS (26/12, 2 dias) | 121 | 8,5 s | 62% | 2 | 0 | 1 |
+| Reels anteriores de dezembro (6) | 22 a 34 | 6 a 10 s | 50% a 80% | 2 a 5 | 0 | 0 |
+Leitura: EP03 alcançou cerca de 4x os Reels antigos, mas perdeu gente no começo. Ação: título maior no quadro 0 e primeiro corte em até 1,4 s (aplicado em 30/12 e 02/01).
