@@ -1,0 +1,29 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type":"cover","style":"classic","kicker":"ACIDENTE DE TRABALHO","title":"Me machuquei no *intervalo* dentro da empresa. É acidente de trabalho?","sub":"Almoço, descanso ou banheiro: o que diz a lei."},
+  {"type":"big","kicker":"RESPOSTA CURTA","big":"SIM","big_label":"em regra","paragraphs":["No local de trabalho, na refeição, no descanso ou nas necessidades fisiológicas, a lei considera que você está **em exercício do trabalho**.","Por isso, a lesão **pode ser** acidente de trabalho."],"src":"Lei 8.213/91, art. 21, §1º"},
+  {"type":"list","kicker":"QUAIS PAUSAS ENTRAM","title":"Pausas que *contam*","intro":"Desde que você esteja no local de trabalho:","items":[
+    {"b":"Almoço ou lanche","span":"refeitório, cozinha, pátio ou outro espaço da empresa."},
+    {"b":"Descanso","span":"intervalo, sala de descanso ou o carro dentro da empresa."},
+    {"b":"Banheiro e água","span":"necessidades fisiológicas durante o expediente."}],"src":"Lei 8.213/91, art. 21, §1º"},
+  {"type":"cards","title":"Dentro ou *fora* da empresa?","cards":[
+    {"code":"DENTRO","tag":"no local de trabalho","ok":true,"items":[{"y":true,"text":"Escorregão no refeitório"},{"y":true,"text":"Queda de escada no intervalo"},{"y":true,"text":"Agressão ou imprudência de terceiro"}]},
+    {"code":"FORA","tag":"depende do caso","ok":false,"items":[{"y":true,"text":"A serviço da empresa: pode ser"},{"y":true,"text":"No trajeto de casa: pode ser"},{"y":false,"text":"Sem ligação com o trabalho: em regra, não"}]}
+   ],"tip":"O que pesa é a ligação com o trabalho e as provas do caso."},
+  {"type":"options","title":"E se eu ficar *afastado*?","intro":"O caminho muda conforme o tempo de afastamento.","options":[
+    {"b":"Até 15 dias","span":"A empresa paga o salário integral dos primeiros 15 dias (art. 60, §3º)."},
+    {"b":"Mais de 15 dias","span":"O INSS paga o benefício. Se for acidentário (B91), há estabilidade de 12 meses depois da alta (art. 118)."}],"warn":"Ficou sequela? Pode haver auxílio-acidente (art. 86). Cada caso depende de provas."},
+  {"type":"checklist","kicker":"O QUE FAZER","title":"Se isso *aconteceu* com você","items":[
+    {"t":"Avise a chefia e peça a CAT","small":"a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t":"Procure atendimento médico","small":"guarde atestado, laudos, exames e receitas"},
+    {"t":"Registre o que aconteceu","small":"fotos do local, câmeras e nome de testemunhas"},
+    {"t":"Guarde as mensagens","small":"conversas com a chefia e com o RH"}]},
+  {"type":"text","kicker":"BASE LEGAL E PRAZO","title":"O que a lei *diz*","paragraphs":[
+    "**Pausas:** no local de trabalho, quem está em refeição ou descanso é considerado em exercício (Lei 8.213/91, art. 21, §1º).",
+    "**CAT:** se a empresa não emitir, você, o médico ou o sindicato podem registrar (art. 22).",
+    "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos (CF, art. 7º, XXIX)."],"src":"Lei 8.213/91 · Constituição Federal"},
+  {"type":"cta","title":"Se machucou na *pausa*?","text":"Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.","button":"Envie para um colega"}
+ ]
+}
