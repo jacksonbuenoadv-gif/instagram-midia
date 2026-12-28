@@ -39,5 +39,6 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Caminhoneiro se machucou na carga/descarga: tem direito? (lona, carroceria, pátio; empregado x autônomo; busca de pergunta) | — | 24/12/2026 |
 | A empresa disse que a culpa do acidente foi minha: perco meus direitos? (culpa exclusiva e concorrente, CAT, INSS x indenização; busca de pergunta) | — | 26/12/2026 |
 | Falta de ar por causa do trabalho? Tenho direito? (asma, rinite, bronquite; poeira, gases, químicos; busca de pergunta) | — | 27/12/2026 |
+| Me machuquei no intervalo dentro da empresa: é acidente de trabalho? (almoço, descanso, banheiro; art. 21 §1º; busca de pergunta) | — | 28/12/2026 |
 
 Atualize a coluna "Já postado?" quando publicar um tema.
