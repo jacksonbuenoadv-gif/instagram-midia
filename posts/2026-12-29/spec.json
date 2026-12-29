@@ -1,0 +1,148 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {
+   "type": "cover",
+   "style": "split",
+   "photo": "fotos/jackson-gravata-mao-no-peito_vertical.jpg",
+   "filter": "quente",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Tenho *túnel do carpo* por causa do trabalho. Tenho direito?",
+   "sub": "Mão formigando, dormente ou sem força: o que diz a lei."
+  },
+  {
+   "type": "big",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser, em regra",
+   "paragraphs": [
+    "Se o trabalho, com **movimentos repetitivos** das mãos e dos punhos, causou ou piorou o problema, o túnel do carpo **pode ser** doença ocupacional.",
+    "O trabalho não precisa ser a única causa."
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"
+  },
+  {
+   "type": "list",
+   "kicker": "SINAIS DE ALERTA",
+   "title": "Quando *desconfiar*",
+   "intro": "Só o médico faz o diagnóstico. Procure atendimento se tiver:",
+   "items": [
+    {
+     "b": "Formigamento ou dormência",
+     "span": "nos dedos, em especial polegar, indicador e médio, muitas vezes à noite."
+    },
+    {
+     "b": "Perda de força",
+     "span": "a mão deixa cair objetos e fica difícil segurar ou apertar."
+    },
+    {
+     "b": "Dor no punho",
+     "span": "que pode subir pelo antebraço e piora com o serviço."
+    }
+   ],
+   "src": "Orientação médica é essencial"
+  },
+  {
+   "type": "cards",
+   "title": "Do trabalho ou *não*?",
+   "cards": [
+    {
+     "code": "COMUM",
+     "tag": "mais frequente em",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Digitação e telemarketing"
+      },
+      {
+       "y": true,
+       "text": "Linha de produção e frigorífico"
+      },
+      {
+       "y": true,
+       "text": "Costura, limpeza e caixa"
+      }
+     ]
+    },
+    {
+     "code": "TALVEZ",
+     "tag": "a perícia analisa",
+     "ok": false,
+     "items": [
+      {
+       "y": true,
+       "text": "Trabalho somou com outras causas"
+      },
+      {
+       "y": true,
+       "text": "Fora da lista, mas com nexo provado"
+      },
+      {
+       "y": false,
+       "text": "Sem relação com o trabalho: em regra, não"
+      }
+     ]
+    }
+   ],
+   "tip": "Pesam a rotina real de movimentos e as provas."
+  },
+  {
+   "type": "options",
+   "title": "E se eu ficar *afastado*?",
+   "intro": "O caminho muda conforme o tempo de afastamento.",
+   "options": [
+    {
+     "b": "Até 15 dias",
+     "span": "A empresa paga o salário dos primeiros 15 dias (art. 60, §3º)."
+    },
+    {
+     "b": "Mais de 15 dias",
+     "span": "O INSS paga o benefício. Se for acidentário (B91), há estabilidade de 12 meses depois da alta (art. 118)."
+    }
+   ],
+   "warn": "Ficou sequela que reduz sua capacidade para o trabalho? Pode haver auxílio-acidente (art. 86)."
+  },
+  {
+   "type": "checklist",
+   "kicker": "O QUE FAZER",
+   "title": "Se isso *acontece* com você",
+   "items": [
+    {
+     "t": "Peça a CAT à empresa",
+     "small": "se ela não emitir, você, o médico ou o sindicato podem registrar"
+    },
+    {
+     "t": "Guarde laudos e exames",
+     "small": "atestados, receitas e exames pedidos pelo médico"
+    },
+    {
+     "t": "Anote sua rotina de trabalho",
+     "small": "tarefas, horas, pausas e colegas que viram"
+    },
+    {
+     "t": "Não peça demissão sem orientação",
+     "small": "isso pode complicar seus direitos"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei *diz*",
+   "paragraphs": [
+    "**Doença:** pode ser equiparada a acidente de trabalho, mesmo sem ser a causa única (Lei 8.213/91, arts. 20 e 21, I).",
+    "**Lista oficial:** a síndrome do túnel do carpo consta na lista do Ministério da Saúde, ligada a movimentos repetitivos (Portaria GM/MS 1.999/2023).",
+    "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos (CF, art. 7º, XXIX)."
+   ],
+   "src": "Lei 8.213/91 · Portaria GM/MS 1.999/2023"
+  },
+  {
+   "type": "cta",
+   "title": "Mão *formigando* no serviço?",
+   "text": "Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.",
+   "button": "Envie para um colega"
+  }
+ ]
+}
