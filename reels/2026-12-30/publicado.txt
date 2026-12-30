@@ -1,0 +1,1 @@
+publicado 30/12/2026 12:00 media 18109258898550107 ATENCAO: legenda saiu errada (texto 'sha256:PLACEHOLDER'); corrigir a legenda no app com reels/2026-12-30/legenda.txt (a API nao edita nem apaga). Comentario publicado.
