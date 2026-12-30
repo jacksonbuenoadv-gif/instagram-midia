@@ -1,5 +1,8 @@
 # Reels semanal do @jacksonbueno.adv — passo a passo
 
+> ## REGRA DOS PRAZOS (titular, 30/12/2026). Vale acima de qualquer outro trecho, para legenda, texto de tela e NARRAÇÃO
+> Nunca dizer "prazo máximo de 2 anos" nem "até 2 anos" como limite único (em acidente de trabalho há ações de 5 anos e exceções). Na fala: não citar número; dizer só que existe prazo na Justiça e que, se passar, a pessoa pode perder o direito. Na legenda, se citar número: "regra geral", "há exceções", "consulte o seu caso". Texto completo em `VISIBILIDADE.md`.
+
 > ## PADRÃO CINEMA (aprovado pelo titular em 25/12/2026). Vale acima de qualquer outro trecho deste guia e do texto da tarefa
 > **1. Se existir `reels/<hoje>/reel.mp4` sem `publicado.txt`, o Reels de hoje JÁ ESTÁ PRONTO:** não produza outro e não refaça. Confira os links raw, espere até 12:00 e publique com `reel.mp4`, `capa.jpg` e `legenda.txt`; use `primeiro_comentario` do spec.json; grave `publicado.txt`; atualize `reels/serie/fila.md`.
 > **2. Sequência (ordem do titular em 25/12/2026):** a partir da semana de 28/12, **1 VÍDEO REAL e, na sequência, 1 HISTÓRIA em desenho**, sempre alternando. **Quarta = vídeo real** (30/12, 06/01...): clipes de `ferramentas/reels/stock/`, 20 a 45 s, "A empresa disse...", doenças do trabalho, listas. **Sábado = história** (02/01, 09/01...): novela "Casos do Dr. Jackson", 45 a 60 s, continuando a história; de vez em quando "O que acontece com o seu corpo". Na dúvida, veja `"tipo"` no spec.json do último publicado e faça o outro; grave sempre `"tipo": "video"` ou `"tipo": "historia"`. "História" aqui é o DESENHO, não o antigo formato de `estilo_historia.py`. A contagem "1 episódio a cada 3" e a alternância painel/história antiga não valem mais. Reavaliar com o titular em 25/01/2027.

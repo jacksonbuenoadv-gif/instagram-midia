@@ -122,3 +122,6 @@ Pedido do titular: vídeo em **tela cheia** (sem o "quadrado"/palco), **mais ani
 
 ## Modelo
 Na regra de modelos do titular, esta skill roda no Sonnet: é produção a partir de conteúdo já revisado. Só avise para trocar para o Opus se o roteiro trouxer tese nova ou controvertida.
+
+## Regra dos prazos (30/12/2026)
+Nunca falar nem escrever "prazo máximo de 2 anos". Na narração, sem número: existe prazo na Justiça e, se passar, pode-se perder o direito. Na legenda, número só como "regra geral" com "há exceções". Ver `VISIBILIDADE.md`.
