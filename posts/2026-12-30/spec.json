@@ -1,0 +1,29 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type":"cover","style":"photo","photo":"fotos/jackson-escritorio-maos-na-cintura.jpg","filter":"pb","kicker":"ACIDENTE DE TRABALHO","title":"Me acidentei em *viagem a serviço*. É acidente de trabalho?","sub":"O que diz a lei quando você viaja pela empresa."},
+  {"type":"big","kicker":"RESPOSTA CURTA","big":"SIM","big_label":"em regra","paragraphs":["Acidente em **viagem a serviço da empresa** é equiparado a acidente de trabalho, mesmo fora do local e do horário de trabalho.","Vale para o meio de transporte usado, inclusive o **veículo próprio**."],"src":"Lei 8.213/91, art. 21, IV, c"},
+  {"type":"list","kicker":"QUANDO ENTRA","title":"Viagens que *contam*","intro":"Desde que a viagem seja a serviço da empresa:","items":[
+    {"b":"Entrega, visita ou reunião","span":"deslocamento para outra cidade ou estado, por ordem da empresa."},
+    {"b":"Curso ou treinamento","span":"quando a viagem de estudo é paga pela empresa."},
+    {"b":"Qualquer meio de transporte","span":"carro, ônibus, avião ou veículo próprio."}],"src":"Lei 8.213/91, art. 21, IV, a e c"},
+  {"type":"cards","title":"E durante a *viagem*?","cards":[
+    {"code":"PODE SER","tag":"ligado ao trabalho","ok":true,"items":[{"y":true,"text":"Batida na estrada"},{"y":true,"text":"Acidente no trajeto"},{"y":true,"text":"Parada para comer"}]},
+    {"code":"DEPENDE","tag":"analisa-se o caso","ok":false,"items":[{"y":true,"text":"Acidente no hotel: ver a causa"},{"y":false,"text":"Passeio pessoal: em regra, não"},{"y":false,"text":"Desvio por interesse próprio"}]}
+   ],"tip":"O que pesa: a ligação com o trabalho e as provas."},
+  {"type":"options","title":"E se eu ficar *afastado*?","intro":"O caminho muda conforme o tempo de afastamento.","options":[
+    {"b":"Até 15 dias","span":"A empresa paga o salário integral dos primeiros 15 dias (art. 60, §3º)."},
+    {"b":"Mais de 15 dias","span":"O INSS paga o benefício. Se for acidentário (B91), há estabilidade de 12 meses depois da alta (art. 118)."}],"warn":"Ficou sequela? Pode haver auxílio-acidente (art. 86). Cada caso depende de provas."},
+  {"type":"checklist","kicker":"O QUE FAZER","title":"Se isso *aconteceu* com você","items":[
+    {"t":"Avise a empresa e peça a CAT","small":"a empresa deve emitir até o 1º dia útil seguinte"},
+    {"t":"Procure atendimento médico","small":"guarde atestado, laudos, exames e receitas"},
+    {"t":"Prove que era a serviço","small":"ordem de viagem, mensagens, e-mails, notas e passagens"},
+    {"t":"Registre o acidente","small":"boletim de ocorrência, fotos e nome de testemunhas"}]},
+  {"type":"text","kicker":"BASE LEGAL E PRAZO","title":"O que a lei *diz*","paragraphs":[
+    "**Viagem a serviço:** equiparada a acidente de trabalho, independentemente do meio de locomoção (Lei 8.213/91, art. 21, IV, c).",
+    "**CAT:** se a empresa não emitir, você, o médico ou o sindicato podem registrar (art. 22).",
+    "**Prazo:** em regra, até **2 anos depois do fim do contrato**, olhando os últimos 5 anos (CF, art. 7º, XXIX)."],"src":"Lei 8.213/91 · Constituição Federal"},
+  {"type":"cta","title":"Se acidentou *viajando*?","text":"Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.","button":"Envie para um colega"}
+ ]
+}
