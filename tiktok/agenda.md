@@ -1,5 +1,8 @@
 # TikTok @jacksonbueno.adv – republicação do Instagram
 
+> **REGRA DO TITULAR (31/12/2026), vale sobre os horários do roteiro da tarefa:** no máximo **2 publicações por dia** no TikTok: 1 vídeo nativo às 20:00 e **1 repostagem do Instagram às 12:00**.
+> Repostagem: um item por dia; o Reels tem prioridade sobre o carrossel; prefira o que não for tema de INSS; o que sobrar (fila de mais de 7 dias) pode ser pulado, registrando "não repostado" no tiktok.txt. Não mexa no que já está agendado.
+
 > **Regra universal do titular (14/11/2026):** antes de produzir qualquer coisa, leia e aplique `VISIBILIDADE.md` (na raiz do repositório): cada peça deve ajudar o Dr. Jackson Bueno a aparecer nas buscas do Google, das IAs e das redes pelos serviços dele.
 
 Publicado em 13/11/2026: Reels do caminhoneiro (reels/2026-11-12).

@@ -1,0 +1,334 @@
+{
+ "tema": "Caiu de moto indo trabalhar: o que fazer no mesmo dia",
+ "serie": "Caiu de moto indo trabalhar",
+ "parte": "PARTE 2/3",
+ "voz": "Gemini Daro (AI Studio, sintética: ligar 'Conteúdo gerado por IA')",
+ "base_legal": "Lei 8.213/91, art. 22 (CAT)",
+ "frases": [
+  {
+   "fala": "Caiu de moto indo trabalhar?",
+   "blocos": [
+    {
+     "linhas": [
+      "CAIU DE",
+      "MOTO?"
+     ],
+     "clip": "moto_alagamento",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "FAÇA ISSO NO MESMO DIA",
+     "tam": 165,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Faz isso no mesmo dia.",
+   "blocos": [
+    {
+     "linhas": [
+      "FAZ ISSO",
+      "NO MESMO DIA"
+     ],
+     "clip": "ambulancia_lateral",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro: vai no médico e fala que você estava indo pro trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "1. VÁ AO MÉDICO"
+     ],
+     "clip": "medico_consulta",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "E FALE: EU ESTAVA",
+      "INDO PRO TRABALHO"
+     ],
+     "clip": "medico_conversa_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Isso tem que ficar anotado no prontuário.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEM QUE ESTAR",
+      "NO PRONTUÁRIO"
+     ],
+     "clip": "medica_exames_papel",
+     "ini": 2.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Segundo: avisa a empresa por escrito, pode ser no WhatsApp.",
+   "blocos": [
+    {
+     "linhas": [
+      "2. AVISE A EMPRESA",
+      "POR ESCRITO"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "PODE SER",
+      "NO WHATSAPP"
+     ],
+     "clip": "choque_olhando_celular",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Terceiro: tira foto da moto, do local, do machucado, e guarda o nome de quem viu.",
+   "blocos": [
+    {
+     "linhas": [
+      "3. FOTO DA MOTO",
+      "E DO LOCAL"
+     ],
+     "clip": "moto_retrovisor_rua",
+     "ini": 2.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "FOTO DO",
+      "MACHUCADO"
+     ],
+     "clip": "curativo_mao_corte",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "NOME DE",
+      "QUEM VIU"
+     ],
+     "clip": "pedestres_faixa_semaforo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Teve polícia ou socorro? Pega o boletim de ocorrência e o registro do atendimento.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEVE POLÍCIA",
+      "OU SOCORRO?"
+     ],
+     "clip": "viatura_policia_rua",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "PEGUE O BOLETIM",
+      "E O ATENDIMENTO"
+     ],
+     "clip": "maca_ambulancia",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "E a CAT?",
+   "blocos": [
+    {
+     "linhas": [
+      "E A CAT?"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "destaque": 0,
+     "tam": 170
+    }
+   ]
+  },
+  {
+   "fala": "A empresa tem até o primeiro dia útil seguinte pra fazer.",
+   "blocos": [
+    {
+     "linhas": [
+      "ATÉ O 1º DIA",
+      "ÚTIL SEGUINTE"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Se ela não fizer, você mesmo pode registrar.",
+   "blocos": [
+    {
+     "linhas": [
+      "A EMPRESA",
+      "NÃO FEZ?"
+     ],
+     "clip": "chefe_telefone_papel",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "VOCÊ MESMO",
+      "PODE REGISTRAR"
+     ],
+     "clip": "assinatura_papel_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Na parte três eu te conto o que pode segurar o seu emprego.",
+   "blocos": [
+    {
+     "linhas": [
+      "PARTE 3:",
+      "O QUE PODE SEGURAR",
+      "SEU EMPREGO"
+     ],
+     "clip": "demitido_caixa_pertences",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 2,
+     "tam": 100
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA NÃO PERDER"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "destaque": 1,
+     "tam": 105
+    }
+   ]
+  }
+ ],
+ "legenda": "Caiu de moto indo trabalhar? O que fazer no mesmo dia\n1) Vá ao médico e diga que estava indo para o trabalho. 2) Avise a empresa por escrito. 3) Fotografe a moto, o local e o machucado e anote testemunhas. A empresa deve emitir a CAT até o 1º dia útil seguinte; se não emitir, você pode registrar (Lei 8.213/91, art. 22).\n📌 Salve este vídeo. Comente CAT se a empresa não quis fazer.\n▶️ Parte 2/3 · Siga @jacksonbueno.adv para a parte 3 amanhã.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#acidentedetrajeto #acidentedetrabalho #motoboy #cat #direitodotrabalhador",
+ "trilha": "tiktok/nativo/2027-01-02/trilha.wav",
+ "inicios": [
+  0,
+  1.55,
+  3.05,
+  5.4,
+  7.1,
+  9.3,
+  11.55,
+  12.95,
+  15.85,
+  16.9,
+  17.8,
+  19.3,
+  22.45,
+  23.2,
+  26.2,
+  27.2,
+  28.85,
+  32.2
+ ],
+ "cauda": 0.5,
+ "tecnicas": "laço aberto, lista numerada, instrução salvável, terceiro laço (emprego), comando com razão"
+}

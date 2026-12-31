@@ -37,11 +37,11 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 - **Temas (titular, 31/12/2026: no TikTok pode ir além de acidente e doença do trabalho, "o perfil tem que estourar").** Alterne as séries nesta proporção:
   - **~50% acidente de trabalho e doença ocupacional** (o serviço principal; primeiro os que já renderam: moto/trajeto, sem carteira assinada,
     queimadura, choque elétrico, dor no pescoço, silicose/poeira, joelho; depois `dados/regra_pauta.md`).
-  - **~30% direito do trabalhador no dia a dia** (o que mais viraliza no TikTok): demissão e rescisão (o que recebo, pedido de demissão x
+  - **~35% direito do trabalhador no dia a dia** (o que mais viraliza no TikTok): demissão e rescisão (o que recebo, pedido de demissão x
     dispensa, acordo, justa causa), horas extras e banco de horas, salário atrasado, férias, carteira não assinada, assédio moral e metas abusivas,
     insalubridade e periculosidade, gestante, atestado médico, "a empresa pode...?".
-  - **~20% direitos do cidadão que viralizam**: INSS (benefício negado, perícia, auxílio-acidente, aposentadoria por incapacidade, BPC),
-    consumidor (cobrança indevida, nome negativado, voo cancelado, produto com defeito), trânsito e multas, e outras dúvidas comuns.
+  - **~15% consumidor e trânsito:** cobrança indevida, nome negativado, voo cancelado, produto com defeito, multas e outras dúvidas comuns.
+  - **SEM TEMA DE INSS** (ordem do titular, 31/12/2026): nada de benefício, perícia, auxílio-acidente, aposentadoria ou BPC como tema de vídeo nativo.
   Nos temas fora do serviço principal, a fala e a legenda terminam puxando para o perfil ("siga para mais direitos que ninguém te conta"),
   sem dizer que o escritório atende aquela área. Em todo tema: verdade jurídica confirmada em fonte primária, linguagem de quem pesquisa
   (dor, formigamento, caiu, demitido, "a empresa pode?"), sem promessa de resultado. Pode repetir tema do Instagram: o público do TikTok é outro.

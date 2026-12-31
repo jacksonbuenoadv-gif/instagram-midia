@@ -10,14 +10,14 @@ Ponto de partida: 4 seguidores, 1,6 mil visualizações/semana, 98,9% pelo "Para
 | 30/06/2027 | 10.000 |
 
 ## Volume
-3 publicações por dia: 08h30 e 17h (repostagem do Instagram) e 20h (vídeo nativo). Story no Instagram chamando para o TikTok domingo e quarta.
+2 publicações por dia: almoço (repostagem do Instagram) e 20h (vídeo nativo). Story no Instagram chamando para o TikTok domingo e quarta.
 
 ## Mix do nativo
-50% acidente e doença do trabalho, 30% direitos do trabalhador (demissão, horas extras, assédio), 20% INSS, consumidor, trânsito. Séries de 3 partes.
+50% acidente e doença do trabalho, 35% demissão e direitos do trabalhador (horas extras, assédio, verbas), 15% consumidor e trânsito. Sem tema de INSS (pedido do Dr. Jackson em 31/12/2026). Séries de 3 partes.
 
 ## Próximas séries
 1. Caiu de moto indo trabalhar.  2. Pediu demissão sem saber disso.  3. Trabalha sem carteira assinada.
-4. A empresa te humilha na frente dos outros.  5. Dor nas costas que é do trabalho.  6. Benefício do INSS negado.
+4. A empresa te humilha na frente dos outros.  5. Dor nas costas que é do trabalho.  6. Horas extras que a empresa não paga.
 
 ## Semana a semana
 - Segunda: ler números; repetir gancho e tema que mais trouxeram seguidor; cortar o pior.
