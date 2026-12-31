@@ -16,7 +16,8 @@ spec.json:
   ],
   "trilha": "ferramentas/... .mp3 (opcional)"
 }
-- "clip": nome em ferramentas/reels/stock/ ou "FOTO:<arquivo em fotos/>".
+- "clip": nome em ferramentas/reels/stock/, "FOTO:<arquivo em fotos/>" ou "COR:#0f1624" (fundo liso, para o "ERRADO." de impacto).
+- Bloco com "estilo": "capa" (o 1º): linhas gigantes, "kicker" em pílula vermelha, "destaque" em caixa amarela, "y" = centro.
 - "inicios": [s, ...] (um por bloco) fixa o começo de cada bloco; meça as pausas com
   ffmpeg -i voz.wav -af silencedetect=n=-32dB:d=0.06 -f null -  . Sem "inicios", o tempo vem das pausas e do nº de letras.
 - Blocos com mais de 2,4 s viram dois cortes do mesmo clipe (início e zoom diferentes).
@@ -84,6 +85,30 @@ def layer(lines, sz, hi):
     return sd
 
 
+def layer_capa(x):
+    """Capa (quadro 0) no estilo TikTok: kicker em pílula vermelha, linhas gigantes com contorno preto,
+    linha de destaque em caixa amarela com texto escuro."""
+    lines, hi, sz = x['linhas'], x.get('destaque'), x.get('tam', 132)
+    fw = FT % '900' if os.path.exists(FT % '900') else FT % '800'
+    while max(ImageFont.truetype(fw, sz).getlength(t) for t in lines) > W - 220: sz -= 2
+    f = ImageFont.truetype(fw, sz); im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    lh = int(sz * 1.22); y0 = x.get('y', 860) - lh * len(lines) // 2
+    k = x.get('kicker')
+    if k:
+        fk = ImageFont.truetype(FT % '800', 50); wk = d.textlength(k, font=fk)
+        d.rounded_rectangle((W / 2 - wk / 2 - 34, y0 - 120, W / 2 + wk / 2 + 34, y0 - 36), 42, fill=(220, 38, 38, 255))
+        d.text((W / 2 - wk / 2, y0 - 110), k, font=fk, fill=(255, 255, 255, 255))
+    for i, s in enumerate(lines):
+        w = d.textlength(s, font=f); xx = (W - w) / 2; yy = y0 + i * lh
+        if hi == i:
+            d.rounded_rectangle((xx - 30, yy - 6, xx + w + 30, yy + lh - 14), 22, fill=(250, 204, 21, 255))
+            d.text((xx, yy), s, font=f, fill=(15, 22, 36, 255))
+        else:
+            d.text((xx, yy), s, font=f, fill=(255, 255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0, 255))
+    sd = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd.alpha_composite(im.filter(ImageFilter.GaussianBlur(18)).point(lambda v: v)); sd.alpha_composite(im)
+    return sd
+
+
 def fixo(parte):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = ImageFont.truetype(FT % '800', 40); w = d.textlength(parte, font=f)
@@ -125,7 +150,9 @@ def zoomed(f, z, cx, cy):
 class Src:
     def __init__(s, clip, ini):
         s.foto = None
-        if clip.startswith('FOTO:'):
+        if clip.startswith('COR:'):
+            c = clip[4:].lstrip('#'); s.foto = np.full((H, W, 3), [int(c[4:6], 16), int(c[2:4], 16), int(c[0:2], 16)], np.uint8)
+        elif clip.startswith('FOTO:'):
             s.foto = cover(cv2.imread(R + 'fotos/' + clip[5:]))
         else:
             s.cap = cv2.VideoCapture(S + clip + '.mp4'); s.n = s.cap.get(cv2.CAP_PROP_FRAME_COUNT)
@@ -147,11 +174,11 @@ def main():
     shots = []
     for a, b, x in bl:
         z0, z1 = x.get('zoom', [1.04, 1.16]); cx, cy = x.get('centro', [.5, .5]); ini = x.get('ini', 1.0)
-        if b - a > 2.4 and not x['clip'].startswith('FOTO:'):
+        if b - a > 2.4 and x['clip'].split(':')[0] not in ('FOTO', 'COR'):
             m = (a + b) / 2; shots += [(a, m, x, ini, z0, (z0 + z1) / 2, cx, cy), (m, b, x, ini + 3.0, z1 * 1.06, z1 * 1.14, cx, cy)]
         else:
             shots.append((a, b, x, ini, z0, z1, cx, cy))
-    L = {id(x): to_np(layer(x['linhas'], x.get('tam', 92), x.get('destaque'))) for _, _, x in bl}
+    L = {id(x): to_np(layer_capa(x) if x.get('estilo') == 'capa' else layer(x['linhas'], x.get('tam', 92), x.get('destaque'))) for _, _, x in bl}
     FX = to_np(fixo(spec.get('parte', '')))
     gr = [cv2.resize(np.random.default_rng(i).normal(0, 2.4, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for i in range(6)]
 

@@ -69,6 +69,17 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 5. `python3 ferramentas/tiktok/nativo.py <spec> <voz.wav> <pasta> --folha` → conferir `folha.jpg` (fora do repositório) com Read;
    depois sem `--folha` → `video.mp4` + `capa.jpg`. Fonte Montserrat .woff2 (npm i em ferramentas/). Símbolos como "→" não existem na fonte: escreva por extenso.
 
+## Capa e persuasão (titular, 31/12/2026: a capa precisa chamar muito mais atenção)
+- 1º bloco com `"estilo": "capa"`: `kicker` em pílula vermelha que abre curiosidade ("A EMPRESA NÃO TE CONTA"), 2 a 3 linhas gigantes
+  (`tam` 150 a 170), a palavra que identifica o público em caixa amarela, rosto de gente na imagem.
+- Roteiro, nesta ordem: chamada de identidade ("Se você vai de moto pro trabalho, para tudo") → laço aberto ("a empresa vai te falar uma frase")
+  → crença comum → "Errado." em tela lisa (`COR:#0f1624`) → lei e artigo (autoridade) → o que a pessoa pode ganhar → segundo laço, com o que
+  ela perde se não souber → "me segue agora, pra não perder a parte 2". Legenda com pergunta para comentar.
+- Persuasão sempre com fatos verdadeiros: sem promessa de resultado e sem valores.
+- Voz Daro (masculina). Banco de clipes: `ferramentas/reels/stock/README.md` (lote de 31/12/2026: demissão, assédio, dinheiro, polícia,
+  justiça, hospital, moto, gestante); serve também para o Instagram.
+- **Aprovação:** se a pasta tiver `aguardando_aprovacao.txt`, NÃO agende esse vídeo (o titular ainda vai aprovar). Só o 1º vídeo precisa disso.
+
 ## Publicação (agendar no TikTok Studio)
 - Processo técnico testado (aba auxiliar favicon.ico + BroadcastChannel 'jbbridge', nome do arquivo = primeira linha da legenda + ".mp4",
   colar o resto com ClipboardEvent('paste'), **Tab de verdade** para gravar a descrição, rádio "schedule", "Select date"/"Select time")
