@@ -96,3 +96,7 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 ## Proibido
 Comprar seguidores, seguir/curtir/comentar em massa, robôs de engajamento, promessa de resultado, valores de indenização,
 casos reais de clientes, falar mal de empresa citada, voz Chatterbox/Piper, alterar o site.
+
+## Atenção jurídica (conferido em 31/12/2026)
+- **EC 141/2026:** desde 16/12/2026, 2 folgas semanais e teto de 42 h (40 h em 16/12/2027). Não dizer "44 horas" nem "6x1" como regra atual. Há exceções (norma coletiva, 12x36): conferir em gov.br/trabalho-e-emprego antes de citar.
+- **ANAC (Res. 813/2026, desde 26/10/2026):** acabou a obrigação de comunicação após 1 h; seguem alimentação após 2 h e hospedagem após 4 h.
