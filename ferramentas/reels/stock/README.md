@@ -93,6 +93,62 @@ Reduzidos para 720x1280, 30 fps, sem áudio. Use o nome do arquivo sem `.mp4` no
 | faxineira_balde | mulher de macacão limpando com balde | limpeza, insalubridade | 6195519 |
 | equipe_poste_rede | equipe de rede trabalhando em poste | eletricidade, risco | 31044647 |
 | caminhao_cesto_rua | caminhão com cesto aéreo na rua | eletricidade, altura | 40746397 |
+| demitido_caixa_pertences | homem saindo do escritório com caixa de pertences | demissão, rescisão, justa causa | 9365579 |
+| arrumando_caixa_mesa | homem guardando coisas numa caixa na mesa | demissão, desligamento | 7581327 |
+| chefe_gritando_reuniao | chefe gritando com a equipe na mesa | assédio moral, metas abusivas | 7640080 |
+| chefe_telefone_papel | chefe ao telefone entregando papel | cobrança, advertência | 8134381 |
+| discussao_escritorio_mulher | mulher discutindo no escritório | conflito, assédio | 9034535 |
+| discussao_janela | mulher discutindo com colega | briga no trabalho | 8557555 |
+| papeis_na_mesa_cobranca | mãos batendo papéis na mesa | assinatura forçada, pressão | 8471105 |
+| contando_notas_caixa | mãos contando dinheiro | verbas, indenização, salário | 6326861 |
+| dinheiro_sobre_mesa | mãos mexendo em cédulas | salário, por fora, acerto | 34993441 |
+| carteira_vazia_maos | carteira vazia aberta | salário atrasado, dívida | 6353331 |
+| carteira_vazia_preta | homem abrindo carteira vazia | sem dinheiro, FGTS | 7924953 |
+| contas_vencidas_sofa | homem lendo contas vencidas | dívida, nome negativado | 7924459 |
+| algemas_grade | algemas soltas atrás da grade | crime, justiça, impacto | 10475367 |
+| policial_viatura_radio | policial na viatura à noite | assalto no trabalho, BO | 10476419 |
+| luzes_policia_noite | mulher de noite com luzes de polícia | assalto, violência | 5450601 |
+| viatura_policia_rua | viatura policial na rua | polícia, ocorrência | 40576608 |
+| guarda_transito | guarda de trânsito sinalizando | trânsito, multa | 19577833 |
+| ambulancia_lateral | ambulância parada | acidente grave, socorro | 6520225 |
+| ambulancia_portas | portas de ambulância à noite | emergência, acidente fatal | 8944419 |
+| maca_ambulancia | socorristas colocando maca na ambulância | acidente grave | 6520246 |
+| bicicleta_caida_estrada | bicicleta caída na estrada | acidente de trajeto | 10854161 |
+| moto_alagamento | moto atravessando rua alagada | entregador, risco, chuva | 28116653 |
+| moto_noite_cidade | moto em movimento à noite | motoboy, noite | 34619059 |
+| motoqueiro_transito_chuva | motoqueiro parado no trânsito | motoboy, trajeto | 36145117 |
+| enfaixando_punho | enfermeira enfaixando punho | lesão na mão, punho | 5721607 |
+| curativo_mao_corte | curativo na mão sendo cortado | acidente com máquina | 5721609 |
+| corredor_centro_cirurgico | porta de centro cirúrgico | cirurgia, sequela | 40791480 |
+| internada_leito | mulher internada no leito | internação, afastamento | 6130228 |
+| mulher_chorando_perfil | mulher chorando de perto | depressão, assédio, luto | 6268838 |
+| olho_com_lagrima | olho com lágrima em close | emoção, gancho de impacto | 6269152 |
+| insonia_cama_escuro | homem na cama sem dormir | burnout, ansiedade | 6943535 |
+| celular_na_cama_noite | homem no celular de madrugada | insônia, WhatsApp do chefe | 6943536 |
+| desespero_maos_cabeca | homem com as mãos na cabeça, desesperado | gancho de susto, demissão | 7924517 |
+| reacao_surpresa_mulher | mulher surpresa olhando a câmera | gancho, reação | 8627749 |
+| choque_olhando_celular | mulher chocada com o celular | notícia, mensagem de demissão | 4883833 |
+| fofoca_no_ouvido | mulher cochichando no ouvido | segredo, ninguém te conta | 3761655 |
+| lendo_documentos_preocupada | mulher lendo documentos | contrato, rescisão | 7247817 |
+| organizando_papeis_trabalho | mulher com papéis na mesa | prazos, provas | 8926983 |
+| martelo_juiz_batendo | martelo do juiz batendo | justiça, sentença | 34536748 |
+| martelo_mesa_pb | martelo e documento na mesa | processo, prazo | 6101365 |
+| relogio_escuro | relógio antigo na penumbra | horas extras, prazo | 11267667 |
+| despertador_close | despertador em close | jornada, horas extras, prazo | 7034348 |
+| gravida_trabalhando_notebook | grávida no notebook | gestante, estabilidade | 7572251 |
+| gravida_sofa_computador | grávida no sofá com computador | gestante, licença | 7155123 |
+| atendente_escritorio_headset | atendente de headset | telemarketing | 8048478 |
+| secretaria_exausta_telefone | mulher exausta ao telefone | esgotamento, assédio | 8468761 |
+| medica_duvida | médica coçando a cabeça | perícia, laudo, dúvida | 5238648 |
+| enfermeiro_cansado | enfermeiro cansado de braços cruzados | plantão, enfermagem | 6631331 |
+| dor_lombar_close | mãos na lombar em close | coluna, hérnia | 7299337 |
+| operaria_obra_luva | operária de capacete calçando luva | construção, EPI | 8965542 |
+| torno_engrenagem_escuro | peça de máquina em close | acidente com máquina | 5846713 |
+| conferindo_caixa_deposito | mãos marcando caixa | depósito, logística | 37546338 |
+| onibus_passageiros_sombra | passageiros no ônibus | trajeto | 20572998 |
+| onibus_cobrador | corredor de ônibus com cobrador | trajeto, motorista | 34458379 |
+| compras_mercado_caixa | cliente no balcão do mercado | comércio, consumidor | 8027663 |
+| aeroporto_pista | pista de aeroporto | voo cancelado | 11992932 |
 
 Para ampliar o banco: `python3 ferramentas/reels/baixar_clip.py <link do Pexels> <nome> "<o que mostra>" "<bom para>"`
 (baixa, reduz para 720x1280/30 fps sem áudio e acrescenta a linha nesta tabela). Exige acesso a www.pexels.com e videos.pexels.com;
