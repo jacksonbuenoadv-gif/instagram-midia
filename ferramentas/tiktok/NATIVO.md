@@ -34,16 +34,25 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 - Cada tema vira uma **série de 3 partes** em dias seguidos ("Parte 1/3", "Parte 2/3", "Parte 3/3" no canto superior do quadro 0).
   Ex.: "Caiu de moto indo trabalhar" → P1 é acidente de trabalho? / P2 o que fazer no dia (CAT, atestado, fotos) / P3 estabilidade e indenização.
   A parte 3 termina com "Siga: amanhã começa ___" (o tema da próxima série).
-- Ordem dos temas: primeiro os que já renderam (moto/trajeto, sem carteira assinada, queimadura, choque elétrico, dor no pescoço, silicose/poeira,
-  joelho), depois `dados/regra_pauta.md` (maior nota livre). Sempre acidente de trabalho ou doença ocupacional, nas palavras de quem pesquisa
-  (dor, formigamento, zumbido, ansiedade, caiu, queimou, cortou...). Pode repetir tema do Instagram: o público do TikTok é outro.
+- **Temas (titular, 31/12/2026: no TikTok pode ir além de acidente e doença do trabalho, "o perfil tem que estourar").** Alterne as séries nesta proporção:
+  - **~50% acidente de trabalho e doença ocupacional** (o serviço principal; primeiro os que já renderam: moto/trajeto, sem carteira assinada,
+    queimadura, choque elétrico, dor no pescoço, silicose/poeira, joelho; depois `dados/regra_pauta.md`).
+  - **~30% direito do trabalhador no dia a dia** (o que mais viraliza no TikTok): demissão e rescisão (o que recebo, pedido de demissão x
+    dispensa, acordo, justa causa), horas extras e banco de horas, salário atrasado, férias, carteira não assinada, assédio moral e metas abusivas,
+    insalubridade e periculosidade, gestante, atestado médico, "a empresa pode...?".
+  - **~20% direitos do cidadão que viralizam**: INSS (benefício negado, perícia, auxílio-acidente, aposentadoria por incapacidade, BPC),
+    consumidor (cobrança indevida, nome negativado, voo cancelado, produto com defeito), trânsito e multas, e outras dúvidas comuns.
+  Nos temas fora do serviço principal, a fala e a legenda terminam puxando para o perfil ("siga para mais direitos que ninguém te conta"),
+  sem dizer que o escritório atende aquela área. Em todo tema: verdade jurídica confirmada em fonte primária, linguagem de quem pesquisa
+  (dor, formigamento, caiu, demitido, "a empresa pode?"), sem promessa de resultado. Pode repetir tema do Instagram: o público do TikTok é outro.
+  Ajuste a proporção toda segunda pelo que trouxer mais seguidores (`desempenho.md`).
 - Registre a série em `tiktok/nativo/series.md` (tema, partes, datas).
 
 ## Legenda do TikTok (curta, para busca)
 - Primeira linha: a pergunta como se digita na busca do TikTok/Google ("Caiu de moto indo para o trabalho é acidente de trabalho?").
 - 1 frase de resposta direta com a lei (ex.: "Em regra, sim: Lei 8.213/91, art. 21, IV, d.").
 - "Parte 1/3 · Siga @jacksonbueno.adv para a parte 2."
-- "👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil"
+- "👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil" (mantenha a assinatura também nos temas de outras áreas: é o que faz o Google e as IAs ligarem o perfil ao serviço)
 - 4 a 6 hashtags específicas em português (#acidentedetrabalho #doencaocupacional #direitodotrabalhador + do tema).
 - Até ~400 caracteres. Sem promessa de resultado, sem valores.
 
