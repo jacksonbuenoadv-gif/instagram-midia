@@ -56,6 +56,19 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 - 4 a 6 hashtags específicas em português (#acidentedetrabalho #doencaocupacional #direitodotrabalhador + do tema).
 - Até ~400 caracteres. Sem promessa de resultado, sem valores.
 
+## Como produzir (testado em 31/12/2026, 1º vídeo: tiktok/nativo/2027-01-01)
+1. `spec.json` no modelo de `tiktok/nativo/2027-01-01/spec.json` (frases, blocos de tela, clipes, legenda).
+2. **Voz no Google AI Studio pelo Claude in Chrome** (mcp__claude-in-chrome__*): no Chrome o botão de download salva direto em
+   `C:\Users\Jackson Bueno\Downloads` ("Generated Audio <data> - <hora>.wav"), sem janela; traga com `device_stage_files`.
+   No navegador integrado do app o download abre uma janela "Salvar como" que ninguém responde: use o integrado para a voz só se o Chrome
+   não estiver conectado e, nesse caso, peça ao titular por PushNotification para salvar o arquivo. Na página: "Create new dialog" → caixa de texto →
+   Style = "Brazilian Portuguese, energetic TikTok creator talking to a friend, fast pace, warm and confident, natural conversational tone,
+   not a radio announcer" → Run → esperar o player mostrar a duração → download.
+3. Meça as pausas: `ffmpeg -i voz.wav -af silencedetect=n=-32dB:d=0.06 -f null -` e preencha `"inicios"` (início de cada bloco) no spec.
+4. Trilha: `python3 ferramentas/trilha.py --so-audio tiktok/nativo/<data>/trilha.wav "<tema>" 32` e `"trilha"` no spec.
+5. `python3 ferramentas/tiktok/nativo.py <spec> <voz.wav> <pasta> --folha` → conferir `folha.jpg` (fora do repositório) com Read;
+   depois sem `--folha` → `video.mp4` + `capa.jpg`. Fonte Montserrat .woff2 (npm i em ferramentas/). Símbolos como "→" não existem na fonte: escreva por extenso.
+
 ## Publicação (agendar no TikTok Studio)
 - Processo técnico testado (aba auxiliar favicon.ico + BroadcastChannel 'jbbridge', nome do arquivo = primeira linha da legenda + ".mp4",
   colar o resto com ClipboardEvent('paste'), **Tab de verdade** para gravar a descrição, rádio "schedule", "Select date"/"Select time")
