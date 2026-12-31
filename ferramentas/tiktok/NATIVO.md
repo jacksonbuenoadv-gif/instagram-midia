@@ -1,0 +1,65 @@
+# Vídeo NATIVO do TikTok @jacksonbueno.adv (pedido do titular, 31/12/2026)
+
+> Objetivo: **ganhar seguidores no TikTok**. Em 31/12/2026 a conta tinha 4 seguidores, 1,6 mil visualizações por semana
+> (98,9% vindas do "Para você") e só 2 visitas ao perfil. Os conteúdos repostados do Instagram (carrosséis e legendas longas)
+> informam, mas não fazem ninguém seguir. Este vídeo é feito **para o TikTok**, em paralelo à repostagem do Instagram
+> (tarefa "TikTok · Repostar do IG"), que continua.
+>
+> Vale junto com `VISIBILIDADE.md` (raiz) e com as regras de `ferramentas/reels/COMO_FAZER.md` que tratam de **verdade jurídica,
+> REGRA DOS PRAZOS, voz do AI Studio (proibida voz Chatterbox/Piper), pronúncia "Cáti" e regra dos 90 dias dos clipes**.
+> Neste guia mudam o formato, a duração, o gancho, o fim e a legenda.
+
+## O que mais rendeu no TikTok (analytics de 31/12/2026, 7 dias)
+1. Vídeo "Caiu de moto indo para o trabalho" (Reels padrão cinema, 01:47): 387 visualizações. Vídeo rende mais que carrossel.
+2. "Me acidentei sem carteira assinada": 296.  3. Queimadura no trabalho: 92.  4. Choque elétrico: 83.  5. Dor no pescoço/cervicalgia: 83.
+Termos buscados que trouxeram gente: "dolor pulmonar por silicosis", "acidente em contrato", "doença ocupacional no joelho".
+Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
+
+## Formato (não negociar)
+- **Vertical 1080x1920, 15 a 35 s** (ideal 20 a 28 s). Curto = mais gente assiste até o fim = o TikTok entrega mais.
+- **Gancho no quadro 0 e na primeira fala (até 1,5 s):** a frase que faz parar, nas palavras do trabalhador. Modelos:
+  - "A empresa disse que ___? **ERRADO.**"  · "Se você ___, **não peça demissão** antes de ver isso."
+  - "3 sinais de que a sua dor **é do trabalho**." · "Caiu de moto indo trabalhar? Escuta."
+  - "Mito ou verdade: ___?" · "O que ninguém te conta quando você ___."
+- **Corte a cada 1 a 2,5 s**, clipe em tela cheia ligado à fala (`ferramentas/reels/stock/`, ver README), zoom lento, um texto por vez
+  no centro, 2 a 4 palavras por bloco, palavra-chave em dourado. Modelo de código: `ferramentas/cinema/amostra_video_real.py`
+  (e `lista_2027.py` para listas numeradas). Sem selo, pílula ou cartão empilhado. "@jacksonbueno.adv" discreto no rodapé.
+- **Fim que faz seguir (último 1,5 a 3 s):** fala e tela "**Siga para a parte 2**" (ou "Siga: amanhã tem a parte 2", "Siga para não perder o próximo").
+  Nada de chamar para o WhatsApp dentro do vídeo: o pedido do vídeo é SEGUIR. O WhatsApp fica só na legenda.
+- **Loop:** a última frase deve encaixar na primeira (o vídeo reinicia e a pessoa assiste de novo).
+- **Voz:** Google AI Studio (Daro ou Fola), tom de conversa, rápido, frases curtas. Voz sintética → ligar "Conteúdo gerado por IA" no TikTok.
+- **Som:** voz em -14 LUFS e trilha instrumental baixa (pode reaproveitar `ferramentas/trilha.py`). Arquivo final abaixo de 50 MB.
+
+## Séries (o que faz a pessoa seguir)
+- Cada tema vira uma **série de 3 partes** em dias seguidos ("Parte 1/3", "Parte 2/3", "Parte 3/3" no canto superior do quadro 0).
+  Ex.: "Caiu de moto indo trabalhar" → P1 é acidente de trabalho? / P2 o que fazer no dia (CAT, atestado, fotos) / P3 estabilidade e indenização.
+  A parte 3 termina com "Siga: amanhã começa ___" (o tema da próxima série).
+- Ordem dos temas: primeiro os que já renderam (moto/trajeto, sem carteira assinada, queimadura, choque elétrico, dor no pescoço, silicose/poeira,
+  joelho), depois `dados/regra_pauta.md` (maior nota livre). Sempre acidente de trabalho ou doença ocupacional, nas palavras de quem pesquisa
+  (dor, formigamento, zumbido, ansiedade, caiu, queimou, cortou...). Pode repetir tema do Instagram: o público do TikTok é outro.
+- Registre a série em `tiktok/nativo/series.md` (tema, partes, datas).
+
+## Legenda do TikTok (curta, para busca)
+- Primeira linha: a pergunta como se digita na busca do TikTok/Google ("Caiu de moto indo para o trabalho é acidente de trabalho?").
+- 1 frase de resposta direta com a lei (ex.: "Em regra, sim: Lei 8.213/91, art. 21, IV, d.").
+- "Parte 1/3 · Siga @jacksonbueno.adv para a parte 2."
+- "👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil"
+- 4 a 6 hashtags específicas em português (#acidentedetrabalho #doencaocupacional #direitodotrabalhador + do tema).
+- Até ~400 caracteres. Sem promessa de resultado, sem valores.
+
+## Publicação (agendar no TikTok Studio)
+- Processo técnico testado (aba auxiliar favicon.ico + BroadcastChannel 'jbbridge', nome do arquivo = primeira linha da legenda + ".mp4",
+  colar o resto com ClipboardEvent('paste'), **Tab de verdade** para gravar a descrição, rádio "schedule", "Select date"/"Select time")
+  está descrito no prompt da tarefa "TikTok · Repostar do IG" e em `tiktok/agenda.md`.
+- Horário: **20:00** (America/Sao_Paulo), um vídeo nativo por dia, no próximo dia livre depois do último nativo agendado.
+  Não usar 08:30 nem 17:00 (são da repostagem). Ligar "Conteúdo gerado por IA".
+- Pare na hora se o TikTok mostrar "Please wait..." ou HTTP 403 (anti-robô) e tente na próxima execução.
+
+## Pastas e registros
+- `tiktok/nativo/AAAA-MM-DD/` (data em que vai ao ar): `spec.json`, `video.mp4`, `capa.jpg`, `legenda.txt`, `agendado.txt`.
+- `tiktok/nativo/clipes.md`: clipes usados e data (não repetir em 90 dias, contando também os Reels).
+- `tiktok/nativo/desempenho.md`: toda segunda, números da semana (seguidores, visualizações, visitas ao perfil, top 5) e o que ajustar.
+
+## Proibido
+Comprar seguidores, seguir/curtir/comentar em massa, robôs de engajamento, promessa de resultado, valores de indenização,
+casos reais de clientes, falar mal de empresa citada, voz Chatterbox/Piper, alterar o site.
