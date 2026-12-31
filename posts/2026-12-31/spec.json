@@ -1,0 +1,29 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {"type":"cover","style":"gold","kicker":"DOENÇA OCUPACIONAL","title":"Não consigo dormir por causa do *turno*. Tenho direito?","sub":"Insônia e cansaço por causa da jornada podem ser doença do trabalho."},
+  {"type":"big","kicker":"RESPOSTA CURTA","big":"PODE","big_label":"depende do caso","paragraphs":["A lista do Ministério da Saúde relaciona **distúrbios do sono** a fatores do trabalho, como **jornada, turnos e trabalho noturno**.","Não é automático: precisa de **diagnóstico médico** e ligação com o trabalho."],"src":"Portaria GM/MS 1.999/2023 · Lei 8.213/91, art. 20"},
+  {"type":"list","kicker":"SINAIS DE ALERTA","title":"Como isso *aparece*","intro":"Só o médico diagnostica. Fique atento se você sente:","items":[
+    {"b":"Dificuldade para dormir","span":"demora a pegar no sono ou acorda várias vezes, mesmo cansado."},
+    {"b":"Cansaço o dia todo","span":"o sono não descansa e a sonolência atrapalha o serviço."},
+    {"b":"Sono desregulado","span":"noite virada, troca de turno ou escala que muda toda semana."}],"src":"CID F51.2 e G47.2 (distúrbio do ciclo vigília-sono)"},
+  {"type":"cards","title":"Pode ser *do trabalho*?","cards":[
+    {"code":"PODE SER","tag":"ligado ao trabalho","ok":true,"items":[{"y":true,"text":"Escala de turnos que muda"},{"y":true,"text":"Trabalho noturno por anos"},{"y":true,"text":"Jornada longa e sobrecarga"}]},
+    {"code":"DEPENDE","tag":"analisa-se o caso","ok":false,"items":[{"y":false,"text":"Sem laudo médico"},{"y":false,"text":"Sem prova da jornada"},{"y":false,"text":"Causa sem ligação com o serviço"}]}
+   ],"tip":"O que pesa: laudo médico e provas da jornada."},
+  {"type":"options","title":"E se eu ficar *afastado*?","intro":"O caminho muda conforme o tempo de afastamento.","options":[
+    {"b":"Até 15 dias","span":"A empresa paga o salário integral dos primeiros 15 dias (art. 60, §3º)."},
+    {"b":"Mais de 15 dias","span":"O INSS paga o benefício. Se for acidentário (B91), há estabilidade de 12 meses depois da alta (art. 118)."}],"warn":"Doença fora da lista pode ser reconhecida em caso excepcional (art. 20, §2º)."},
+  {"type":"checklist","kicker":"O QUE FAZER","title":"Se isso *acontece* com você","items":[
+    {"t":"Procure um médico","small":"peça laudo e atestado com o CID e siga o tratamento"},
+    {"t":"Guarde as provas da jornada","small":"escalas, cartão de ponto, troca de turno e mensagens"},
+    {"t":"Peça seus exames da empresa","small":"ASO e exames de admissão, periódicos e demissional"},
+    {"t":"Peça a CAT","small":"se a empresa não emitir, você ou o médico podem registrar"}]},
+  {"type":"text","kicker":"BASE LEGAL E PRAZO","title":"O que a lei *diz*","paragraphs":[
+    "**Doença do trabalho:** o trabalho não precisa ser a única causa, basta ter contribuído diretamente (Lei 8.213/91, arts. 20 e 21, I).",
+    "**Lista oficial:** distúrbios do sono constam na Portaria GM/MS 1.999/2023 (CID F51.2 e G47.2).",
+    "**Prazo:** regra geral de 5 anos durante o contrato e até 2 anos depois de sair da empresa (CF, art. 7º, XXIX). Há exceções: consulte logo."],"src":"Lei 8.213/91 · Portaria GM/MS 1.999/2023"},
+  {"type":"cta","title":"Perdeu o sono por *causa do trabalho*?","text":"Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de doença ocupacional e acidente de trabalho.","button":"Envie para quem trabalha à noite"}
+ ]
+}
