@@ -1,7 +1,7 @@
 # TikTok @jacksonbueno.adv – republicação do Instagram
 
-> **REGRA DO TITULAR (31/12/2026), vale sobre os horários do roteiro da tarefa:** no máximo **2 publicações por dia** no TikTok: 1 vídeo nativo às 20:00 e **1 repostagem do Instagram às 12:00**.
-> Repostagem: um item por dia; o Reels tem prioridade sobre o carrossel; prefira acidente de trabalho e doença ocupacional (ordem de 01/01/2027) e evite tema de INSS; o que sobrar (fila de mais de 7 dias) pode ser pulado, registrando "não repostado" no tiktok.txt. Não mexa no que já está agendado.
+> **REGRA DO TITULAR (01/01/2027), substitui as anteriores:** no TikTok entram **só vídeos**. Nada de carrossel nem post do feed (nem a versão em vídeo dos slides).
+> 1 vídeo novo por dia às 20:00 e os Reels do Instagram (qua e sáb) no dia seguinte às 12:00. Os itens já agendados permanecem.
 
 > **Regra universal do titular (14/11/2026):** antes de produzir qualquer coisa, leia e aplique `VISIBILIDADE.md` (na raiz do repositório): cada peça deve ajudar o Dr. Jackson Bueno a aparecer nas buscas do Google, das IAs e das redes pelos serviços dele.
 

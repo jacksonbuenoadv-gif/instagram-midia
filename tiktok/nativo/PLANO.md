@@ -10,7 +10,7 @@ Ponto de partida: 4 seguidores, 1,6 mil visualizações/semana, 98,9% pelo "Para
 | 30/06/2027 | 5.000 |
 
 ## Volume
-2 publicações por dia: almoço (repostagem do Instagram) e 20h (vídeo nativo). Story no Instagram chamando para o TikTok domingo e quarta.
+Só vídeos (01/01/2027): 1 vídeo novo por dia às 20h (5 nativos e 2 gravados pelo titular, terça e quinta) e os 2 Reels do Instagram no almoço. Sem carrosséis. Story no Instagram chamando para o TikTok domingo e quarta.
 
 ## Mix do nativo
 **Temas (01/01/2027): só acidente de trabalho e doença ocupacional, com destaque para trajeto. Metas: 200 em 31/01, 1.000 em 31/03, 5.000 em 30/06 (estimativas, sem garantia). Vale sobre o que disser diferente abaixo.**
