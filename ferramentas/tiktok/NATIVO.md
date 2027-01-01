@@ -34,18 +34,12 @@ Atualize esta seção com os números de `tiktok/nativo/desempenho.md`.
 - Cada tema vira uma **série de 3 partes** em dias seguidos ("Parte 1/3", "Parte 2/3", "Parte 3/3" no canto superior do quadro 0).
   Ex.: "Caiu de moto indo trabalhar" → P1 é acidente de trabalho? / P2 o que fazer no dia (CAT, atestado, fotos) / P3 estabilidade e indenização.
   A parte 3 termina com "Siga: amanhã começa ___" (o tema da próxima série).
-- **Temas (titular, 31/12/2026: no TikTok pode ir além de acidente e doença do trabalho, "o perfil tem que estourar").** Alterne as séries nesta proporção:
-  - **~50% acidente de trabalho e doença ocupacional** (o serviço principal; primeiro os que já renderam: moto/trajeto, sem carteira assinada,
-    queimadura, choque elétrico, dor no pescoço, silicose/poeira, joelho; depois `dados/regra_pauta.md`).
-  - **~35% direito do trabalhador no dia a dia** (o que mais viraliza no TikTok): demissão e rescisão (o que recebo, pedido de demissão x
-    dispensa, acordo, justa causa), horas extras e banco de horas, salário atrasado, férias, carteira não assinada, assédio moral e metas abusivas,
-    insalubridade e periculosidade, gestante, atestado médico, "a empresa pode...?".
-  - **~15% consumidor e trânsito:** cobrança indevida, nome negativado, voo cancelado, produto com defeito, multas e outras dúvidas comuns.
-  - **SEM TEMA DE INSS** (ordem do titular, 31/12/2026): nada de benefício, perícia, auxílio-acidente, aposentadoria ou BPC como tema de vídeo nativo.
-  Nos temas fora do serviço principal, a fala e a legenda terminam puxando para o perfil ("siga para mais direitos que ninguém te conta"),
-  sem dizer que o escritório atende aquela área. Em todo tema: verdade jurídica confirmada em fonte primária, linguagem de quem pesquisa
-  (dor, formigamento, caiu, demitido, "a empresa pode?"), sem promessa de resultado. Pode repetir tema do Instagram: o público do TikTok é outro.
-  Ajuste a proporção toda segunda pelo que trouxer mais seguidores (`desempenho.md`).
+- **Temas (ordem do titular, 01/01/2027, substitui a anterior): SÓ acidente de trabalho e doença ocupacional.** Nada de demissão comum, horas extras,
+  consumidor, trânsito fora do trabalho ou INSS como tema. **Acidente de trajeto tem destaque:** cerca de 1 em cada 3 séries.
+  Os demais: máquina/amputação, queda de altura, culpa da empresa, CAT, coluna, ombro, LER/DORT, perda auditiva, saúde mental, silicose, dermatite,
+  doença descoberta depois da saída, demitido doente, acidente fatal; públicos: caminhoneiro, mineração, construção, frigorífico, indústria, motoboy, professor, telemarketing.
+  Ganchos que alcancem muita gente ("pode me demitir doente?", "posso gravar meu chefe?"), sempre ligados a acidente ou doença.
+  Em todo tema: verdade jurídica conferida em fonte primária, linguagem de quem pesquisa, sem promessa de resultado.
 - Registre a série em `tiktok/nativo/series.md` (tema, partes, datas).
 
 ## Legenda do TikTok (curta, para busca)

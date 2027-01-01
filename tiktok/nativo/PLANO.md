@@ -5,15 +5,15 @@ Ponto de partida: 4 seguidores, 1,6 mil visualizações/semana, 98,9% pelo "Para
 ## Metas (conferir toda segunda; são alvos, não garantia)
 | prazo | seguidores |
 |---|---|
-| 31/01/2027 | 300 |
-| 31/03/2027 | 2.000 |
-| 30/06/2027 | 10.000 |
+| 31/01/2027 | 200 |
+| 31/03/2027 | 1.000 |
+| 30/06/2027 | 5.000 |
 
 ## Volume
 2 publicações por dia: almoço (repostagem do Instagram) e 20h (vídeo nativo). Story no Instagram chamando para o TikTok domingo e quarta.
 
 ## Mix do nativo
-50% acidente e doença do trabalho, 35% demissão e direitos do trabalhador (horas extras, assédio, verbas), 15% consumidor e trânsito. Sem tema de INSS (pedido do Dr. Jackson em 31/12/2026). Séries de 3 partes.
+**Temas (01/01/2027): só acidente de trabalho e doença ocupacional, com destaque para trajeto. Metas: 200 em 31/01, 1.000 em 31/03, 5.000 em 30/06 (estimativas, sem garantia). Vale sobre o que disser diferente abaixo.**
 
 ## Próximas séries
 1. Caiu de moto indo trabalhar.  2. Pediu demissão sem saber disso.  3. Trabalha sem carteira assinada.
@@ -23,7 +23,7 @@ Ponto de partida: 4 seguidores, 1,6 mil visualizações/semana, 98,9% pelo "Para
 - Segunda: ler números; repetir gancho e tema que mais trouxeram seguidor; cortar o pior.
 - Todo dia: responder comentários; boa pergunta vira vídeo "respondendo".
 - Vídeo que passar de 3x a média: fazer parte extra em 24 h.
-- 30 dias sem chegar a 300: trocar o formato do gancho e testar 15 a 20 s.
+- 30 dias sem chegar a 200: trocar o formato do gancho e testar 15 a 20 s.
 
 ## Titular (acelera muito)
 - 2 vídeos por semana com o próprio rosto (30 s, celular).

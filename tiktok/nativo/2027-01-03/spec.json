@@ -262,13 +262,12 @@
    ]
   },
   {
-   "fala": "Me segue: amanhã começa a série sobre pedido de demissão.",
+   "fala": "Me segue.",
    "blocos": [
     {
      "linhas": [
       "ME SEGUE",
-      "AMANHÃ: PEDIDO",
-      "DE DEMISSÃO"
+      "PARA MAIS"
      ],
      "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
      "ini": 1.0,
@@ -307,6 +306,6 @@
   31.65,
   34.15
  ],
- "cauda": 0.5,
+ "cauda": 0.3,
  "tecnicas": "pergunta de medo de perda, crença corrigida, condição e número concreto, autoridade, urgência sem alarme, gancho da próxima série"
 }
