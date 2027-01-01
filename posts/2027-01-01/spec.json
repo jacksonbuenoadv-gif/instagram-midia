@@ -1,0 +1,148 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "slides": [
+  {
+   "type": "cover",
+   "style": "split",
+   "photo": "fotos/jackson-escritorio-olhando-notebook_vertical.jpg",
+   "filter": "duotone",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me machuquei no *home office*. É acidente de trabalho?",
+   "sub": "Trabalho remoto: o que diz a lei."
+  },
+  {
+   "type": "big",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM",
+   "big_label": "pode ser",
+   "paragraphs": [
+    "A lei define acidente de trabalho pelo **exercício do trabalho a serviço da empresa**, e não pelo lugar.",
+    "Em casa, o que pesa é a **ligação do acidente com o trabalho**."
+   ],
+   "src": "Lei 8.213/91, art. 19"
+  },
+  {
+   "type": "cards",
+   "title": "Em casa, o que *conta*?",
+   "cards": [
+    {
+     "code": "TEM A VER",
+     "tag": "com o trabalho: pode ser acidente",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Tarefa pedida pela empresa"
+      },
+      {
+       "y": true,
+       "text": "Cabos, mesa ou cadeira do posto de trabalho"
+      },
+      {
+       "y": true,
+       "text": "Dor ou lesão por posto improvisado"
+      }
+     ]
+    },
+    {
+     "code": "NÃO TEM",
+     "tag": "a ver com o trabalho: em regra, não é",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Acidente doméstico comum"
+      },
+      {
+       "y": false,
+       "text": "Lesão sem relação com o serviço"
+      },
+      {
+       "y": true,
+       "text": "Na dúvida, o caso é analisado"
+      }
+     ]
+    }
+   ],
+   "tip": "A prova da ligação com o trabalho faz a diferença."
+  },
+  {
+   "type": "list",
+   "kicker": "DOENÇA TAMBÉM ENTRA",
+   "title": "Adoecer em *casa* conta?",
+   "intro": "Pode ser doença do trabalho, se houver ligação com a atividade:",
+   "items": [
+    {
+     "b": "Dor nas costas e no pescoço",
+     "span": "cadeira e mesa ruins, horas sem pausa."
+    },
+    {
+     "b": "Tendinite e formigamento na mão",
+     "span": "digitação e mouse o dia todo."
+    },
+    {
+     "b": "Ansiedade e burnout",
+     "span": "jornada sem limite e cobrança de metas."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I"
+  },
+  {
+   "type": "options",
+   "title": "O que a *empresa* deve fazer",
+   "intro": "Mesmo com o empregado em casa:",
+   "options": [
+    {
+     "b": "Instruir",
+     "span": "Orientar de forma expressa e ostensiva sobre como evitar doenças e acidentes (CLT, art. 75-E)."
+    },
+    {
+     "b": "Comunicar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte ao acidente (Lei 8.213/91, art. 22)."
+    }
+   ],
+   "warn": "Indenização depende do caso, das provas e de falha da empresa na prevenção."
+  },
+  {
+   "type": "checklist",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem *trabalha em casa*",
+   "items": [
+    {
+     "t": "Laudos, atestados e exames",
+     "small": "tudo o que mostre a lesão ou a doença"
+    },
+    {
+     "t": "Mensagens e e-mails de trabalho",
+     "small": "tarefas, horários e cobranças da chefia"
+    },
+    {
+     "t": "Fotos do seu posto de trabalho",
+     "small": "cadeira, mesa, tela e equipamentos"
+    },
+    {
+     "t": "Quem forneceu o equipamento",
+     "small": "contrato, termo de teletrabalho e mensagens"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei *diz*",
+   "paragraphs": [
+    "**Conceito:** acidente do trabalho é o ocorrido no exercício do trabalho a serviço da empresa (Lei 8.213/91, art. 19).",
+    "**Teletrabalho:** a empresa deve instruir o empregado, de forma expressa e ostensiva, sobre as precauções (CLT, art. 75-E).",
+    "**Prazo:** regra geral de 5 anos durante o contrato e até 2 anos depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+   ],
+   "src": "Lei 8.213/91 · CLT · Constituição Federal"
+  },
+  {
+   "type": "cta",
+   "title": "Se machucou *trabalhando em casa*?",
+   "text": "Guarde as provas e envie sua pergunta pelo **link na bio**. Dr. Jackson Bueno, advogado de acidente de trabalho e doença ocupacional.",
+   "button": "Envie para um colega"
+  }
+ ]
+}
