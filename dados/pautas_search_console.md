@@ -43,5 +43,6 @@ Use quando o Search Console não estiver disponível pelo Windsor (por exemplo, 
 | Túnel do carpo por causa do trabalho dá direito? (formigamento na mão, movimentos repetitivos, G56.0; busca de pergunta) | — | 29/12/2026 |
 | Me acidentei em viagem a serviço: é acidente de trabalho? (viagem a serviço, hotel, art. 21 IV c; busca de pergunta) | — | 30/12/2026 |
 | Não consigo dormir por causa do turno de trabalho: tenho direito? (insônia, trabalho noturno e em turnos; F51.2 e G47.2; busca de pergunta) | — | 31/12/2026 |
+| Me machuquei no home office: é acidente de trabalho? (trabalho remoto, teletrabalho, nexo com o trabalho, CLT 75-E; busca de pergunta) | — | 01/01/2027 |
 
 Atualize a coluna "Já postado?" quando publicar um tema.
