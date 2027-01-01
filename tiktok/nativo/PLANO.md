@@ -29,3 +29,8 @@ Só vídeos (01/01/2027): 1 vídeo novo por dia às 20h (5 nativos e 2 gravados 
 - 2 vídeos por semana com o próprio rosto (30 s, celular).
 - Fixar os 3 melhores no perfil (celular, 1 minuto).
 - Opcional: promoção paga no app (ex.: R$ 20/dia por 7 dias no melhor vídeo).
+
+## Vídeos gravados pelo titular (decisão de 01/01/2027)
+- Vão para o TikTok (terça e quinta, 20h) **e** para o Reels do Instagram. São os únicos daqui que vão para o Instagram; os nativos do TikTok não vão.
+- A programação do Instagram fica exatamente como está.
+- Guardar em `gravados/<data>/` (não em `reels/`), para a tarefa de repostagem não duplicar no TikTok nem a contagem de Reels tradicionais mudar.
