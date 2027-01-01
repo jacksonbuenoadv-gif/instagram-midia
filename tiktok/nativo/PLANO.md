@@ -15,9 +15,9 @@ Ponto de partida: 4 seguidores, 1,6 mil visualizações/semana, 98,9% pelo "Para
 ## Mix do nativo
 **Temas (01/01/2027): só acidente de trabalho e doença ocupacional, com destaque para trajeto. Metas: 200 em 31/01, 1.000 em 31/03, 5.000 em 30/06 (estimativas, sem garantia). Vale sobre o que disser diferente abaixo.**
 
-## Próximas séries
-1. Caiu de moto indo trabalhar.  2. Pediu demissão sem saber disso.  3. Trabalha sem carteira assinada.
-4. A empresa te humilha na frente dos outros.  5. Dor nas costas que é do trabalho.  6. Horas extras que a empresa não paga.
+## Próximas séries (só acidente e doença; trajeto em destaque)
+1. Caiu de moto indo trabalhar (trajeto).  2. A empresa diz que a culpa do acidente foi sua.  3. Dor nas costas que é do trabalho.
+4. Acidente no transporte da empresa e assalto no caminho (trajeto).  5. Perdeu o dedo na máquina.  6. Demitido doente.
 
 ## Semana a semana
 - Segunda: ler números; repetir gancho e tema que mais trouxeram seguidor; cortar o pior.
