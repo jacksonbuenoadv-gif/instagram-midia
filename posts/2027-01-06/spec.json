@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-06",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-mao-no-peito.jpg",
+   "pos": "50% 0%",
+   "sticker": "AFASTADO? CONFIRA SEU FGTS",
+   "kicker": "FGTS NO AFASTAMENTO",
+   "title": "A empresa ==parou o FGTS== enquanto estou afastado?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "Confira no seu extrato"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "NÃO",
+   "big_label": "pode parar.",
+   "paragraphs": [
+    "Na **licença por acidente de trabalho**, a empresa é **obrigada** a continuar depositando o FGTS.",
+    "Vale também para a **doença do trabalho**, que a lei equipara a acidente."
+   ],
+   "src": "Lei 8.036/90, art. 15, § 5º",
+   "next": "A diferença que muda tudo"
+  },
+  {
+   "type": "cards",
+   "title": "Tem direito ao ==depósito==?",
+   "cards": [
+    {
+     "code": "SIM",
+     "tag": "a empresa deposita",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Acidente (B91)"
+      },
+      {
+       "y": true,
+       "text": "Doença do trabalho"
+      },
+      {
+       "y": true,
+       "text": "Primeiros 15 dias"
+      }
+     ]
+    },
+    {
+     "code": "EM REGRA, NÃO",
+     "tag": "atenção ao tipo",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Auxílio comum (B31)"
+      },
+      {
+       "y": false,
+       "text": "Doença comum"
+      },
+      {
+       "y": false,
+       "text": "Aposentadoria por invalidez"
+      }
+     ]
+    }
+   ],
+   "tip": "Era do trabalho e veio B31? Pode corrigir.",
+   "next": "Como conferir em 3 passos"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Confira em ==3 passos==",
+   "intro": "Leva poucos minutos:",
+   "items": [
+    {
+     "icon": "smartphone",
+     "b": "Abra o app FGTS",
+     "span": "veja o extrato da conta da empresa."
+    },
+    {
+     "icon": "calendar",
+     "b": "Compare os meses",
+     "span": "desde a data do afastamento."
+    },
+    {
+     "icon": "file-search",
+     "b": "Veja o tipo do benefício",
+     "span": "B91 é acidentário, B31 é comum."
+    }
+   ],
+   "src": "O app FGTS é gratuito, da Caixa",
+   "next": "O que a empresa deve fazer"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "wallet",
+     "b": "Depositar",
+     "span": "Manter os depósitos durante o afastamento acidentário."
+    },
+    {
+     "icon": "file-text",
+     "b": "Comunicar",
+     "span": "Emitir a CAT, que ajuda o INSS a reconhecer o nexo."
+    }
+   ],
+   "warn": "Depósito que faltou pode ser cobrado, com reflexo na multa de 40% em caso de dispensa sem justa causa.",
+   "next": "Guarde isto"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Guarde ==isto==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Carta do INSS",
+     "small": "mostra se é B91 ou B31"
+    },
+    {
+     "icon": "wallet",
+     "t": "Extrato do FGTS",
+     "small": "salve em PDF, mês a mês"
+    },
+    {
+     "icon": "clipboard-check",
+     "t": "CAT",
+     "small": "prova que foi do trabalho"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atestados e laudos",
+     "small": "com data e motivo"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "LEI DO FGTS",
+     "text": "O depósito é obrigatório na licença por acidente do trabalho (Lei 8.036/90, art. 15, § 5º)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Afastamento **acidentário** mantém o **FGTS**.",
+    "Confira o **extrato** no app.",
+    "Se veio **B31** mas era do trabalho, peça revisão.",
+    "Depósito faltando pode ser **cobrado**."
+   ],
+   "share": "Envie para um colega afastado",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Seu FGTS ==sumiu== no afastamento?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

@@ -76,3 +76,23 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 - Use foto do titular em cerca de 3 de cada 5 capas, alternando as fotos e os filtros (nenhum, pb, quente, duotone).
 - Banco de fotos (ver fotos/CREDITOS.md): 5 fotos de 11/11 + 8 fotos de 23/11 (jackson-gravata-*), cada uma com versão 4:5 e _vertical. Pedido do titular em 23/11/2026: as fotos novas somam-se às antigas para variar mais as capas. Em 09/12/2026 entraram mais 5 fotos (jackson-escritorio-*, cenário de escritório com persianas), total de 18 fotos. Não repita a mesma foto em menos de 10 dias; até 10/12/2026, dê preferência às jackson-gravata-* ainda não usadas.
 - Histórico de estilos: 10/11 classic · 11/11 classic · 12/11 split (bracos-cruzados_vertical) · 13/11 gold (sem foto) · 14/11 split (sala-reuniao_vertical, duotone) · 15/11 light (sem foto) · 16/11 photo (retrato-terno, quente) · 17/11 split (corpo-inteiro_vertical, pb) · 18/11 classic (sem foto) · 19/11 photo (bracos-cruzados, sem filtro) · 20/11 split (mesa-sorrindo_vertical, duotone) · 21/11 classic (sem foto) · 22/11 photo (mesa-notebook-serio, quente) · 23/11 gold (sem foto) · 24/11 split (gravata-mao-na-gravata_vertical, sem filtro) · 25/11 light (sem foto) · 26/11 photo (gravata-olhar-camera, pb) · 27/11 classic (sem foto) · 28/11 split (gravata-maos-unidas_vertical, pb) · 29/11 gold (sem foto) · 30/11 classic (sem foto) · 01/12 split (gravata-bracos-cruzados_vertical, duotone) · 02/12 light (sem foto) · 03/12 photo (gravata-frontal-mesa, quente) · 06/12 split (gravata-mao-no-peito_vertical, pb). · 06/12 split (gravata-mao-no-peito_vertical, pb) · 07/12 gold (sem foto) · 08/12 photo (gravata-recostado, sem filtro) · 09/12 split (gravata-notebook-perfil_vertical, duotone) · 10/12 light (sem foto) · 11/12 photo (escritorio-mao-no-queixo, quente) · 12/12 classic (sem foto) · 13/12 split (escritorio-com-caneta_vertical, pb) · 14/12 photo (escritorio-maos-na-cintura, sem filtro) · 15/12 split (escritorio-maos-unidas-notebook_vertical, duotone) · 16/12 photo (gravata-olhar-camera, quente) · 17/12 split (escritorio-olhando-notebook_vertical, sem filtro) · 18/12 photo (gravata-mao-na-gravata, pb) · 19/12 gold (sem foto) · 20/12 split (gravata-maos-unidas_vertical, sem filtro) · 21/12 classic (sem foto) · 22/12 photo (gravata-bracos-cruzados, duotone) · 23/12 split (gravata-frontal-mesa_vertical, pb) · 24/12 photo (gravata-recostado, quente) · 25/12 split (gravata-notebook-perfil_vertical, sem filtro) · 26/12 gold (sem foto) · 27/12 photo (escritorio-mao-no-queixo, duotone) · 28/12 classic (sem foto) · 29/12 split (gravata-mao-no-peito_vertical, quente) · 30/12 photo (escritorio-maos-na-cintura, pb) · 31/12 gold (sem foto) · 01/01 split (escritorio-olhando-notebook_vertical, duotone)
+
+## Lote produzido com antecedência (02/01/2027): 02 a 15/01 PRONTOS
+Cada pasta posts/<data> já tem slides, capa em vídeo, story e legenda. A rotina só publica (PASSO 0d). Não refazer e não repetir esses temas.
+
+| Data | Tema | Situação |
+|---|---|---|
+| 2027-01-02 | Zumbido no ouvido por causa do barulho do trabalho? | pronto |
+| 2027-01-03 | Me furei com agulha no trabalho. O que fazer? | pronto |
+| 2027-01-04 | O INSS deu alta e a empresa não me deixa voltar | pronto |
+| 2027-01-05 | Fui agredido no trabalho. É acidente de trabalho? | pronto |
+| 2027-01-06 | A empresa parou o FGTS enquanto estou afastado? | pronto |
+| 2027-01-07 | Afastado e a empresa cortou o plano de saúde? | pronto |
+| 2027-01-08 | Fui demitido com doença grave. Isso pode? | pronto |
+| 2027-01-09 | Bati com meu próprio carro a serviço. E agora? | pronto |
+| 2027-01-10 | Voltei do INSS e não consigo fazer a mesma função | pronto |
+| 2027-01-11 | Quebrei um osso no trabalho. Quem paga meu salário? | pronto |
+| 2027-01-12 | Já tinha problema na coluna e o trabalho piorou | pronto |
+| 2027-01-13 | Fiquei com cicatriz do acidente de trabalho | pronto |
+| 2027-01-14 | Aposentadoria por invalidez por doença do trabalho | pronto |
+| 2027-01-15 | Fui ajudar e me machuquei fora da minha função | pronto |

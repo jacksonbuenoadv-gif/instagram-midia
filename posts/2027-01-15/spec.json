@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-15",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-bracos-cruzados.jpg",
+   "pos": "50% 0%",
+   "sticker": "SE MACHUCOU AJUDANDO FORA DA FUNÇÃO?",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Fui ajudar e ==me machuquei fora da minha função==",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "A lei protege quem ajuda"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser acidente.",
+   "paragraphs": [
+    "Ajudar **espontaneamente** para evitar prejuízo ou dar proveito à empresa **também equipara a acidente de trabalho**.",
+    "Vale **mesmo fora** do local e do horário."
+   ],
+   "src": "Lei 8.213/91, art. 21, IV, b",
+   "next": "O limite dessa regra"
+  },
+  {
+   "type": "cards",
+   "title": "Essa ajuda ==conta==?",
+   "cards": [
+    {
+     "code": "CONTA",
+     "tag": "em regra",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Socorrer carga que ia cair"
+      },
+      {
+       "y": true,
+       "text": "Cobrir uma urgência do setor"
+      },
+      {
+       "y": true,
+       "text": "Fazer o que a chefia pediu"
+      }
+     ]
+    },
+    {
+     "code": "DEPENDE",
+     "tag": "precisa analisar",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Favor pessoal para um colega"
+      },
+      {
+       "y": false,
+       "text": "Brincadeira no serviço"
+      },
+      {
+       "y": false,
+       "text": "Sem proveito para a empresa"
+      }
+     ]
+    }
+   ],
+   "tip": "O que importa é a ligação com o interesse da empresa.",
+   "next": "Exemplos do dia a dia"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Acontece ==assim==",
+   "intro": "Situações comuns:",
+   "items": [
+    {
+     "icon": "package",
+     "b": "Ajudou a descarregar",
+     "span": "mesmo sendo de outro setor."
+    },
+    {
+     "icon": "wrench",
+     "b": "Tentou destravar a máquina",
+     "span": "para a produção não parar."
+    },
+    {
+     "icon": "droplets",
+     "b": "Conteve vazamento",
+     "span": "para evitar prejuízo."
+    }
+   ],
+   "src": "Cada situação é analisada pelas provas",
+   "next": "O que a empresa deve"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Registrar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte (art. 22)."
+    },
+    {
+     "icon": "graduation-cap",
+     "b": "Orientar",
+     "span": "Treinar e avisar sobre riscos das tarefas."
+    }
+   ],
+   "warn": "'Não era sua função' não apaga o acidente. Indenização depende do caso.",
+   "next": "Prove o motivo da ajuda"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Prove o ==motivo==",
+   "items": [
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "quem pediu ou viu"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens do momento",
+     "small": "pedido de ajuda ou aviso"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atendimento médico",
+     "small": "conte como aconteceu"
+    },
+    {
+     "icon": "video",
+     "t": "Câmeras",
+     "small": "peça antes de apagarem"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "AJUDA ESPONTÂNEA",
+     "text": "Equipara-se o acidente na prestação espontânea de serviço à empresa para evitar prejuízo ou proporcionar proveito (art. 21, IV, b)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Ajuda que beneficia a empresa **pode contar**.",
+    "Exija a **CAT**.",
+    "Conte ao médico **como aconteceu**.",
+    "Guarde **testemunhas e mensagens**."
+   ],
+   "share": "Envie para quem vive quebrando galho",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se machucou ==ajudando==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

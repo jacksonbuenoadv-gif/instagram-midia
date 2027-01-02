@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-13",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-escritorio-maos-na-cintura.jpg",
+   "pos": "50% 0%",
+   "sticker": "FICOU COM CICATRIZ OU MARCA?",
+   "kicker": "DANO ESTÉTICO",
+   "title": "Fiquei com ==cicatriz== do acidente de trabalho",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que a Justiça permite"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ter dano estético.",
+   "paragraphs": [
+    "A marca permanente pode ser indenizada como **dano estético**, **além** do dano moral.",
+    "Os dois podem ser **somados** quando dá para separar um do outro."
+   ],
+   "src": "STJ, Súmula 387",
+   "next": "Quando a empresa responde"
+  },
+  {
+   "type": "cards",
+   "title": "A empresa ==responde==?",
+   "cards": [
+    {
+     "code": "PODE RESPONDER",
+     "tag": "conforme o caso",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Máquina sem proteção"
+      },
+      {
+       "y": true,
+       "text": "Falta de EPI ou treinamento"
+      },
+      {
+       "y": true,
+       "text": "Atividade de risco"
+      }
+     ]
+    },
+    {
+     "code": "DEPENDE",
+     "tag": "precisa analisar",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Sem falha e sem risco especial"
+      },
+      {
+       "y": false,
+       "text": "Marca que desaparece"
+      },
+      {
+       "y": false,
+       "text": "Culpa exclusiva comprovada"
+      }
+     ]
+    }
+   ],
+   "tip": "Cada caso é avaliado pelas provas e pela perícia.",
+   "next": "O que conta como marca"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Pode contar como ==dano estético==",
+   "intro": "Exemplos:",
+   "items": [
+    {
+     "icon": "flame",
+     "b": "Queimaduras",
+     "span": "marcas no rosto, mãos ou corpo."
+    },
+    {
+     "icon": "scissors",
+     "b": "Cortes e cirurgias",
+     "span": "cicatriz visível e permanente."
+    },
+    {
+     "icon": "hand",
+     "b": "Amputação ou deformidade",
+     "span": "dedo, mão, perda de movimento visível."
+    }
+   ],
+   "src": "A gravidade é avaliada por perícia",
+   "next": "Outros direitos junto"
+  },
+  {
+   "type": "options",
+   "title": "Pode vir ==junto==",
+   "options": [
+    {
+     "icon": "heart",
+     "b": "Dano moral",
+     "span": "Pelo sofrimento causado pelo acidente."
+    },
+    {
+     "icon": "coins",
+     "b": "Dano material",
+     "span": "Tratamento e redução da capacidade (CC, arts. 949 e 950)."
+    }
+   ],
+   "warn": "Não existe tabela de valor garantido: depende do caso.",
+   "next": "Fotografe do jeito certo"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Fotografe ==do jeito certo==",
+   "items": [
+    {
+     "icon": "camera",
+     "t": "Fotos com data",
+     "small": "desde o começo e durante a cura"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Prontuário e laudos",
+     "small": "cirurgias e tratamentos"
+    },
+    {
+     "icon": "file-text",
+     "t": "CAT",
+     "small": "com a descrição da lesão"
+    },
+    {
+     "icon": "video",
+     "t": "Imagens do local",
+     "small": "máquina, piso, proteção"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "SÚMULA 387 DO STJ",
+     "text": "É lícita a cumulação das indenizações de dano estético e dano moral."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Marca permanente pode gerar **dano estético**.",
+    "Pode somar com **dano moral**.",
+    "Fotografe **com data** e guarde laudos.",
+    "Há **prazo**: não espere a cicatriz fechar."
+   ],
+   "share": "Envie para quem ficou com marca",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Ficou com ==marca== do acidente?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

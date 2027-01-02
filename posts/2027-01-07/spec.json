@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-07",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-retrato-terno.jpg",
+   "pos": "50% 0%",
+   "sticker": "CORTARAM SEU PLANO DE SAÚDE?",
+   "kicker": "PLANO DE SAÚDE",
+   "title": "Afastado e a empresa ==cortou o plano de saúde==?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que diz o TST"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "NÃO",
+   "big_label": "pode cortar.",
+   "paragraphs": [
+    "Com o contrato suspenso por **auxílio acidentário** ou **aposentadoria por invalidez**, o plano oferecido pela empresa **deve ser mantido**.",
+    "É o momento em que você mais precisa dele."
+   ],
+   "src": "TST, Súmula 440",
+   "next": "Quando vale a regra"
+  },
+  {
+   "type": "cards",
+   "title": "A regra ==vale== para você?",
+   "cards": [
+    {
+     "code": "VALE",
+     "tag": "Súmula 440",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Auxílio-doença acidentário (B91)"
+      },
+      {
+       "y": true,
+       "text": "Aposentadoria por invalidez"
+      },
+      {
+       "y": true,
+       "text": "Plano que a empresa já oferecia"
+      }
+     ]
+    },
+    {
+     "code": "ANALISAR",
+     "tag": "não pare aqui",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Auxílio comum (B31)"
+      },
+      {
+       "y": false,
+       "text": "Doença do trabalho não reconhecida"
+      },
+      {
+       "y": false,
+       "text": "Regra própria em acordo coletivo"
+      }
+     ]
+    }
+   ],
+   "tip": "Mesmo no B31, há decisões mantendo o plano. Vale analisar.",
+   "next": "O que fazer agora"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Cortaram? Faça ==isto==",
+   "intro": "Sem perder tempo:",
+   "items": [
+    {
+     "icon": "message-square",
+     "b": "Peça o motivo por escrito",
+     "span": "e a data do cancelamento."
+    },
+    {
+     "icon": "file-text",
+     "b": "Junte o tratamento",
+     "span": "consultas, remédios e exames marcados."
+    },
+    {
+     "icon": "scale",
+     "b": "Busque orientação rápida",
+     "span": "a Justiça pode mandar religar em caráter urgente."
+    }
+   ],
+   "src": "A urgência depende das provas",
+   "next": "O que a empresa deve"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "heart-pulse",
+     "b": "Manter",
+     "span": "O plano nas condições que já eram oferecidas."
+    },
+    {
+     "icon": "receipt",
+     "b": "Cobrar igual",
+     "span": "A sua parte continua sendo sua: combine como pagar."
+    }
+   ],
+   "warn": "Deixar de pagar a sua cota pode ser usado para cancelar: guarde os comprovantes.",
+   "next": "Guarde estas provas"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas do ==corte==",
+   "items": [
+    {
+     "icon": "smartphone",
+     "t": "Carteirinha e app do plano",
+     "small": "print do status cancelado"
+    },
+    {
+     "icon": "message-square",
+     "t": "Comunicação da empresa",
+     "small": "e-mail, carta ou mensagem"
+    },
+    {
+     "icon": "file-text",
+     "t": "Carta do INSS",
+     "small": "mostra o tipo de benefício"
+    },
+    {
+     "icon": "receipt",
+     "t": "Despesas pagas do bolso",
+     "small": "notas e recibos"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "SÚMULA 440 DO TST",
+     "text": "Assegura a manutenção do plano de saúde no contrato suspenso por auxílio-doença acidentário ou aposentadoria por invalidez."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "No **afastamento acidentário**, o plano **continua**.",
+    "Peça o **motivo do corte** por escrito.",
+    "Guarde **despesas e mensagens**.",
+    "Dá para pedir **religação urgente** na Justiça."
+   ],
+   "share": "Envie para quem está em tratamento",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Ficou ==sem plano== no tratamento?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

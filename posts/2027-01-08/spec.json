@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-08",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-bracos-cruzados.jpg",
+   "pos": "50% 0%",
+   "sticker": "CÂNCER, HIV OU DOENÇA GRAVE",
+   "kicker": "DEMISSÃO DISCRIMINATÓRIA",
+   "title": "Fui ==demitido com doença grave==. Isso pode?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que o TST presume"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser discriminação.",
+   "paragraphs": [
+    "Doença grave que gera **estigma ou preconceito** traz a **presunção** de que a demissão foi discriminatória.",
+    "Nesse caso, a empresa precisa **provar outro motivo**."
+   ],
+   "src": "TST, Súmula 443; Lei 9.029/95",
+   "next": "Nem toda doença entra"
+  },
+  {
+   "type": "cards",
+   "title": "Vale a ==presunção==?",
+   "cards": [
+    {
+     "code": "PODE VALER",
+     "tag": "conforme o caso",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "HIV"
+      },
+      {
+       "y": true,
+       "text": "Câncer"
+      },
+      {
+       "y": true,
+       "text": "Outra doença grave com estigma"
+      }
+     ]
+    },
+    {
+     "code": "SEM PRESUNÇÃO",
+     "tag": "ainda dá para provar",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Doença sem estigma reconhecido"
+      },
+      {
+       "y": false,
+       "text": "Empresa não sabia da doença"
+      },
+      {
+       "y": false,
+       "text": "Motivo real e comprovado"
+      }
+     ]
+    }
+   ],
+   "tip": "Mesmo sem presunção, a discriminação pode ser provada.",
+   "next": "Seus caminhos"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "O que você pode ==pedir==",
+   "intro": "Quando a discriminação é reconhecida:",
+   "items": [
+    {
+     "icon": "undo-2",
+     "b": "Voltar ao emprego",
+     "span": "reintegração com salários do período."
+    },
+    {
+     "icon": "wallet",
+     "b": "Ou receber em dobro",
+     "span": "o período afastado, se preferir não voltar."
+    },
+    {
+     "icon": "scale",
+     "b": "Dano moral",
+     "span": "conforme o caso e as provas."
+    }
+   ],
+   "src": "Lei 9.029/95, art. 4º",
+   "next": "O que a empresa precisa provar"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== precisa",
+   "options": [
+    {
+     "icon": "file-search",
+     "b": "Provar o motivo",
+     "span": "Mostrar razão real, sem ligação com a doença."
+    },
+    {
+     "icon": "calendar",
+     "b": "Explicar a data",
+     "span": "Por que justo depois de saber do diagnóstico."
+    }
+   ],
+   "warn": "Cada caso é analisado pelas provas. Não há resultado automático.",
+   "next": "Guarde estas provas"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas da ==ligação==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Diagnóstico e laudos",
+     "small": "com datas"
+    },
+    {
+     "icon": "message-square",
+     "t": "Avisos à empresa",
+     "small": "atestados entregues, mensagens"
+    },
+    {
+     "icon": "calendar",
+     "t": "Linha do tempo",
+     "small": "diagnóstico, aviso e demissão"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "comentários de chefia ou colegas"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "SÚMULA 443 DO TST",
+     "text": "Presume-se discriminatória a dispensa de empregado com HIV ou outra doença grave que suscite estigma ou preconceito."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Doença grave com estigma gera **presunção**.",
+    "Dá para pedir **retorno** ou **pagamento em dobro**.",
+    "Monte a **linha do tempo** com datas.",
+    "Há **prazo**: não espere."
+   ],
+   "share": "Envie para quem está em tratamento",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Demitido ==no tratamento==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

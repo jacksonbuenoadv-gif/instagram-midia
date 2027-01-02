@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-10",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-maos-unidas.jpg",
+   "pos": "50% 0%",
+   "sticker": "VOLTOU E NÃO AGUENTA A MESMA FUNÇÃO?",
+   "kicker": "RETORNO DO INSS",
+   "title": "Voltei do INSS e ==não consigo fazer a mesma função==",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que a lei garante"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "VOCÊ",
+   "big_label": "pode mudar de função.",
+   "paragraphs": [
+    "Com limitação, o trabalho precisa ser **compatível** com a sua capacidade, e há a **reabilitação profissional** do INSS.",
+    "Forçar a mesma tarefa pode **piorar a lesão**."
+   ],
+   "src": "Lei 8.213/91, arts. 89 a 93",
+   "next": "Fique atento"
+  },
+  {
+   "type": "cards",
+   "title": "No retorno, ==pode==?",
+   "cards": [
+    {
+     "code": "DEVE",
+     "tag": "respeitar a limitação",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Seguir o ASO e o laudo médico"
+      },
+      {
+       "y": true,
+       "text": "Adaptar posto ou função"
+      },
+      {
+       "y": true,
+       "text": "Encaminhar para reavaliação"
+      }
+     ]
+    },
+    {
+     "code": "NÃO DEVE",
+     "tag": "sinais de alerta",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Ignorar restrição médica"
+      },
+      {
+       "y": false,
+       "text": "Obrigar a carregar o proibido"
+      },
+      {
+       "y": false,
+       "text": "Isolar ou humilhar quem voltou"
+      }
+     ]
+    }
+   ],
+   "tip": "Peça o exame de retorno antes de assumir a tarefa.",
+   "next": "Seus direitos no retorno"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Direitos que ==acompanham== o retorno",
+   "intro": "Podem valer juntos:",
+   "items": [
+    {
+     "icon": "shield-check",
+     "b": "Estabilidade de 12 meses",
+     "span": "após auxílio acidentário (art. 118)."
+    },
+    {
+     "icon": "coins",
+     "b": "Auxílio-acidente",
+     "span": "se a sequela reduzir a capacidade (art. 86)."
+    },
+    {
+     "icon": "graduation-cap",
+     "b": "Reabilitação profissional",
+     "span": "preparo para outra atividade (art. 89)."
+    }
+   ],
+   "src": "Lei 8.213/91",
+   "next": "O que a empresa e o INSS fazem"
+  },
+  {
+   "type": "options",
+   "title": "Quem ==faz o quê==",
+   "options": [
+    {
+     "icon": "stethoscope",
+     "b": "Empresa",
+     "span": "Fazer o exame de retorno e respeitar as restrições (NR-7)."
+    },
+    {
+     "icon": "graduation-cap",
+     "b": "INSS",
+     "span": "Oferecer reabilitação quando a pessoa não pode voltar à função."
+    }
+   ],
+   "warn": "Não abandone o trabalho sem orientação: documente a restrição e a recusa.",
+   "next": "Guarde estas provas"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas da ==limitação==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Laudo com restrições",
+     "small": "o que não pode fazer e por quanto tempo"
+    },
+    {
+     "icon": "clipboard-check",
+     "t": "ASO de retorno",
+     "small": "peça cópia"
+    },
+    {
+     "icon": "message-square",
+     "t": "Pedidos por escrito",
+     "small": "de mudança de função"
+    },
+    {
+     "icon": "camera",
+     "t": "Rotina do posto",
+     "small": "peso, postura e movimentos"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "REABILITAÇÃO",
+     "text": "A habilitação e a reabilitação profissional são devidas aos segurados incapacitados para o trabalho (art. 89)."
+    },
+    {
+     "icon": "shield-check",
+     "label": "ESTABILIDADE",
+     "text": "Quem recebeu auxílio acidentário tem garantia de **12 meses** após o fim do benefício (art. 118).",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Limitação pede **função compatível**.",
+    "Faça o **exame de retorno** e leve laudos.",
+    "Pode haver **estabilidade** e **auxílio-acidente**.",
+    "Registre tudo **por escrito**."
+   ],
+   "share": "Envie para quem voltou com sequela",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Voltou e ==não aguenta==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

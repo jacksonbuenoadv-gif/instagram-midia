@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-09",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-escritorio-com-caneta.jpg",
+   "pos": "50% 0%",
+   "sticker": "USA SEU CARRO OU MOTO NO SERVIÇO?",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Bati com ==meu próprio carro== a serviço. E agora?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que a lei diz"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "é acidente.",
+   "paragraphs": [
+    "Cumprindo **ordem** ou em **viagem a serviço**, o acidente conta como de trabalho, mesmo **fora do horário e do local**.",
+    "Vale **com veículo próprio** também."
+   ],
+   "src": "Lei 8.213/91, art. 21, IV",
+   "next": "Quando não conta"
+  },
+  {
+   "type": "cards",
+   "title": "Conta como ==a serviço==?",
+   "cards": [
+    {
+     "code": "CONTA",
+     "tag": "em regra",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Visita a cliente ou entrega"
+      },
+      {
+       "y": true,
+       "text": "Buscar peça a pedido da chefia"
+      },
+      {
+       "y": true,
+       "text": "Viagem a trabalho"
+      }
+     ]
+    },
+    {
+     "code": "DEPENDE",
+     "tag": "precisa analisar",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Desvio grande por assunto pessoal"
+      },
+      {
+       "y": false,
+       "text": "Passeio fora do roteiro"
+      },
+      {
+       "y": false,
+       "text": "Sem prova da ordem"
+      }
+     ]
+    }
+   ],
+   "tip": "O segredo está em provar que você estava a serviço.",
+   "next": "Quem passa por isso"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Acontece com ==quem==",
+   "intro": "Trabalho na rua:",
+   "items": [
+    {
+     "icon": "briefcase",
+     "b": "Vendedores e representantes",
+     "span": "rotas de visita a clientes."
+    },
+    {
+     "icon": "wrench",
+     "b": "Técnicos externos",
+     "span": "instalação e manutenção."
+    },
+    {
+     "icon": "bike",
+     "b": "Motoboys com carteira",
+     "span": "entregas e serviços de rua."
+    }
+   ],
+   "src": "Autônomo e aplicativo têm análise própria",
+   "next": "E o prejuízo do veículo?"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Registrar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte (art. 22)."
+    },
+    {
+     "icon": "wallet",
+     "b": "Responder",
+     "span": "Danos podem ser cobrados conforme a culpa ou o risco da atividade."
+    }
+   ],
+   "warn": "Indenização não é automática: depende do caso, da atividade e das provas.",
+   "next": "Provas da ordem de serviço"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Prove que era ==serviço==",
+   "items": [
+    {
+     "icon": "message-square",
+     "t": "Mensagem com a ordem",
+     "small": "WhatsApp, e-mail ou aplicativo"
+    },
+    {
+     "icon": "map-pin",
+     "t": "Localização e rota",
+     "small": "histórico do GPS e da agenda"
+    },
+    {
+     "icon": "file-text",
+     "t": "BO e ficha médica",
+     "small": "com hora e local"
+    },
+    {
+     "icon": "receipt",
+     "t": "Orçamentos e notas",
+     "small": "do conserto e do tratamento"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "FORA DO LOCAL",
+     "text": "Acidente na execução de ordem ou em viagem a serviço, inclusive com veículo do próprio segurado (art. 21, IV, a e c)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Acidente **a serviço** é acidente de trabalho.",
+    "Vale com **veículo próprio**.",
+    "Guarde a **ordem**, a rota e o **BO**.",
+    "Exija a **CAT**. Existe **prazo**."
+   ],
+   "share": "Envie para quem trabalha na rua",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Bateu ==a serviço==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

@@ -136,9 +136,9 @@ body.cover h1{text-shadow:0 4px 30px rgba(0,0,0,.5)}
 body.cover .next{background:var(--gold);border-color:var(--gold);color:var(--ink)} body.cover .next span small{color:var(--ink);opacity:.7}
 body.cover .arrow{background:var(--ink);color:var(--gold2)} body.cover .arrow:after{border-color:var(--ink)}
 /* big */
-.bigrow{display:flex;align-items:flex-end;gap:26px;margin-bottom:34px}
-.big{font-family:MS;font-weight:900;font-size:230px;line-height:.82;letter-spacing:-8px}
-.bigl{font-family:PF;font-style:italic;font-weight:800;font-size:88px;line-height:1;padding-bottom:8px}
+.bigrow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px 26px;margin-bottom:34px}
+.big{font-family:MS;font-weight:900;font-size:230px;line-height:.82;letter-spacing:-8px;padding-top:24px}
+.bigl{font-family:PF;font-style:italic;font-weight:800;font-size:88px;line-height:1;padding-bottom:8px;white-space:nowrap}
 body.gold .bigl{color:var(--perg)}
 .rule{width:130px;height:8px;border-radius:4px;background:var(--gold);margin:6px 0 38px} body.gold .rule{background:var(--ink)}
 /* cards */

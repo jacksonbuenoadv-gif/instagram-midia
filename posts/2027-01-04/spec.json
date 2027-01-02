@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-04",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-frontal-mesa.jpg",
+   "pos": "50% 0%",
+   "sticker": "SEM SALÁRIO E SEM BENEFÍCIO?",
+   "kicker": "ALTA DO INSS",
+   "title": "O INSS deu ==alta== e a empresa não me deixa voltar",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O que o TST decidiu"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "ISSO",
+   "big_label": "é o limbo.",
+   "paragraphs": [
+    "Se você se apresenta e a empresa **impede o retorno**, ela não pode simplesmente deixar você **sem renda**.",
+    "O TST entende que isso é **ilícito** e gera **dano moral presumido**."
+   ],
+   "src": "TST, Tema 88 (tese vinculante)",
+   "next": "O que fazer hoje mesmo"
+  },
+  {
+   "type": "cards",
+   "title": "Como ==agir== no limbo?",
+   "cards": [
+    {
+     "code": "FAÇA",
+     "tag": "para se proteger",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Apresentar-se à empresa"
+      },
+      {
+       "y": true,
+       "text": "Pedir a recusa por escrito"
+      },
+      {
+       "y": true,
+       "text": "Guardar o resultado do INSS"
+      }
+     ]
+    },
+    {
+     "code": "EVITE",
+     "tag": "o que te prejudica",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Sumir esperando a empresa ligar"
+      },
+      {
+       "y": false,
+       "text": "Aceitar recusa só de boca"
+      },
+      {
+       "y": false,
+       "text": "Assinar documento sem ler"
+      }
+     ]
+    }
+   ],
+   "tip": "Sem prova de que você tentou voltar, o pedido enfraquece.",
+   "next": "Os erros que custam caro"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Sinais de que você está no ==limbo==",
+   "intro": "Veja se é o seu caso:",
+   "items": [
+    {
+     "icon": "ban",
+     "b": "INSS encerrou o benefício",
+     "span": "e você recebeu alta."
+    },
+    {
+     "icon": "stethoscope",
+     "b": "Médico da empresa diz inapto",
+     "span": "e não deixa você trabalhar."
+    },
+    {
+     "icon": "wallet",
+     "b": "Sem salário nem benefício",
+     "span": "o contrato fica parado e a conta chega."
+    }
+   ],
+   "src": "Caso típico tratado no Tema 88 do TST",
+   "next": "A saída da empresa"
+  },
+  {
+   "type": "options",
+   "title": "Caminhos da ==empresa==",
+   "options": [
+    {
+     "icon": "user-check",
+     "b": "Receber de volta",
+     "span": "Aceitar o retorno, se preciso em função compatível com a sua limitação."
+    },
+    {
+     "icon": "wallet",
+     "b": "Pagar",
+     "span": "Se impede o retorno, assumir a remuneração enquanto a situação não se resolve."
+    }
+   ],
+   "warn": "A empresa pode contestar a alta do INSS, mas não pode deixar você sem renda.",
+   "next": "Prove que você quis voltar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Prove que você ==quis voltar==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Carta de alta do INSS",
+     "small": "com a data do fim do benefício"
+    },
+    {
+     "icon": "send",
+     "t": "Pedido de retorno por escrito",
+     "small": "e-mail, mensagem ou carta protocolada"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "ASO e laudos",
+     "small": "o do médico da empresa e o seu"
+    },
+    {
+     "icon": "wallet",
+     "t": "Holerites e extratos",
+     "small": "mostram que o salário parou"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "TESE DO TST",
+     "text": "Impedir o retorno após a alta e inviabilizar a remuneração é ato ilícito, com dano moral presumido (Tema 88)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Alta do INSS + empresa recusa = **limbo**.",
+    "**Apresente-se** e peça a recusa por escrito.",
+    "A empresa não pode deixar você **sem renda**.",
+    "Guarde **alta, mensagens e holerites**."
+   ],
+   "share": "Envie para quem está parado sem receber",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Preso no ==limbo== do INSS?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

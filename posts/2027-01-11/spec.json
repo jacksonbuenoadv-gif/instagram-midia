@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-11",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 0%",
+   "sticker": "QUEBROU UM OSSO NO SERVIÇO?",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "==Quebrei um osso== no trabalho. Quem paga meu salário?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "Quem paga depois do 15º dia"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "15",
+   "big_label": "dias a empresa paga.",
+   "paragraphs": [
+    "Nos primeiros **15 dias** o salário é da **empresa**. A partir do **16º**, o **INSS** paga o benefício.",
+    "Sendo acidente, o código certo é **B91** (acidentário)."
+   ],
+   "src": "Lei 8.213/91, arts. 59 e 60, § 3º",
+   "next": "O código que muda tudo"
+  },
+  {
+   "type": "cards",
+   "title": "==B91== ou B31?",
+   "cards": [
+    {
+     "code": "B91",
+     "tag": "acidentário",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Mantém depósito do FGTS"
+      },
+      {
+       "y": true,
+       "text": "Garante 12 meses após a alta"
+      },
+      {
+       "y": true,
+       "text": "Reconhece a ligação com o trabalho"
+      }
+     ]
+    },
+    {
+     "code": "B31",
+     "tag": "comum",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Em regra, sem FGTS"
+      },
+      {
+       "y": false,
+       "text": "Em regra, sem estabilidade"
+      },
+      {
+       "y": false,
+       "text": "Pode ser revisto se foi do trabalho"
+      }
+     ]
+    }
+   ],
+   "tip": "Confira o código na carta do INSS.",
+   "next": "O que você ganha com o B91"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Além do ==salário==",
+   "intro": "Conforme o caso, pode haver:",
+   "items": [
+    {
+     "icon": "coins",
+     "b": "Auxílio-acidente",
+     "span": "se sobrar sequela que reduza a capacidade."
+    },
+    {
+     "icon": "receipt",
+     "b": "Despesas e lucros cessantes",
+     "span": "quando a empresa tem responsabilidade."
+    },
+    {
+     "icon": "scale",
+     "b": "Danos morais e estéticos",
+     "span": "conforme as provas."
+    }
+   ],
+   "src": "Lei 8.213/91, art. 86; Código Civil, arts. 949 e 950",
+   "next": "O que a empresa precisa fazer"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Emitir a CAT",
+     "span": "Até o 1º dia útil seguinte ao acidente (art. 22)."
+    },
+    {
+     "icon": "wallet",
+     "b": "Pagar os 15 dias",
+     "span": "Salário integral no começo do afastamento."
+    }
+   ],
+   "warn": "Sem CAT da empresa, você, o médico ou o sindicato podem registrar.",
+   "next": "Guarde estas provas"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas da ==fratura==",
+   "items": [
+    {
+     "icon": "activity",
+     "t": "Raio-X e laudos",
+     "small": "do dia e do acompanhamento"
+    },
+    {
+     "icon": "file-text",
+     "t": "CAT",
+     "small": "com a descrição do acidente"
+    },
+    {
+     "icon": "camera",
+     "t": "Foto do local",
+     "small": "piso, escada ou máquina"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "quem viu ou socorreu"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "QUEM PAGA",
+     "text": "A empresa paga os primeiros 15 dias; o benefício do INSS começa no 16º (art. 59 e art. 60, § 3º)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Até 15 dias: **empresa**. Depois: **INSS**.",
+    "Acidente pede benefício **B91**.",
+    "B91 mantém **FGTS** e dá **12 meses** de garantia.",
+    "Exija a **CAT** e guarde os exames."
+   ],
+   "share": "Envie para quem está de gesso",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Quebrou um osso ==no serviço==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

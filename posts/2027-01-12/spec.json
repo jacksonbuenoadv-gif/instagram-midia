@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-12",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-mao-na-gravata.jpg",
+   "pos": "50% 0%",
+   "sticker": "JÁ TINHA O PROBLEMA ANTES?",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Já tinha ==problema na coluna== e o trabalho piorou",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "A resposta da lei"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "contar, sim.",
+   "paragraphs": [
+    "O trabalho **não precisa ser a única causa**. Se ele **contribuiu** para piorar, pode equiparar a acidente de trabalho.",
+    "O nome disso é **concausa**."
+   ],
+   "src": "Lei 8.213/91, art. 21, I",
+   "next": "A frase que engana"
+  },
+  {
+   "type": "cards",
+   "title": "Doença ==antiga== conta?",
+   "cards": [
+    {
+     "code": "PODE CONTAR",
+     "tag": "se o trabalho piorou",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Peso e postura ruim todo dia"
+      },
+      {
+       "y": true,
+       "text": "Crises que vieram com o serviço"
+      },
+      {
+       "y": true,
+       "text": "Piora mostrada em exames"
+      }
+     ]
+    },
+    {
+     "code": "EM REGRA, NÃO",
+     "tag": "sem contribuição",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Sem nenhuma ligação com a tarefa"
+      },
+      {
+       "y": false,
+       "text": "Doença degenerativa sem piora pelo serviço"
+      },
+      {
+       "y": false,
+       "text": "Problema ligado só à idade"
+      }
+     ]
+    }
+   ],
+   "tip": "Quem responde isso é a perícia, com base nas provas.",
+   "next": "O que piora a coluna"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "O que costuma ==piorar==",
+   "intro": "No dia a dia do serviço:",
+   "items": [
+    {
+     "icon": "package",
+     "b": "Carregar e levantar peso",
+     "span": "sacos, caixas, pacientes."
+    },
+    {
+     "icon": "rotate-cw",
+     "b": "Torcer o tronco e repetir",
+     "span": "o mesmo movimento o turno todo."
+    },
+    {
+     "icon": "armchair",
+     "b": "Ficar na mesma posição",
+     "span": "sentado, dirigindo ou curvado."
+    }
+   ],
+   "src": "NR-17: ergonomia",
+   "next": "O que a empresa deveria fazer"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deveria",
+   "options": [
+    {
+     "icon": "ruler",
+     "b": "Ergonomia",
+     "span": "Adaptar o posto, o peso e as pausas (NR-17)."
+    },
+    {
+     "icon": "stethoscope",
+     "b": "Acompanhar",
+     "span": "Exames periódicos e respeito às restrições (NR-7)."
+    }
+   ],
+   "warn": "Exame admissional apto ajuda a mostrar como você entrou.",
+   "next": "Provas da piora"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas da ==piora==",
+   "items": [
+    {
+     "icon": "activity",
+     "t": "Exames antes e depois",
+     "small": "ressonância, raio-X, laudos"
+    },
+    {
+     "icon": "clipboard-check",
+     "t": "ASO admissional",
+     "small": "mostra como você entrou"
+    },
+    {
+     "icon": "camera",
+     "t": "Fotos e vídeos da tarefa",
+     "small": "peso e postura"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "colegas que fazem igual"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCAUSA",
+     "text": "Equipara-se o acidente ligado ao trabalho que, sem ser a causa única, contribuiu diretamente para a redução da capacidade ou para a lesão (art. 21, I)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Problema antigo **não encerra** o assunto.",
+    "Se o trabalho **piorou**, pode contar.",
+    "Compare **exames** antes e depois.",
+    "Guarde provas da **tarefa**. Existe **prazo**."
+   ],
+   "share": "Envie para quem vive com dor nas costas",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "O trabalho ==piorou== sua coluna?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

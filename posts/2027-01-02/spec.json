@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-02",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-olhar-camera.jpg",
+   "pos": "50% 0%",
+   "sticker": "OUVE UM APITO QUE NÃO PARA?",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "==Zumbido== no ouvido por causa do barulho do trabalho?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser doença do trabalho.",
+   "paragraphs": [
+    "Se o barulho do serviço **causou ou piorou** a perda de audição, ela pode ser reconhecida como **doença ocupacional**.",
+    "O nome técnico é **PAIR**: perda auditiva induzida por ruído."
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I",
+   "next": "Nem todo zumbido conta"
+  },
+  {
+   "type": "cards",
+   "title": "Quando o zumbido ==conta==?",
+   "cards": [
+    {
+     "code": "CONTA",
+     "tag": "há ligação com o serviço",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Ruído alto e frequente no posto"
+      },
+      {
+       "y": true,
+       "text": "Perda que apareceu ou piorou no trabalho"
+      },
+      {
+       "y": true,
+       "text": "Barulho somado a outra causa"
+      }
+     ]
+    },
+    {
+     "code": "ATENÇÃO",
+     "tag": "precisa ser investigado",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Perda sem exposição a ruído"
+      },
+      {
+       "y": false,
+       "text": "Problema só por idade"
+      },
+      {
+       "y": false,
+       "text": "Sem exame não dá para saber"
+      }
+     ]
+    }
+   ],
+   "tip": "O trabalho não precisa ser a única causa.",
+   "next": "Os sinais que aparecem primeiro"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Sinais que pedem ==exame==",
+   "intro": "Procure um médico se você percebe:",
+   "items": [
+    {
+     "icon": "ear",
+     "b": "Apito ou chiado no ouvido",
+     "span": "piora no silêncio ou na hora de dormir."
+    },
+    {
+     "icon": "volume-2",
+     "b": "TV e celular sempre alto",
+     "span": "a família reclama antes de você notar."
+    },
+    {
+     "icon": "users",
+     "b": "Dificuldade de entender conversa",
+     "span": "principalmente com barulho em volta."
+    }
+   ],
+   "src": "Procure um otorrino e peça audiometria",
+   "next": "O que a empresa precisa fazer"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "shield",
+     "b": "Proteger",
+     "span": "Controlar o ruído e fornecer protetor auricular adequado (NR-6 e NR-9)."
+    },
+    {
+     "icon": "stethoscope",
+     "b": "Examinar",
+     "span": "Fazer audiometrias no admissional, periódico e demissional (NR-7)."
+    }
+   ],
+   "warn": "Protetor entregue não apaga o direito: o que vale é se ele protegeu de verdade.",
+   "next": "As provas que você não pode perder"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas do seu ==ouvido==",
+   "items": [
+    {
+     "icon": "activity",
+     "t": "Audiometrias",
+     "small": "as antigas e as novas, para comparar"
+    },
+    {
+     "icon": "file-text",
+     "t": "PPP e exames da empresa",
+     "small": "peça cópia: mostram o ruído do posto"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Laudo do otorrino",
+     "small": "com a explicação da perda"
+    },
+    {
+     "icon": "shield",
+     "t": "Registro de EPI",
+     "small": "se recebeu, quando e qual"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCEITO",
+     "text": "Doença do trabalho é a adquirida em função das condições em que o serviço é feito (Lei 8.213/91, art. 20)."
+    },
+    {
+     "icon": "shield-check",
+     "label": "ESTABILIDADE",
+     "text": "Afastado pelo INSS por doença do trabalho, há **12 meses** de garantia após o fim do benefício (art. 118).",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Barulho no trabalho pode causar **perda de audição** e zumbido.",
+    "Faça **audiometria** e compare com os exames antigos.",
+    "A empresa deve **controlar o ruído** e examinar.",
+    "Guarde **PPP, laudos e exames**. Existe **prazo**."
+   ],
+   "share": "Envie para quem trabalha no barulho",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Seu ouvido mudou ==no trabalho==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

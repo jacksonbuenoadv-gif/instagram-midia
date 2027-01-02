@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-14",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-recostado.jpg",
+   "pos": "50% 0%",
+   "sticker": "NÃO CONSEGUE MAIS TRABALHAR?",
+   "kicker": "APOSENTADORIA",
+   "title": "==Aposentadoria por invalidez== por doença do trabalho",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "A diferença no cálculo"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "100%",
+   "big_label": "da média.",
+   "paragraphs": [
+    "Quando a incapacidade permanente vem de **acidente ou doença do trabalho**, o cálculo é de **100% da média**.",
+    "Sem essa ligação, a regra geral começa em **60%**."
+   ],
+   "src": "EC 103/2019, art. 26, § 2º, III, e § 3º, II",
+   "next": "Confira o código"
+  },
+  {
+   "type": "cards",
+   "title": "Do trabalho ou ==comum==?",
+   "cards": [
+    {
+     "code": "DO TRABALHO",
+     "tag": "acidentária (B92)",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "100% da média"
+      },
+      {
+       "y": true,
+       "text": "Ligada a acidente ou doença do serviço"
+      },
+      {
+       "y": true,
+       "text": "Nexo reconhecido"
+      }
+     ]
+    },
+    {
+     "code": "COMUM",
+     "tag": "previdenciária (B32)",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "60% + 2% por ano extra"
+      },
+      {
+       "y": false,
+       "text": "Sem ligação com o trabalho"
+      },
+      {
+       "y": false,
+       "text": "Pode ser revista se o nexo existe"
+      }
+     ]
+    }
+   ],
+   "tip": "Os anos extras contam acima de 20 (homem) ou 15 (mulher).",
+   "next": "Quando ela é devida"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Para ter ==direito==",
+   "intro": "A perícia do INSS avalia:",
+   "items": [
+    {
+     "icon": "ban",
+     "b": "Incapacidade permanente",
+     "span": "sem possibilidade de trabalhar."
+    },
+    {
+     "icon": "graduation-cap",
+     "b": "Sem reabilitação possível",
+     "span": "nem para outra função."
+    },
+    {
+     "icon": "calendar",
+     "b": "Reavaliações",
+     "span": "o INSS pode chamar para nova perícia."
+    }
+   ],
+   "src": "Lei 8.213/91, art. 42",
+   "next": "O que fazer se foi calculado errado"
+  },
+  {
+   "type": "options",
+   "title": "Se veio ==errado==",
+   "options": [
+    {
+     "icon": "file-search",
+     "b": "Conferir",
+     "span": "Ver o código e o cálculo na carta de concessão."
+    },
+    {
+     "icon": "scale",
+     "b": "Revisar",
+     "span": "Pedir o reconhecimento do nexo com o trabalho, no INSS ou na Justiça."
+    }
+   ],
+   "warn": "Revisão tem prazo e depende de prova da ligação com o trabalho.",
+   "next": "Provas que valem dinheiro"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas que ==pesam==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Carta de concessão",
+     "small": "com o código do benefício"
+    },
+    {
+     "icon": "clipboard-check",
+     "t": "CAT",
+     "small": "liga o caso ao trabalho"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Laudos e prontuários",
+     "small": "a história da doença"
+    },
+    {
+     "icon": "briefcase",
+     "t": "PPP e função",
+     "small": "o que você fazia"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CÁLCULO",
+     "text": "Incapacidade permanente por acidente de trabalho, doença profissional ou do trabalho: 100% da média (EC 103/2019, art. 26, § 3º, II)."
+    },
+    {
+     "icon": "shield-check",
+     "label": "QUANDO CABE",
+     "text": "Devida a quem é considerado incapaz e sem reabilitação possível (Lei 8.213/91, art. 42).",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Do trabalho: **100% da média**.",
+    "Comum: começa em **60%**.",
+    "Confira o **código** na carta.",
+    "Se o nexo não foi reconhecido, dá para **discutir**."
+   ],
+   "share": "Envie para um aposentado por invalidez",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Sua aposentadoria veio ==menor==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

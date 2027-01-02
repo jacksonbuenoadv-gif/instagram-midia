@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-05",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-escritorio-mao-no-queixo.jpg",
+   "pos": "50% 0%",
+   "sticker": "APANHOU OU FOI AGREDIDO NO SERVIÇO?",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Fui ==agredido== no trabalho. É acidente de trabalho?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "A lei responde agora"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "pode ser.",
+   "paragraphs": [
+    "Agressão sofrida **no local e no horário de trabalho**, de terceiro ou colega, **equipara-se a acidente de trabalho**.",
+    "Também conta a ofensa física **por disputa ligada ao trabalho**, no local e horário do serviço."
+   ],
+   "src": "Lei 8.213/91, art. 21, II",
+   "next": "Quando não conta"
+  },
+  {
+   "type": "cards",
+   "title": "Quando a agressão ==conta==?",
+   "cards": [
+    {
+     "code": "CONTA",
+     "tag": "em regra",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Cliente ou terceiro no seu posto"
+      },
+      {
+       "y": true,
+       "text": "Colega, no horário de trabalho"
+      },
+      {
+       "y": true,
+       "text": "Briga por disputa do trabalho"
+      }
+     ]
+    },
+    {
+     "code": "DEPENDE",
+     "tag": "precisa analisar",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Briga por motivo só pessoal"
+      },
+      {
+       "y": false,
+       "text": "Fora do trabalho, sem ligação"
+      },
+      {
+       "y": false,
+       "text": "Quando cada um conta uma versão"
+      }
+     ]
+    }
+   ],
+   "tip": "A CAT deve ser feita mesmo que a empresa discorde.",
+   "next": "Os casos mais comuns"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Acontece ==muito== com",
+   "intro": "Quem lida com o público:",
+   "items": [
+    {
+     "icon": "store",
+     "b": "Comércio e atendimento",
+     "span": "cliente exaltado, assalto, empurrão."
+    },
+    {
+     "icon": "bus",
+     "b": "Motoristas e cobradores",
+     "span": "passageiro ou briga de trânsito em serviço."
+    },
+    {
+     "icon": "heart-pulse",
+     "b": "Saúde e escolas",
+     "span": "paciente, acompanhante ou aluno."
+    }
+   ],
+   "src": "Lesão física e trauma psicológico podem contar",
+   "next": "O que a empresa precisa fazer"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Registrar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte (art. 22)."
+    },
+    {
+     "icon": "shield",
+     "b": "Prevenir",
+     "span": "Adotar medidas de segurança para o risco conhecido do posto."
+    }
+   ],
+   "warn": "Indenização da empresa depende do caso: risco da atividade, falha na segurança e provas.",
+   "next": "As provas que somem rápido"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas que ==somem rápido==",
+   "items": [
+    {
+     "icon": "video",
+     "t": "Imagens das câmeras",
+     "small": "peça logo, costumam ser apagadas"
+    },
+    {
+     "icon": "file-text",
+     "t": "Boletim de ocorrência",
+     "small": "e exame de corpo de delito"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atendimento médico",
+     "small": "e laudo psicológico, se houver trauma"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "nome e contato de quem viu"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "EQUIPARAÇÃO",
+     "text": "Agressão, sabotagem ou terrorismo de terceiro ou colega, no local e horário de trabalho (art. 21, II, a), e ofensa física por disputa do trabalho (art. 21, II, b)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Agressão no serviço pode ser **acidente de trabalho**.",
+    "Faça **CAT, BO** e atendimento médico.",
+    "Peça as **imagens** antes que sumam.",
+    "Trauma também conta. Existe **prazo**."
+   ],
+   "share": "Envie para quem atende o público",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Agredido ==trabalhando==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

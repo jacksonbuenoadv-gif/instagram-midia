@@ -1,0 +1,191 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-03",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-escritorio-maos-unidas-notebook.jpg",
+   "pos": "50% 0%",
+   "sticker": "SAÚDE E LIMPEZA, ATENÇÃO",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "==Me furei com agulha== no trabalho. O que fazer?",
+   "chip": "1 minuto de leitura · e o que fazer",
+   "next": "O primeiro passo vem agora"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "scale",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "é acidente.",
+   "paragraphs": [
+    "Acidente com agulha ou material contaminado no serviço é **acidente de trabalho** e deve ser **registrado**.",
+    "Procure atendimento **na mesma hora**: a prevenção de infecções tem prazo curto."
+   ],
+   "src": "Lei 8.213/91, arts. 19 e 21, III",
+   "next": "O erro que enfraquece a prova"
+  },
+  {
+   "type": "cards",
+   "title": "Fez certo ou ==errado==?",
+   "cards": [
+    {
+     "code": "FAÇA",
+     "tag": "nas primeiras horas",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Lavar com água e sabão"
+      },
+      {
+       "y": true,
+       "text": "Ir ao atendimento de urgência"
+      },
+      {
+       "y": true,
+       "text": "Avisar a chefia por escrito"
+      }
+     ]
+    },
+    {
+     "code": "EVITE",
+     "tag": "o que apaga a prova",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Deixar para depois"
+      },
+      {
+       "y": false,
+       "text": "Não registrar porque foi só um furinho"
+      },
+      {
+       "y": false,
+       "text": "Sair sem cópia do atendimento"
+      }
+     ]
+    }
+   ],
+   "tip": "Mesmo sem doença, o registro protege você no futuro.",
+   "next": "Quem corre esse risco"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "title": "Quem mais se ==expõe==",
+   "intro": "Não é só hospital:",
+   "items": [
+    {
+     "icon": "syringe",
+     "b": "Enfermagem e laboratório",
+     "span": "agulhas, lâminas e coletas."
+    },
+    {
+     "icon": "trash-2",
+     "b": "Limpeza e coleta de lixo",
+     "span": "material descartado no saco errado."
+    },
+    {
+     "icon": "stethoscope",
+     "b": "Dentistas e auxiliares",
+     "span": "instrumentos perfurantes e respingos."
+    }
+   ],
+   "src": "NR-32: segurança em serviços de saúde",
+   "next": "A empresa tem obrigação"
+  },
+  {
+   "type": "options",
+   "title": "O que a ==empresa== deve",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Registrar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte (art. 22)."
+    },
+    {
+     "icon": "shield",
+     "b": "Proteger",
+     "span": "Dar EPI, coletor de perfurocortante e treinamento (NR-32)."
+    }
+   ],
+   "warn": "Se a empresa não fizer a CAT, você, o médico ou o sindicato podem registrar.",
+   "next": "Guarde estas provas"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas do ==acidente==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "CAT e ficha de atendimento",
+     "small": "com data e hora"
+    },
+    {
+     "icon": "activity",
+     "t": "Exames de sangue",
+     "small": "os do dia e os de acompanhamento"
+    },
+    {
+     "icon": "message-square",
+     "t": "Aviso à chefia",
+     "small": "mensagem ou e-mail"
+    },
+    {
+     "icon": "users",
+     "t": "Nomes de quem viu",
+     "small": "colegas que podem confirmar"
+    }
+   ],
+   "next": "E o prazo?"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "DOENÇA POR CONTAMINAÇÃO",
+     "text": "Equipara-se a acidente a doença que vem de contaminação acidental no exercício da atividade (Lei 8.213/91, art. 21, III)."
+    },
+    {
+     "icon": "shield-check",
+     "label": "CAT",
+     "text": "Deve ser comunicada até o 1º dia útil seguinte ao acidente (art. 22).",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Furo com agulha no serviço é **acidente de trabalho**.",
+    "Vá ao atendimento **na mesma hora**.",
+    "Exija a **CAT**: você também pode registrar.",
+    "Guarde **exames e ficha**. Existe **prazo**."
+   ],
+   "share": "Envie para um colega da saúde ou da limpeza",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se furou ==no serviço==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}
