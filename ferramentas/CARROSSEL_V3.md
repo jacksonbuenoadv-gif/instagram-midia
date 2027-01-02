@@ -53,3 +53,9 @@ Links: https://raw.githubusercontent.com/jacksonbuenoadv-gif/instagram-midia/mai
 Se o Instagram recusar claramente o vídeo, publique UMA vez com image_urls (slide1.jpg no lugar do vídeo).
 Primeiro comentário: pergunta curta do tema + "Comente DIREITO que eu te mando o WhatsApp no direct."
 Story das 12h20: `python3 ferramentas/trilha.py posts/<hoje>` gera story.mp4 a partir do story.jpg do v3.
+
+## REGRA DO TITULAR (02/01/2027): estoque adiantado e conferência antes de guardar
+- Produzir os carrosséis com antecedência e guardar cada um em posts/AAAA-MM-DD/ (sem publicado.txt); a rotina do dia só publica.
+- Quando o titular pedir produção (ou tiver saldo de tokens a vencer), adiantar o máximo possível de dias seguintes, sem repetir tema recente.
+- Antes de guardar, conferir TODA citação legal (lei, súmula, tema, norma) em busca atual, preferindo fonte oficial. O que não for confirmado, sai do texto ou é avisado ao titular.
+- Registrar cada lote em dados/fila_pautas.md.

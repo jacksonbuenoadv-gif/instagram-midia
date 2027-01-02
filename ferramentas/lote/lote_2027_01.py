@@ -118,7 +118,7 @@ post(data="2027-01-07", tipo="D", selo="CORTARAM SEU PLANO DE SAÚDE?", kicker="
  dor="A empresa cortou seu plano de saúde durante o afastamento",
  big="NÃO", label="pode cortar.",
  ps=["Com o contrato suspenso por **auxílio acidentário** ou **aposentadoria por invalidez**, o plano oferecido pela empresa **deve ser mantido**.", "É o momento em que você mais precisa dele."],
- src="TST, Súmula 440", n=["O que diz o TST", "Quando vale a regra", "O que fazer agora", "O que a empresa deve", "Guarde estas provas", "E o prazo?"],
+ src="TST, Súmula 440, reafirmada no Tema 220", n=["O que diz o TST", "Quando vale a regra", "O que fazer agora", "O que a empresa deve", "Guarde estas provas", "E o prazo?"],
  c_title="A regra ==vale== para você?", c1=("VALE", "Súmula 440", ["Auxílio-doença acidentário (B91)", "Aposentadoria por invalidez", "Plano que a empresa já oferecia"]),
  c2=("ANALISAR", "não pare aqui", ["Auxílio comum (B31)", "Doença do trabalho não reconhecida", "Regra própria em acordo coletivo"]), tip="Mesmo no B31, há decisões mantendo o plano. Vale analisar.",
  l_title="Cortaram? Faça ==isto==", l_intro="Sem perder tempo:",
