@@ -35,3 +35,7 @@ Notas iniciais estimadas em 25/12/2026. Especial aprovado pelo titular: "5 coisa
 5. **No máximo 5 hashtags** (limite do Instagram), uma delas #advogadoacidentedetrabalho ou #advogadodoencaocupacional.
 6. **Linha do contato:** "💬 Comente DIREITO que eu te mando o meu WhatsApp no direct."
 7. **TikTok:** título/nome do arquivo = a pergunta; a chamada da palavra DIREITO vira "WhatsApp no perfil" (a resposta automática só existe no Instagram e no Facebook).
+
+## Prioridade do titular (ordem de 02/01/2027)
+- **Vídeo gravado pelo titular tem prioridade:** se houver um na programação, ele entra primeiro, antes de qualquer vídeo nativo, real ou história. Ver `gravados/README.md`.
+- **Repetir tema é permitido** depois de mais de 2 meses (60 dias), mesmo que já tenha sido feito; o que já foi feito volta à programação futura com nova abordagem. Vale para vídeos, Reels e posts. A regra dos 90 dias dos clipes continua.
