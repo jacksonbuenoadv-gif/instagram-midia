@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-19",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-mesa-notebook-serio.jpg",
+   "pos": "50% 10%",
+   "sticker": "DESCONTO NO SALÁRIO? VEJA",
+   "kicker": "SEUS DIREITOS",
+   "title": "A empresa quer ==descontar do salário== o prejuízo do acidente. Pode?",
+   "chip": "1 minuto de leitura · desconto por dano e a CLT",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "ban",
+   "kicker": "RESPOSTA CURTA",
+   "big": "NÃO,",
+   "big_label": "em regra.",
+   "paragraphs": [
+    "A lei **proíbe descontos no salário**, salvo adiantamento, lei ou norma coletiva.",
+    "Por **dano** causado pelo empregado, só com **previsão no contrato** ou se houve **dolo**."
+   ],
+   "src": "CLT, art. 462 e §1º",
+   "next": "Quando o desconto é ilegal"
+  },
+  {
+   "type": "cards",
+   "title": "O desconto é ==legal==?",
+   "cards": [
+    {
+     "code": "PODE SER LÍCITO",
+     "tag": "só com requisitos",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Previsão expressa no contrato"
+      },
+      {
+       "y": true,
+       "text": "Dano causado de propósito (dolo)"
+      },
+      {
+       "y": true,
+       "text": "Cada caso é examinado"
+      }
+     ]
+    },
+    {
+     "code": "PODE SER ILEGAL",
+     "tag": "a empresa responde",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Sem previsão no contrato e sem dolo"
+      },
+      {
+       "y": false,
+       "text": "Sem prova de culpa ou dolo"
+      },
+      {
+       "y": false,
+       "text": "Acidente por falha de segurança"
+      }
+     ]
+    }
+   ],
+   "tip": "A Justiça do Trabalho exige prova de culpa ou dolo do empregado.",
+   "next": "De quem é o risco do negócio"
+  },
+  {
+   "type": "options",
+   "icon": "scale",
+   "kicker": "QUEM ASSUME O RISCO",
+   "title": "Acidente e ==salário==:",
+   "options": [
+    {
+     "icon": "building-2",
+     "b": "Risco da empresa",
+     "span": "O empregador assume os riscos da atividade econômica (CLT, art. 2º)."
+    },
+    {
+     "icon": "banknote",
+     "b": "Afastamento",
+     "span": "Nos 15 primeiros dias, a empresa paga o salário integral (Lei 8.213/91, art. 60, §3º)."
+    }
+   ],
+   "warn": "Acidente de trabalho exige CAT, não desconto no holerite.",
+   "next": "O que fazer"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "list-checks",
+   "kicker": "PASSO A PASSO",
+   "title": "O que ==fazer== se descontarem",
+   "intro": "Antes de concordar com qualquer cobrança:",
+   "items": [
+    {
+     "icon": "file-text",
+     "b": "Peça o desconto por escrito",
+     "span": "com o motivo e o valor cobrado."
+    },
+    {
+     "icon": "receipt",
+     "b": "Guarde os holerites",
+     "span": "mostram cada desconto mês a mês."
+    },
+    {
+     "icon": "pen-line",
+     "b": "Não assine confissão de culpa",
+     "span": "sem entender o que o papel diz."
+    }
+   ],
+   "src": "CLT, art. 462",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem sofreu ==desconto==",
+   "items": [
+    {
+     "icon": "receipt",
+     "t": "Holerites com o desconto",
+     "small": "e o extrato de pagamento"
+    },
+    {
+     "icon": "file-text",
+     "t": "Contrato e regulamento da empresa",
+     "small": "mostram se há previsão de desconto"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens sobre a cobrança",
+     "small": "chefia, RH e comunicados"
+    },
+    {
+     "icon": "clipboard-list",
+     "t": "Documentos do acidente",
+     "small": "CAT, atestado e fotos do local"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "ban",
+     "label": "CLT, ART. 462",
+     "text": "Ao empregador é vedado descontar do salário, salvo adiantamentos, dispositivos de lei ou contrato coletivo."
+    },
+    {
+     "icon": "gavel",
+     "label": "§ 1º",
+     "text": "Em caso de dano causado pelo empregado, o desconto só é lícito se acordado ou se houve dolo."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "**Desconto no salário** é proibido, salvo adiantamento, lei ou norma coletiva.",
+    "Por **dano**, só com **previsão no contrato** ou **dolo**, e com prova.",
+    "**Acidente** é risco da empresa: exige **CAT**, não desconto.",
+    "Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem sofreu desconto",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Descontaram do seu ==salário==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

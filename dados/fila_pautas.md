@@ -102,3 +102,12 @@ Cada pasta posts/<data> já tem slides, capa em vídeo, story e legenda. A rotin
 | 2027-01-19 | Sou motoboy e me acidentei na entrega. Tenho direito? | pronto |
 
 Reserva (pasta reserva/, prontos, só usar 2 meses depois do tema parecido): limbo-previdenciario (a partir de 05/03), fratura-na-perna (a partir de 12/03), hernia-da-idade (a partir de 13/03). Para usar, copie a pasta para posts/<data>.
+
+Reserva extra (pasta reserva/, carrossel v3 completo: slides, cover.mp4, story.mp4, legenda, alt.json, comentario.txt; produzida em 02/01/2027, sem tema parecido nos posts já feitos, então pode entrar em qualquer data livre copiando a pasta para posts/<data>):
+- `frigorifico-frio`: "Trabalho em frigorífico e dor nas mãos. Tenho direito?" (LER/DORT, CLT art. 253, Súmula 438 TST, NR-36). DOENÇA.
+- `queda-andaime-obra`: "Caí do andaime na obra. Tenho direito?" (NR-35, Lei 8.213/91 arts. 19, 86, 118, CF art. 7º XXVIII). ACIDENTE.
+- `calor-no-trabalho`: "Passei mal de calor no trabalho. É acidente de trabalho?" (orientação do MTE de dez/2026, NR-15 Anexo 3, Lei 8.213/91 arts. 19 e 22). ACIDENTE. Melhor usar no verão.
+- `desconto-salario-acidente`: "A empresa quer descontar do salário o prejuízo do acidente. Pode?" (CLT art. 462 e §1º, art. 2º; Lei 8.213/91 art. 60 §3º). DIREITOS.
+- `telemarketing`: "Trabalho em telemarketing e adoeci. Tenho direito?" (NR-17 Anexo II). DOENÇA. Só usar depois de 15/02/2027: o tema "voz e telemarketing" saiu em 17 e 19/12/2026 (regra dos 60 dias).
+A cover.mp4 e o story.mp4 já estão prontos; se mudar a data, rode `python3 ferramentas/trilha.py posts/<data>` só se quiser uma trilha diferente.
+

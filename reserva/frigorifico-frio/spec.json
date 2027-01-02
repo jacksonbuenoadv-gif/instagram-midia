@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-16",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-retrato-terno.jpg",
+   "pos": "50% 6%",
+   "sticker": "FRIGORÍFICO: PRECISA VER",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Trabalho em ==frigorífico== e dor nas mãos. Tenho direito?",
+   "chip": "1 minuto de leitura · frio, LER/DORT e pausas",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "snowflake",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ter direito.",
+   "paragraphs": [
+    "Movimento repetitivo, ritmo acelerado, esforço e frio podem causar **LER/DORT** (tendinite, dor no ombro, formigamento).",
+    "Se houver **ligação com o trabalho**, pode ser **doença do trabalho**."
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21",
+   "next": "Quais problemas podem entrar"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "hand",
+   "kicker": "SINTOMAS COMUNS",
+   "title": "Dor no frigorífico ==conta==?",
+   "intro": "Pode ser doença do trabalho, se houver ligação com a atividade:",
+   "items": [
+    {
+     "icon": "hand",
+     "b": "Dor e formigamento na mão",
+     "span": "tendinite e túnel do carpo por corte e repetição."
+    },
+    {
+     "icon": "activity",
+     "b": "Dor no ombro, cotovelo e coluna",
+     "span": "peso, braço elevado e posição forçada."
+    },
+    {
+     "icon": "brain",
+     "b": "Ansiedade e exaustão",
+     "span": "ritmo de linha, metas e pouca pausa."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I",
+   "next": "O que a empresa deve cumprir"
+  },
+  {
+   "type": "options",
+   "icon": "thermometer-snowflake",
+   "kicker": "TRABALHO NO FRIO",
+   "title": "No frio, a empresa ==deve==:",
+   "options": [
+    {
+     "icon": "clock",
+     "b": "Dar pausa",
+     "span": "20 minutos de repouso após 1h40 de trabalho contínuo no frio (CLT, art. 253; Súmula 438 do TST)."
+    },
+    {
+     "icon": "shield-check",
+     "b": "Seguir a NR-36",
+     "span": "Norma de segurança e saúde em frigoríficos, com organização do trabalho e pausas."
+    }
+   ],
+   "warn": "Pausa não dada é ponto para analisar no seu caso. Guarde os registros de horário.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "cards",
+   "title": "Doença do trabalho: ==conta==?",
+   "cards": [
+    {
+     "code": "TEM A VER",
+     "tag": "com o trabalho: pode ser doença",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Movimento repetitivo"
+      },
+      {
+       "y": true,
+       "text": "Exposição ao frio e esforço"
+      },
+      {
+       "y": true,
+       "text": "Sintomas que surgiram no serviço"
+      }
+     ]
+    },
+    {
+     "code": "PRECISA DE ANÁLISE",
+     "tag": "a perícia examina o caso",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Doença já existente"
+      },
+      {
+       "y": false,
+       "text": "Dor sem atestado"
+      },
+      {
+       "y": true,
+       "text": "O trabalho pode ter agravado"
+      }
+     ]
+    }
+   ],
+   "tip": "Não precisa ser a causa única (art. 21, I).",
+   "next": "O que guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem ==trabalha no frio==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Laudos, atestados e exames",
+     "small": "mostram a doença e o início dos sintomas"
+    },
+    {
+     "icon": "clipboard-list",
+     "t": "Exames ocupacionais (ASO)",
+     "small": "admissional, periódico e demissional"
+    },
+    {
+     "icon": "clock",
+     "t": "Registros de ponto e pausas",
+     "small": "horários, intervalos e escalas"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas do mesmo setor",
+     "small": "quem vive a mesma rotina e pode confirmar"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "DOENÇA DO TRABALHO",
+     "text": "É equiparada a acidente de trabalho a doença adquirida ou desencadeada em razão das condições em que o trabalho é realizado (Lei 8.213/91, arts. 20 e 21)."
+    },
+    {
+     "icon": "thermometer-snowflake",
+     "label": "PAUSA NO FRIO",
+     "text": "Intervalo de 20 minutos após 1h40 de trabalho contínuo (CLT, art. 253; Súmula 438 do TST)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Dor nas mãos, ombro e coluna no frigorífico **pode ser doença do trabalho**.",
+    "No frio, a lei prevê **pausa de 20 minutos** após 1h40 de trabalho contínuo.",
+    "Guarde **laudos, exames (ASO), ponto** e o nome de **colegas de setor**.",
+    "Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha em frigorífico",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Adoeceu no ==frigorífico==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

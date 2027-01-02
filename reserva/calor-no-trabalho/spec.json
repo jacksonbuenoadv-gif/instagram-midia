@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-18",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-mao-no-peito.jpg",
+   "pos": "50% 0%",
+   "sticker": "TRABALHA NO SOL? VEJA",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Passei mal de ==calor== no trabalho. É acidente de trabalho?",
+   "chip": "1 minuto de leitura · calor, desmaio e seus direitos",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "sun",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser, sim.",
+   "paragraphs": [
+    "Desmaio, insolação e desidratação **causados pelo serviço** podem ser **acidente de trabalho**, e a empresa deve emitir a **CAT**.",
+    "O que pesa é a **ligação com o trabalho**: sol, calor do local e esforço."
+   ],
+   "src": "Lei 8.213/91, arts. 19 e 22",
+   "next": "Reconheça os sinais de alerta"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "thermometer-sun",
+   "kicker": "PASSOU MAL?",
+   "title": "Sinais de ==alerta== do calor",
+   "intro": "Pare o serviço, procure sombra e peça ajuda:",
+   "items": [
+    {
+     "icon": "activity",
+     "b": "Dor de cabeça, tontura e fraqueza",
+     "span": "cansaço excessivo e suor intenso."
+    },
+    {
+     "icon": "triangle-alert",
+     "b": "Náusea e cãibras",
+     "span": "costumam vir antes do desmaio."
+    },
+    {
+     "icon": "siren",
+     "b": "Confusão mental ou desmaio",
+     "span": "emergência: ligue 192 (SAMU)."
+    }
+   ],
+   "src": "Orientação do Ministério do Trabalho e Emprego (dez/2026)",
+   "next": "O que a empresa deve oferecer"
+  },
+  {
+   "type": "options",
+   "icon": "building-2",
+   "kicker": "ORIENTAÇÃO DO MTE",
+   "title": "O que o governo ==orienta== para a empresa:",
+   "options": [
+    {
+     "icon": "droplets",
+     "b": "Água e sombra",
+     "span": "Água potável e fresca por perto e local protegido do sol para descansar."
+    },
+    {
+     "icon": "calendar-clock",
+     "b": "Organizar o trabalho",
+     "span": "Pausas, tarefa pesada em hora mais amena e orientação sobre os sinais."
+    }
+   ],
+   "warn": "Cada atividade tem regras próprias. Sem água, sombra ou pausa, guarde a prova.",
+   "next": "Quando conta como acidente"
+  },
+  {
+   "type": "cards",
+   "title": "Quando ==conta==?",
+   "cards": [
+    {
+     "code": "TEM A VER",
+     "tag": "com o trabalho: pode ser acidente",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Passou mal durante o serviço"
+      },
+      {
+       "y": true,
+       "text": "Sol, calor do local e esforço"
+      },
+      {
+       "y": true,
+       "text": "Sem água, sombra ou pausa"
+      }
+     ]
+    },
+    {
+     "code": "PRECISA DE ANÁLISE",
+     "tag": "o caso é examinado",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Mal-estar sem atendimento"
+      },
+      {
+       "y": false,
+       "text": "Doença que já existia"
+      },
+      {
+       "y": true,
+       "text": "O trabalho pode ter agravado"
+      }
+     ]
+    }
+   ],
+   "tip": "Atendimento médico no dia ajuda a provar.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem passou mal no ==calor==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Atestado e ficha de atendimento",
+     "small": "UPA, hospital ou posto de saúde"
+    },
+    {
+     "icon": "file-text",
+     "t": "CAT ou prova de que a empresa recusou",
+     "small": "protocolo, e-mails e mensagens"
+    },
+    {
+     "icon": "camera",
+     "t": "Fotos do local de trabalho",
+     "small": "sol, falta de sombra e de água potável"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas que viram",
+     "small": "nome e telefone das testemunhas"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCEITO",
+     "text": "Acidente do trabalho é o ocorrido no exercício do trabalho a serviço da empresa, que cause lesão ou perturbação funcional (Lei 8.213/91, art. 19)."
+    },
+    {
+     "icon": "sun",
+     "label": "INSALUBRIDADE",
+     "text": "Calor acima dos limites da NR-15 (Anexo 3) pode gerar adicional de insalubridade, conforme perícia."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Passar mal de calor no serviço **pode ser acidente de trabalho** e exigir **CAT**.",
+    "**Desmaio ou confusão mental:** emergência, ligue **192**.",
+    "Guarde **atendimento médico, fotos e testemunhas**.",
+    "Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha no sol",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Passou mal no ==calor==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

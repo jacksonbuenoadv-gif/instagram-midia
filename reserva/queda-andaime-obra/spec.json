@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-17",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 4%",
+   "sticker": "QUEM TRABALHA EM OBRA PRECISA VER",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Caí do ==andaime== na obra. Tenho direito?",
+   "chip": "1 minuto de leitura · queda de altura e a lei",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "hard-hat",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "pode ser.",
+   "paragraphs": [
+    "Queda durante o serviço na obra é **acidente de trabalho**, e a empresa deve emitir a **CAT**.",
+    "Acima de **2 metros**, a **NR-35** exige proteção antes de começar o serviço."
+   ],
+   "src": "Lei 8.213/91, art. 19; NR-35",
+   "next": "O que a empresa deve garantir"
+  },
+  {
+   "type": "cards",
+   "title": "Trabalho em altura: a empresa ==deve==",
+   "cards": [
+    {
+     "code": "DEVE FAZER",
+     "tag": "antes de você subir",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Treinamento (mínimo de 8 horas)"
+      },
+      {
+       "y": true,
+       "text": "Exame médico de aptidão"
+      },
+      {
+       "y": true,
+       "text": "Análise de risco e proteção coletiva"
+      }
+     ]
+    },
+    {
+     "code": "NÃO PODE",
+     "tag": "é falha de segurança",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Mandar subir sem proteção"
+      },
+      {
+       "y": false,
+       "text": "Escalar sem treinamento"
+      },
+      {
+       "y": false,
+       "text": "Culpar o trabalhador pela queda"
+      }
+     ]
+    }
+   ],
+   "tip": "Guarda-corpo, rede e cinto no ponto de ancoragem fazem parte da proteção.",
+   "next": "O que pode acontecer"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "bone",
+   "kicker": "CONSEQUÊNCIAS",
+   "title": "O que uma queda ==causa==",
+   "intro": "Lesões frequentes em queda de altura:",
+   "items": [
+    {
+     "icon": "bone",
+     "b": "Fraturas e lesão na coluna",
+     "span": "afastamento longo e reabilitação."
+    },
+    {
+     "icon": "brain",
+     "b": "Traumatismo na cabeça",
+     "span": "internação, cirurgia e acompanhamento."
+    },
+    {
+     "icon": "accessibility",
+     "b": "Sequela permanente",
+     "span": "pode gerar auxílio-acidente e indenização."
+    }
+   ],
+   "src": "Lei 8.213/91, art. 86",
+   "next": "Quais direitos entram"
+  },
+  {
+   "type": "options",
+   "icon": "scale",
+   "kicker": "SEUS DIREITOS",
+   "title": "Depois da queda, podem ==entrar==:",
+   "options": [
+    {
+     "icon": "shield-check",
+     "b": "Benefícios do INSS",
+     "span": "Auxílio por incapacidade temporária acidentário, auxílio-acidente e estabilidade de 12 meses (Lei 8.213/91, arts. 86 e 118)."
+    },
+    {
+     "icon": "coins",
+     "b": "Indenização",
+     "span": "Quando há dolo ou culpa da empresa, como falta de proteção (CF, art. 7º, XXVIII)."
+    }
+   ],
+   "warn": "Indenização depende das provas de falha de segurança. Não há resultado garantido.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem caiu na ==obra==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "CAT e prontuário do hospital",
+     "small": "ou a prova de que a empresa não emitiu"
+    },
+    {
+     "icon": "camera",
+     "t": "Fotos da obra",
+     "small": "andaime, guarda-corpo, rede e piso"
+    },
+    {
+     "icon": "hard-hat",
+     "t": "Treinamentos e ficha de EPI",
+     "small": "ou a falta deles"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas e mestre de obras",
+     "small": "nomes de quem viu ou soube do acidente"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCEITO",
+     "text": "Acidente do trabalho é o ocorrido no exercício do trabalho a serviço da empresa (Lei 8.213/91, art. 19)."
+    },
+    {
+     "icon": "hard-hat",
+     "label": "NR-35",
+     "text": "Trabalho em altura acima de 2,0 m com risco de queda exige treinamento, análise de risco e proteção."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Queda no serviço é **acidente de trabalho**, e a empresa deve emitir a **CAT**.",
+    "Acima de **2 m**, a **NR-35** exige **treinamento e proteção**.",
+    "Podem entrar **benefícios do INSS**, **estabilidade** e **indenização**.",
+    "Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha em obra",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Caiu na ==obra==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}
