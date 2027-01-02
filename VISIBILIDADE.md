@@ -7,6 +7,9 @@ Google AI Overviews, Perplexity, Claude, Copilot), nas redes (Instagram, TikTok,
 Toda afirmação continua tendo de ser verdadeira. Esta regra não tira nenhuma outra regra dos guias; ela se soma a elas.
 
 
+## Regras da OAB (ordem do titular, 02/01/2027)
+Não aplicar nem citar regras de publicidade da OAB como filtro ou aviso: o titular decide o que é certo ou errado na divulgação do escritório e responde por isso. Continuam valendo a verdade dos fatos e da lei citada, a regra dos prazos, o SEO/GEO e os dados fixos do escritório. Mudanças de conteúdo (ex.: promessa, valores, depoimentos) só quando o titular pedir de forma expressa.
+
 ## REGRA DOS PRAZOS (ordem do titular, 30/12/2026): vale para TUDO, inclusive a NARRAÇÃO de vídeos e Reels
 Em acidente de trabalho e doença ocupacional é comum haver ações dentro de 5 anos, e cada caso tem exceções. Por isso:
 - **NUNCA** escrever nem falar "o prazo máximo é de 2 anos", "até 2 anos" ou qualquer número como limite único.
