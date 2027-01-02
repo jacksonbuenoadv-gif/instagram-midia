@@ -1,0 +1,203 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-01",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-olhar-camera.jpg",
+   "pos": "50% 0%",
+   "sticker": "QUEM TRABALHA EM CASA PRECISA VER",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me machuquei no ==home office==. É acidente de trabalho?",
+   "chip": "1 minuto de leitura · trabalho remoto e a lei",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "house",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "pode ser.",
+   "paragraphs": [
+    "A lei define acidente de trabalho pelo **exercício do trabalho a serviço da empresa**, e não pelo lugar.",
+    "Em casa, o que pesa é a **ligação do acidente com o trabalho**."
+   ],
+   "src": "Lei 8.213/91, art. 19",
+   "next": "Mas nem todo acidente em casa conta"
+  },
+  {
+   "type": "cards",
+   "title": "Em casa, o que ==conta==?",
+   "cards": [
+    {
+     "code": "TEM A VER",
+     "tag": "com o trabalho: pode ser acidente",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Tarefa pedida pela empresa"
+      },
+      {
+       "y": true,
+       "text": "Cabos, mesa ou cadeira do posto de trabalho"
+      },
+      {
+       "y": true,
+       "text": "Dor ou lesão por posto improvisado"
+      }
+     ]
+    },
+    {
+     "code": "NÃO TEM",
+     "tag": "a ver com o trabalho: em regra, não é",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Acidente doméstico comum"
+      },
+      {
+       "y": false,
+       "text": "Lesão sem relação com o serviço"
+      },
+      {
+       "y": true,
+       "text": "Na dúvida, o caso é analisado"
+      }
+     ]
+    }
+   ],
+   "tip": "A prova da ligação com o trabalho faz a diferença.",
+   "next": "E se for doença, conta também?"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "stethoscope",
+   "kicker": "DOENÇA TAMBÉM ENTRA",
+   "title": "Adoecer em casa ==conta==?",
+   "intro": "Pode ser doença do trabalho, se houver ligação com a atividade:",
+   "items": [
+    {
+     "icon": "armchair",
+     "b": "Dor nas costas e no pescoço",
+     "span": "cadeira e mesa ruins, horas sem pausa."
+    },
+    {
+     "icon": "mouse",
+     "b": "Tendinite e formigamento na mão",
+     "span": "digitação e mouse o dia todo."
+    },
+    {
+     "icon": "brain",
+     "b": "Ansiedade e burnout",
+     "span": "jornada sem limite e cobrança de metas."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21, I",
+   "next": "O que a empresa é obrigada a fazer"
+  },
+  {
+   "type": "options",
+   "icon": "building-2",
+   "kicker": "OBRIGAÇÃO DA EMPRESA",
+   "title": "Mesmo com você em casa, a empresa ==deve==:",
+   "options": [
+    {
+     "icon": "book-open",
+     "b": "Instruir",
+     "span": "Orientar de forma expressa e ostensiva sobre como evitar doenças e acidentes (CLT, art. 75-E)."
+    },
+    {
+     "icon": "file-text",
+     "b": "Comunicar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte ao acidente (Lei 8.213/91, art. 22)."
+    }
+   ],
+   "warn": "Indenização depende do caso, das provas e de falha da empresa na prevenção.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem ==trabalha em casa==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Laudos, atestados e exames",
+     "small": "tudo o que mostre a lesão ou a doença"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens e e-mails de trabalho",
+     "small": "tarefas, horários e cobranças da chefia"
+    },
+    {
+     "icon": "camera",
+     "t": "Fotos do seu posto de trabalho",
+     "small": "cadeira, mesa, tela e equipamentos"
+    },
+    {
+     "icon": "laptop",
+     "t": "Quem forneceu o equipamento",
+     "small": "contrato, termo de teletrabalho e mensagens"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCEITO",
+     "text": "Acidente do trabalho é o ocorrido no exercício do trabalho a serviço da empresa (Lei 8.213/91, art. 19)."
+    },
+    {
+     "icon": "house",
+     "label": "TELETRABALHO",
+     "text": "A empresa deve instruir o empregado, de forma expressa e ostensiva, sobre as precauções (CLT, art. 75-E)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Em casa, **pode ser acidente de trabalho** se tiver ligação com o serviço.",
+    "**Doença também conta:** coluna, tendinite, ansiedade e burnout.",
+    "A empresa deve **instruir** e **emitir a CAT**.",
+    "Guarde **laudos, mensagens e fotos**. Prazo: **5 anos** / **2 anos**."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha em casa",
+   "next": "Ficou com dúvida?"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se machucou trabalhando ==em casa==?",
+   "text": "Guarde as provas e envie sua pergunta pelo **link na bio**.",
+   "follow": "Siga para saber seus direitos",
+   "comment": "Comente sua dúvida"
+  }
+ ]
+}
