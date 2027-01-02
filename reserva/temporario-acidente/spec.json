@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "temporario-acidente",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 0%",
+   "sticker": "TEMPORÁRIO, VEJA ISTO",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Sou ==temporário== e me acidentei. Tenho direito?",
+   "chip": "1 minuto de leitura · trabalho temporário e a Lei 6.019",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "users",
+   "kicker": "RESPOSTA CURTA",
+   "big": "TEM",
+   "big_label": "direitos, sim.",
+   "paragraphs": [
+    "O trabalhador temporário tem **seguro contra acidente do trabalho** (art. 12, g).",
+    "A **empresa onde você trabalha** responde pela **segurança e higiene** no local (art. 9º, §1º)."
+   ],
+   "src": "Lei 6.019/74, arts. 9º e 12",
+   "next": "Quem responde pelo quê"
+  },
+  {
+   "type": "cards",
+   "title": "Quem ==responde==?",
+   "cards": [
+    {
+     "code": "EMPRESA TOMADORA",
+     "tag": "onde você trabalha",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Segurança e higiene"
+      },
+      {
+       "y": true,
+       "text": "Atendimento médico"
+      },
+      {
+       "y": true,
+       "text": "Avisar a agência"
+      }
+     ]
+    },
+    {
+     "code": "AGÊNCIA",
+     "tag": "que contratou você",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Registro na carteira"
+      },
+      {
+       "y": true,
+       "text": "Salário e direitos"
+      },
+      {
+       "y": true,
+       "text": "Seguro de acidente"
+      }
+     ]
+    }
+   ],
+   "tip": "A tomadora avisa a agência do acidente (art. 12, §2º).",
+   "next": "O que pode entrar"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "shield-check",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que pode ==entrar==",
+   "intro": "Conforme o caso, o acidente pode gerar:",
+   "items": [
+    {
+     "icon": "file-text",
+     "b": "CAT",
+     "span": "o acidente deve ser comunicado (Lei 8.213/91, art. 22)."
+    },
+    {
+     "icon": "banknote",
+     "b": "Indenização",
+     "span": "se houve falha de segurança (Código Civil, arts. 186 e 927)."
+    },
+    {
+     "icon": "briefcase",
+     "b": "Verbas do contrato",
+     "span": "salário, férias proporcionais e indenização de 1/12 (art. 12)."
+    }
+   ],
+   "src": "Lei 6.019/74, art. 12; Lei 8.213/91, art. 22",
+   "next": "O que fazer logo depois"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "LOGO DEPOIS",
+   "title": "Se você se acidentou, ==faça==:",
+   "options": [
+    {
+     "icon": "stethoscope",
+     "b": "Procure atendimento",
+     "span": "Guarde atestado, exames e receitas do tratamento."
+    },
+    {
+     "icon": "mail",
+     "b": "Avise por escrito",
+     "span": "Comunique a agência e a empresa onde trabalhava, com data e hora."
+    }
+   ],
+   "warn": "Peça cópia da CAT e do contrato de trabalho temporário.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas do acidente como ==temporário==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Contrato temporário",
+     "small": "prazo, função e empresa tomadora"
+    },
+    {
+     "icon": "clipboard-check",
+     "t": "CAT ou prova do aviso",
+     "small": "protocolo e mensagens"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atestados, exames e laudos",
+     "small": "lesão e tratamento"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas e supervisor",
+     "small": "quem viu o acidente"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "shield-check",
+     "label": "SEGURO",
+     "text": "O temporário tem seguro contra acidente do trabalho (Lei 6.019/74, art. 12, g)."
+    },
+    {
+     "icon": "hard-hat",
+     "label": "SEGURANÇA",
+     "text": "A contratante responde pela segurança e higiene quando o trabalho é nas suas dependências (art. 9º, §1º)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Existe **prazo** para entrar na Justiça. Se passar, você pode perder o direito. Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Temporário tem **seguro contra acidente do trabalho**.",
+    "A **empresa onde você trabalha** responde pela **segurança** no local.",
+    "Comunique o acidente e guarde **CAT, atestados e contrato**.",
+    "Existe **prazo**. Se passar, você pode perder o direito: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem faz trabalho temporário",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se acidentou como ==temporário==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

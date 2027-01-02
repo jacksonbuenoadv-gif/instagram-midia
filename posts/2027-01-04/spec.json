@@ -2,167 +2,177 @@
  "oab": "OAB/MG 211.217",
  "story": true,
  "video_cover": true,
- "seed": "2027-01-04",
+ "seed": "insalubridade-periculosidade",
  "slides": [
   {
    "type": "cover",
-   "photo": "fotos/jackson-gravata-frontal-mesa.jpg",
+   "photo": "fotos/jackson-retrato-terno.jpg",
    "pos": "50% 0%",
-   "sticker": "SEM SALÁRIO E SEM BENEFÍCIO?",
-   "kicker": "ALTA DO INSS",
-   "title": "O INSS deu ==alta== e a empresa não me deixa voltar",
-   "chip": "1 minuto de leitura · e o que fazer",
-   "next": "O que o TST decidiu"
+   "sticker": "DOIS ADICIONAIS? VEJA",
+   "kicker": "VERBAS DO TRABALHO",
+   "title": "Posso receber ==insalubridade== e periculosidade juntas?",
+   "chip": "1 minuto de leitura · adicionais e a regra do TST",
+   "next": "A resposta está no próximo slide"
   },
   {
    "type": "big",
    "bg": "gold",
    "icon": "scale",
    "kicker": "RESPOSTA CURTA",
-   "big": "ISSO",
-   "big_label": "é o limbo.",
+   "big": "NÃO,",
+   "big_label": "escolha um.",
    "paragraphs": [
-    "Se você se apresenta e a empresa **impede o retorno**, ela não pode simplesmente deixar você **sem renda**.",
-    "O TST entende que isso é **ilícito** e gera **dano moral presumido**."
+    "A CLT diz que o empregado pode **optar** por um dos adicionais (art. 193, §2º).",
+    "O TST fixou que **não é possível acumular** os dois, mesmo com riscos diferentes."
    ],
-   "src": "TST, Tema 88 (tese vinculante)",
-   "next": "O que fazer hoje mesmo"
+   "src": "CLT, art. 193, §2º; TST, IRR 239-55.2011.5.02.0319",
+   "next": "O que cada adicional paga"
   },
   {
    "type": "cards",
-   "title": "Como ==agir== no limbo?",
+   "title": "Insalubre x ==perigoso==",
    "cards": [
     {
-     "code": "FAÇA",
-     "tag": "para se proteger",
+     "code": "INSALUBRE",
+     "tag": "agente que faz mal à saúde",
      "ok": true,
      "items": [
       {
        "y": true,
-       "text": "Apresentar-se à empresa"
+       "text": "Ruído, calor, química, agentes biológicos"
       },
       {
        "y": true,
-       "text": "Pedir a recusa por escrito"
+       "text": "10%, 20% ou 40%"
       },
       {
        "y": true,
-       "text": "Guardar o resultado do INSS"
+       "text": "Sobre o salário mínimo"
       }
      ]
     },
     {
-     "code": "EVITE",
-     "tag": "o que te prejudica",
-     "ok": false,
+     "code": "PERIGOSA",
+     "tag": "risco de vida",
+     "ok": true,
      "items": [
       {
-       "y": false,
-       "text": "Sumir esperando a empresa ligar"
+       "y": true,
+       "text": "Inflamáveis, explosivos, eletricidade"
       },
       {
-       "y": false,
-       "text": "Aceitar recusa só de boca"
+       "y": true,
+       "text": "30% sobre o salário base"
       },
       {
-       "y": false,
-       "text": "Assinar documento sem ler"
+       "y": true,
+       "text": "Vigilante e motociclista também"
       }
      ]
     }
    ],
-   "tip": "Sem prova de que você tentou voltar, o pedido enfraquece.",
-   "next": "Os erros que custam caro"
+   "tip": "Os percentuais dependem da perícia e da norma.",
+   "next": "Qual vale mais"
   },
   {
    "type": "list",
    "bg": "light",
-   "title": "Sinais de que você está no ==limbo==",
-   "intro": "Veja se é o seu caso:",
+   "icon": "calculator",
+   "kicker": "NA PRÁTICA",
+   "title": "Como ==escolher==",
+   "intro": "Se os dois existem, o mais vantajoso costuma ser:",
    "items": [
     {
-     "icon": "ban",
-     "b": "INSS encerrou o benefício",
-     "span": "e você recebeu alta."
+     "icon": "calculator",
+     "b": "Comparar os valores",
+     "span": "a base de cálculo dos dois é diferente."
     },
     {
-     "icon": "stethoscope",
-     "b": "Médico da empresa diz inapto",
-     "span": "e não deixa você trabalhar."
+     "icon": "clipboard-check",
+     "b": "Ver o laudo pericial",
+     "span": "ele aponta qual risco existe e o grau."
     },
     {
-     "icon": "wallet",
-     "b": "Sem salário nem benefício",
-     "span": "o contrato fica parado e a conta chega."
+     "icon": "file-text",
+     "b": "Conferir o holerite",
+     "span": "veja qual adicional a empresa está pagando."
     }
    ],
-   "src": "Caso típico tratado no Tema 88 do TST",
-   "next": "A saída da empresa"
+   "src": "CLT, arts. 192 e 193",
+   "next": "Se a empresa não paga nenhum"
   },
   {
    "type": "options",
-   "title": "Caminhos da ==empresa==",
+   "icon": "alert-triangle",
+   "kicker": "SE NÃO PAGAM",
+   "title": "Trabalha em risco e ==nada== recebe?",
    "options": [
     {
-     "icon": "user-check",
-     "b": "Receber de volta",
-     "span": "Aceitar o retorno, se preciso em função compatível com a sua limitação."
+     "icon": "file-search",
+     "b": "Peça a perícia",
+     "span": "A Justiça do Trabalho nomeia perito para medir o risco."
     },
     {
-     "icon": "wallet",
-     "b": "Pagar",
-     "span": "Se impede o retorno, assumir a remuneração enquanto a situação não se resolve."
+     "icon": "shield-check",
+     "b": "Exija proteção",
+     "span": "O adicional não substitui EPI nem medidas de segurança."
     }
    ],
-   "warn": "A empresa pode contestar a alta do INSS, mas não pode deixar você sem renda.",
-   "next": "Prove que você quis voltar"
+   "warn": "O adicional só é devido se o risco for comprovado.",
+   "next": "O que você precisa guardar"
   },
   {
    "type": "checklist",
    "bg": "light",
+   "icon": "clipboard-check",
    "sticker": "SALVE ESTA LISTA",
    "kicker": "O QUE GUARDAR",
-   "title": "Prove que você ==quis voltar==",
+   "title": "Provas de quem ==trabalha em risco==",
    "items": [
     {
      "icon": "file-text",
-     "t": "Carta de alta do INSS",
-     "small": "com a data do fim do benefício"
+     "t": "Holerites e contracheques",
+     "small": "mostram o adicional pago ou a falta dele"
     },
     {
-     "icon": "send",
-     "t": "Pedido de retorno por escrito",
-     "small": "e-mail, mensagem ou carta protocolada"
+     "icon": "hard-hat",
+     "t": "Fichas de EPI",
+     "small": "o que recebeu e quando"
     },
     {
-     "icon": "stethoscope",
-     "t": "ASO e laudos",
-     "small": "o do médico da empresa e o seu"
+     "icon": "camera",
+     "t": "Fotos do local e da tarefa",
+     "small": "o agente de risco no dia a dia"
     },
     {
-     "icon": "wallet",
-     "t": "Holerites e extratos",
-     "small": "mostram que o salário parou"
+     "icon": "message-square",
+     "t": "Colegas na mesma função",
+     "small": "testemunhas da rotina"
     }
    ],
-   "next": "E o prazo?"
+   "next": "E o prazo? Não deixe passar"
   },
   {
    "type": "facts",
    "icon": "scale",
-   "kicker": "BASE LEGAL",
+   "kicker": "BASE LEGAL E PRAZO",
    "title": "O que a lei ==diz==",
    "items": [
     {
+     "icon": "scale",
+     "label": "CLT, ART. 193, §2º",
+     "text": "O empregado pode optar pelo adicional de insalubridade que lhe seja devido."
+    },
+    {
      "icon": "gavel",
-     "label": "TESE DO TST",
-     "text": "Impedir o retorno após a alta e inviabilizar a remuneração é ato ilícito, com dano moral presumido (Tema 88)."
+     "label": "TST (IRR 239-55)",
+     "text": "O TST fixou tese que veda a cumulação de insalubridade e periculosidade."
     },
     {
      "icon": "hourglass",
      "label": "PRAZO",
-     "text": "Regra geral: **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
-     "key": true
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
     }
    ],
    "next": "O resumo para salvar"
@@ -172,18 +182,19 @@
    "bg": "gold",
    "title": "Resumo em ==10 segundos==",
    "items": [
-    "Alta do INSS + empresa recusa = **limbo**.",
-    "**Apresente-se** e peça a recusa por escrito.",
-    "A empresa não pode deixar você **sem renda**.",
-    "Guarde **alta, mensagens e holerites**."
+    "A CLT permite **escolher** um adicional (art. 193, §2º).",
+    "O TST **vedou acumular** insalubridade e periculosidade.",
+    "Insalubridade: **10%, 20% ou 40%**. Periculosidade: **30%**.",
+    "Existe **prazo** (regra geral 5 e 2 anos). Consulte logo."
    ],
-   "share": "Envie para quem está parado sem receber",
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha em risco",
    "next": "Fale comigo no WhatsApp"
   },
   {
    "type": "cta",
    "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
-   "title": "Preso no ==limbo== do INSS?",
+   "title": "Trabalha em ==risco==?",
    "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
    "follow": "Siga para saber seus direitos"
   }

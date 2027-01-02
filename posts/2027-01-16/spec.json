@@ -2,124 +2,124 @@
  "oab": "OAB/MG 211.217",
  "story": true,
  "video_cover": true,
- "seed": "2027-01-06",
+ "seed": "vigilante-periculosidade",
  "slides": [
   {
    "type": "cover",
-   "photo": "fotos/jackson-gravata-maos-unidas.jpg",
-   "pos": "50% 0%",
-   "sticker": "VEJA O SEU CÓDIGO",
-   "kicker": "INSS E DOENÇA DO TRABALHO",
-   "title": "INSS colocou ==B31== no lugar do ==B91==. Dá para mudar?",
-   "chip": "1 minuto de leitura · auxílio-doença comum ou acidentário",
+   "photo": "fotos/jackson-mesa-notebook-sorrindo.jpg",
+   "pos": "50% 6%",
+   "sticker": "VIGILANTE, VEJA ISTO",
+   "kicker": "ADICIONAL DE PERICULOSIDADE",
+   "title": "Sou ==vigilante==. Tenho direito a periculosidade?",
+   "chip": "1 minuto de leitura · segurança e Lei 12.740",
    "next": "A resposta está no próximo slide"
   },
   {
    "type": "big",
    "bg": "gold",
-   "icon": "refresh-cw",
+   "icon": "shield",
    "kicker": "RESPOSTA CURTA",
-   "big": "SIM,",
-   "big_label": "dá para pedir.",
+   "big": "PODE",
+   "big_label": "ter, sim.",
    "paragraphs": [
-    "O pedido é a **transformação** do benefício comum em acidentário, no próprio INSS.",
-    "Pela regra do INSS, o prazo é de até **10 anos**."
+    "A CLT considera **perigosa** a atividade de **segurança pessoal ou patrimonial** exposta a **roubos ou outras formas de violência física**.",
+    "O adicional é de **30% sobre o salário base**."
    ],
-   "src": "Portaria DIRBEN/INSS 991/2022, art. 410",
-   "next": "Por que esse número vale tanto?"
+   "src": "CLT, art. 193, II e §1º; Lei 12.740/2012",
+   "next": "Quem entra na regra"
   },
   {
    "type": "cards",
-   "title": "O que ==muda== entre os dois?",
+   "title": "Quem ==entra==?",
    "cards": [
     {
-     "code": "B31",
-     "tag": "auxílio-doença comum",
-     "ok": false,
+     "code": "PODE ENTRAR",
+     "tag": "segurança pessoal ou patrimonial",
+     "ok": true,
      "items": [
       {
-       "y": 0,
-       "text": "Sem FGTS durante o afastamento"
+       "y": true,
+       "text": "Vigilante de empresa"
       },
       {
-       "y": 0,
-       "text": "Sozinho, não dá 12 meses de emprego"
+       "y": true,
+       "text": "Segurança patrimonial"
       },
       {
-       "y": 0,
-       "text": "Trata como doença sem ligação com o trabalho"
+       "y": true,
+       "text": "Exposto a roubo ou violência"
       }
      ]
     },
     {
-     "code": "B91",
-     "tag": "auxílio-doença acidentário",
-     "ok": true,
+     "code": "PRECISA DE ANÁLISE",
+     "tag": "o caso é examinado",
+     "ok": false,
      "items": [
       {
-       "y": 1,
-       "text": "FGTS depositado no afastamento"
+       "y": false,
+       "text": "Sem risco de violência"
       },
       {
-       "y": 1,
-       "text": "12 meses de garantia ao voltar"
+       "y": false,
+       "text": "Só portaria ou recepção"
       },
       {
-       "y": 1,
-       "text": "Reforça a ligação com o trabalho"
+       "y": true,
+       "text": "O que vale é a tarefa real"
       }
      ]
     }
    ],
-   "tip": "O número está na carta e no Meu INSS.",
-   "next": "Por que o INSS erra o código?"
+   "tip": "Conta a tarefa real, não o cargo.",
+   "next": "Como saber se tenho direito"
   },
   {
    "type": "list",
    "bg": "light",
-   "icon": "circle-alert",
-   "kicker": "POR QUE ACONTECE",
-   "title": "Como vira ==B31== por engano?",
-   "intro": "Os motivos mais comuns:",
+   "icon": "clipboard-check",
+   "kicker": "NA PRÁTICA",
+   "title": "O que ==confere==",
+   "intro": "Veja no seu caso:",
    "items": [
     {
-     "icon": "file-x",
-     "b": "Não tinha CAT",
-     "span": "a empresa não comunicou o acidente ou a doença."
+     "icon": "file-text",
+     "b": "Holerite",
+     "span": "aparece adicional de periculosidade de 30%?"
     },
     {
-     "icon": "message-circle-off",
-     "b": "Ninguém contou na perícia",
-     "span": "o perito não soube como era o serviço."
+     "icon": "shield",
+     "b": "Rotina real",
+     "span": "você faz segurança pessoal ou patrimonial?"
     },
     {
-     "icon": "files",
-     "b": "Faltou laudo",
-     "span": "nenhum papel ligava a doença ao trabalho."
+     "icon": "triangle-alert",
+     "b": "Risco de violência",
+     "span": "há exposição a roubo ou violência física?"
     }
    ],
-   "src": "Lei 8.213/91, arts. 21-A e 22",
-   "next": "Como pedir a mudança"
+   "src": "CLT, art. 193",
+   "next": "Atenção ao desconto"
   },
   {
    "type": "options",
-   "icon": "smartphone",
-   "kicker": "PASSO A PASSO",
-   "title": "Como ==pedir== a mudança:",
+   "icon": "scale",
+   "kicker": "ATENÇÃO",
+   "title": "O que a lei ==prevê==:",
    "options": [
     {
-     "icon": "smartphone",
-     "b": "Pelo Meu INSS ou no 135",
-     "span": "Peça a revisão e escreva que quer mudar de B31 para B91."
+     "icon": "banknote",
+     "b": "Compensação",
+     "span": "Valor da mesma natureza dado por acordo coletivo pode ser descontado (art. 193, §3º)."
     },
     {
-     "icon": "paperclip",
-     "b": "Junte as provas",
-     "span": "CAT, laudo que cite o trabalho e descrição do que você fazia."
+     "icon": "gavel",
+     "b": "Não acumula",
+     "span": "Periculosidade e insalubridade: o empregado escolhe uma (art. 193, §2º)."
     }
    ],
-   "warn": "Se a decisão acabou de sair, o recurso tem prazo de 30 dias.",
-   "next": "O que você precisa juntar"
+   "warn": "A perícia pode ser pedida na Justiça do Trabalho.",
+   "next": "O que você precisa guardar"
   },
   {
    "type": "checklist",
@@ -127,27 +127,27 @@
    "icon": "clipboard-check",
    "sticker": "SALVE ESTA LISTA",
    "kicker": "O QUE GUARDAR",
-   "title": "Provas para trocar o ==B31 pelo B91==",
+   "title": "Provas de quem trabalha em ==segurança==",
    "items": [
     {
      "icon": "file-text",
-     "t": "CAT",
-     "small": "você também pode registrar, se a empresa não fez"
+     "t": "Holerites",
+     "small": "com ou sem o adicional de 30%"
     },
     {
-     "icon": "stethoscope",
-     "t": "Laudo do médico",
-     "small": "dizendo que o trabalho causou ou piorou"
+     "icon": "calendar-check",
+     "t": "Escalas e postos",
+     "small": "onde e como você trabalhava"
     },
     {
-     "icon": "briefcase",
-     "t": "Descrição do serviço",
-     "small": "peso, repetição, produto, barulho, horário"
+     "icon": "triangle-alert",
+     "t": "Registros de ocorrência",
+     "small": "roubos, ameaças ou agressões"
     },
     {
-     "icon": "file-check",
-     "t": "Carta de concessão",
-     "small": "com o número e o tipo do benefício"
+     "icon": "users",
+     "t": "Colegas de posto",
+     "small": "quem viu a rotina de risco"
     }
    ],
    "next": "E o prazo? Não deixe passar"
@@ -159,20 +159,20 @@
    "title": "O que a lei ==diz==",
    "items": [
     {
-     "icon": "gavel",
-     "label": "LIGAÇÃO PRESUMIDA",
-     "text": "O INSS deve reconhecer quando a doença é comum na atividade da empresa (Lei 8.213/91, art. 21-A)."
+     "icon": "shield",
+     "label": "CLT, ART. 193, II",
+     "text": "São perigosas as atividades de segurança pessoal ou patrimonial com exposição a roubos ou outras violências físicas (Lei 12.740/2012)."
     },
     {
-     "icon": "piggy-bank",
-     "label": "FGTS",
-     "text": "O depósito é obrigatório no afastamento por acidente do trabalho (Lei 8.036/90, art. 15, § 5º)."
+     "icon": "percent",
+     "label": "ADICIONAL",
+     "text": "O adicional é de 30% sobre o salário, sem acréscimos de gratificações, prêmios ou participação nos lucros (art. 193, §1º)."
     },
     {
      "icon": "hourglass",
      "label": "PRAZO",
-     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
-     "key": true
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
     }
    ],
    "next": "O resumo para salvar"
@@ -182,19 +182,19 @@
    "bg": "gold",
    "title": "Resumo em ==10 segundos==",
    "items": [
-    "B31 é comum. **B91 é do trabalho**.",
-    "Com o B91 pode ter **FGTS e 12 meses de emprego**.",
-    "Dá para pedir a mudança **no INSS**, em até 10 anos.",
-    "Contra a empresa, o **prazo é outro** (5 anos / 2 anos, com exceções): consulte logo."
+    "Segurança pessoal ou patrimonial **exposta a violência** pode dar **periculosidade**.",
+    "O adicional é de **30%** sobre o salário base.",
+    "Conta a **tarefa real**, não só o nome do cargo.",
+    "Existe **prazo** (regra geral 5 e 2 anos). Consulte logo."
    ],
    "save": "Salve para consultar depois",
-   "share": "Envie para quem está no INSS",
+   "share": "Envie para vigilante e segurança",
    "next": "Fale comigo no WhatsApp"
   },
   {
    "type": "cta",
    "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
-   "title": "Seu benefício está com o ==código errado==?",
+   "title": "É ==vigilante==?",
    "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
    "follow": "Siga para saber seus direitos"
   }

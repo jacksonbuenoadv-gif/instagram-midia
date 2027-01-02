@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "gestante-insalubre",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 0%",
+   "sticker": "GRÁVIDA, VEJA ISTO",
+   "kicker": "GESTANTE NO TRABALHO",
+   "title": "Estou ==grávida== e trabalho em local insalubre. A empresa deve me afastar?",
+   "chip": "1 minuto de leitura · CLT 394-A e decisão do STF",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "baby",
+   "kicker": "RESPOSTA CURTA",
+   "big": "DEVE,",
+   "big_label": "em regra.",
+   "paragraphs": [
+    "A gestante deve ser **afastada de atividades insalubres**, e a empresa **não pode exigir atestado** para isso.",
+    "O STF **invalidou** a regra da reforma que permitia o trabalho em grau médio ou mínimo."
+   ],
+   "src": "CLT, art. 394-A; STF, ADI 5.938 (2019)",
+   "next": "O que mudou"
+  },
+  {
+   "type": "cards",
+   "title": "Grávida e lactante: ==regra==",
+   "cards": [
+    {
+     "code": "DEVE AFASTAR",
+     "tag": "de atividade insalubre",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Gestante em qualquer grau"
+      },
+      {
+       "y": true,
+       "text": "Lactante também"
+      },
+      {
+       "y": true,
+       "text": "Sem exigir atestado de confiança"
+      }
+     ]
+    },
+    {
+     "code": "NÃO PODE",
+     "tag": "é irregular",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Manter no local e calar"
+      },
+      {
+       "y": false,
+       "text": "Punir por pedir o afastamento"
+      },
+      {
+       "y": false,
+       "text": "Exigir atestado para afastar"
+      }
+     ]
+    }
+   ],
+   "tip": "Sem prejuízo da remuneração, com o adicional (art. 394-A).",
+   "next": "O que fazer agora"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "kicker": "PASSO A PASSO",
+   "title": "O que ==fazer== agora",
+   "intro": "Se você está grávida ou amamentando:",
+   "items": [
+    {
+     "icon": "mail",
+     "b": "Avise a empresa por escrito",
+     "span": "informe a gravidez ou a amamentação e peça o afastamento."
+    },
+    {
+     "icon": "file-text",
+     "b": "Guarde o comprovante",
+     "span": "protocolo, e-mail ou mensagem com data."
+    },
+    {
+     "icon": "file-search",
+     "b": "Peça o laudo do local",
+     "span": "ele mostra o agente e o grau de insalubridade."
+    }
+   ],
+   "src": "CLT, art. 394-A",
+   "next": "E a estabilidade"
+  },
+  {
+   "type": "options",
+   "icon": "shield-check",
+   "kicker": "ESTABILIDADE",
+   "title": "A gestante tem ==proteção==:",
+   "options": [
+    {
+     "icon": "shield-check",
+     "b": "Estabilidade",
+     "span": "Proteção contra dispensa sem justa causa, da confirmação da gravidez até 5 meses após o parto."
+    },
+    {
+     "icon": "baby",
+     "b": "Licença-maternidade",
+     "span": "A gestante tem direito à licença de 120 dias, sem prejuízo do emprego e do salário."
+    }
+   ],
+   "warn": "Demitida grávida? Procure orientação logo.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas da ==gestante== em local insalubre",
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "t": "Exame de gravidez e pré-natal",
+     "small": "mostram a data e a gestação"
+    },
+    {
+     "icon": "mail",
+     "t": "Aviso à empresa",
+     "small": "protocolo, e-mail ou mensagem"
+    },
+    {
+     "icon": "hard-hat",
+     "t": "Fichas de EPI e laudo do local",
+     "small": "agente de risco e grau"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas do setor",
+     "small": "quem viu a rotina no local"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "STF, ADI 5.938",
+     "text": "Em 2019, o STF invalidou a exigência de atestado e a permissão de trabalho insalubre em grau médio ou mínimo (CLT, art. 394-A, II e III)."
+    },
+    {
+     "icon": "baby",
+     "label": "CLT, ART. 394-A",
+     "text": "A gestante e a lactante devem ser afastadas de atividades insalubres."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Gestante e lactante devem ser **afastadas de atividade insalubre**.",
+    "O STF **invalidou** a exigência de atestado e o trabalho em grau médio ou mínimo.",
+    "**Avise por escrito** e guarde o comprovante.",
+    "Existe **prazo** (regra geral 5 e 2 anos). Consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para grávida ou lactante",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Grávida em local ==insalubre==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

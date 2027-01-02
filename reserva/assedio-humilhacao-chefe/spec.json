@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "assedio-humilhacao-chefe",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-bracos-cruzados.jpg",
+   "pos": "50% 0%",
+   "sticker": "HUMILHADO NO TRABALHO?",
+   "kicker": "ASSÉDIO MORAL",
+   "title": "O chefe me ==humilha== na frente de todos. É assédio moral?",
+   "chip": "1 minuto de leitura · assédio moral e seus direitos",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "message-square-warning",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ser, sim.",
+   "paragraphs": [
+    "Humilhação **repetida**, xingamento e exposição **ofendem a honra** e podem ser **assédio moral**.",
+    "A lei prevê **indenização por dano moral** e até a **saída por culpa da empresa**."
+   ],
+   "src": "CLT, arts. 223-B e 483, e; Código Civil, arts. 186 e 927",
+   "next": "O que conta como assédio"
+  },
+  {
+   "type": "cards",
+   "title": "Chefe ou ==assédio==?",
+   "cards": [
+    {
+     "code": "EM GERAL NÃO É",
+     "tag": "exigência normal do serviço",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Cobrança educada"
+      },
+      {
+       "y": true,
+       "text": "Correção com respeito"
+      },
+      {
+       "y": true,
+       "text": "Ordem dentro do contrato"
+      }
+     ]
+    },
+    {
+     "code": "PODE SER ASSÉDIO",
+     "tag": "repetido e humilhante",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Xingar na frente de outros"
+      },
+      {
+       "y": false,
+       "text": "Ameaçar demitir sempre"
+      },
+      {
+       "y": false,
+       "text": "Isolar e esvaziar a função"
+      }
+     ]
+    }
+   ],
+   "tip": "Pesa a repetição e a ofensa.",
+   "next": "O que a lei permite"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "shield-check",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que pode ==entrar==",
+   "intro": "Conforme o caso, você pode pedir:",
+   "items": [
+    {
+     "icon": "banknote",
+     "b": "Indenização por dano moral",
+     "span": "por ofensa à esfera moral (CLT, art. 223-B)."
+    },
+    {
+     "icon": "door-open",
+     "b": "Rescisão indireta",
+     "span": "saída por culpa da empresa (CLT, art. 483)."
+    },
+    {
+     "icon": "heart-pulse",
+     "b": "Reconhecimento da doença",
+     "span": "se o assédio adoeceu você, conforme o caso."
+    }
+   ],
+   "src": "CLT, arts. 223-B e 483",
+   "next": "O que fazer agora"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "O QUE FAZER",
+   "title": "Se está sofrendo, ==faça==:",
+   "options": [
+    {
+     "icon": "notebook-pen",
+     "b": "Registre tudo",
+     "span": "Anote data, hora, local, o que foi dito e quem viu."
+    },
+    {
+     "icon": "mail",
+     "b": "Guarde mensagens",
+     "span": "Áudios, e-mails e prints são provas importantes."
+    }
+   ],
+   "warn": "Guarde as provas com cuidado e procure orientação cedo.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem sofre ==assédio moral==",
+   "items": [
+    {
+     "icon": "message-square",
+     "t": "Mensagens, áudios e e-mails",
+     "small": "ofensas, ameaças e cobranças abusivas"
+    },
+    {
+     "icon": "notebook-pen",
+     "t": "Diário de ocorrências",
+     "small": "data, hora, local e testemunhas"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atestados e laudos",
+     "small": "se o assédio afetou sua saúde"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "colegas que viram ou sofreram o mesmo"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "scale",
+     "label": "CLT, ART. 223-B",
+     "text": "Causa dano extrapatrimonial a ação ou omissão que ofenda a esfera moral ou existencial da pessoa."
+    },
+    {
+     "icon": "door-open",
+     "label": "CLT, ART. 483",
+     "text": "O empregado pode considerar rescindido o contrato e pedir indenização em caso de rigor excessivo ou ato lesivo da honra (alíneas b e e)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Humilhação **repetida** pode ser **assédio moral**.",
+    "Pode caber **indenização por dano moral** e **rescisão indireta**.",
+    "**Registre** datas e guarde mensagens e testemunhas.",
+    "Existe **prazo** (regra geral 5 e 2 anos). Consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem sofre com o chefe",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Sofre ==assédio moral==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "mineracao-direito-recusa",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-mesa-notebook-serio.jpg",
+   "pos": "50% 0%",
+   "sticker": "MINERAÇÃO, VEJA ISTO",
+   "kicker": "SEGURANÇA NA MINERAÇÃO",
+   "title": "O risco na mina é grave. Posso ==parar== o trabalho?",
+   "chip": "1 minuto de leitura · NR-22 e direitos do mineiro",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "pickaxe",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE,",
+   "big_label": "com risco grave.",
+   "paragraphs": [
+    "A NR-22 prevê como direito do trabalhador **interromper suas tarefas** ao constatar **risco grave e iminente**.",
+    "A empresa também deve **parar a atividade** que exponha a esse risco."
+   ],
+   "src": "NR-22, itens 22.5.1 e 22.3.1, c",
+   "next": "O que é risco grave e iminente"
+  },
+  {
+   "type": "cards",
+   "title": "Mina: o que ==fazer==?",
+   "cards": [
+    {
+     "code": "PODE FAZER",
+     "tag": "pela NR-22",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Interromper a tarefa no risco grave"
+      },
+      {
+       "y": true,
+       "text": "Avisar o superior na hora"
+      },
+      {
+       "y": true,
+       "text": "Registrar o que viu"
+      }
+     ]
+    },
+    {
+     "code": "A EMPRESA DEVE",
+     "tag": "pela NR-22",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Parar a atividade de risco"
+      },
+      {
+       "y": true,
+       "text": "Capacitar quem usa ferramentas"
+      },
+      {
+       "y": true,
+       "text": "Dar ferramentas manuais sem custo"
+      }
+     ]
+    }
+   ],
+   "tip": "Aviso na hora e registro ajudam a comprovar o risco.",
+   "next": "Como registrar"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "notebook-pen",
+   "kicker": "COMO REGISTRAR",
+   "title": "O que ==anotar==",
+   "intro": "No mesmo dia, guarde:",
+   "items": [
+    {
+     "icon": "clock",
+     "b": "Data, hora e local",
+     "span": "frente de lavra, galeria, talude ou oficina."
+    },
+    {
+     "icon": "triangle-alert",
+     "b": "O risco visto",
+     "span": "o que estava errado e por que era grave."
+    },
+    {
+     "icon": "users",
+     "b": "Quem avisou e quem viu",
+     "span": "nomes do superior e dos colegas."
+    }
+   ],
+   "src": "NR-22, item 22.5.2",
+   "next": "Se acontecer acidente"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "SE HOUVE ACIDENTE",
+   "title": "Se você se machucou, ==faça==:",
+   "options": [
+    {
+     "icon": "stethoscope",
+     "b": "Procure atendimento",
+     "span": "Guarde atestado, exames e receitas do tratamento."
+    },
+    {
+     "icon": "file-text",
+     "b": "Exija a CAT",
+     "span": "A empresa deve comunicar o acidente (Lei 8.213/91, art. 22)."
+    }
+   ],
+   "warn": "Doença de mineiro, como perda de audição, também pode ser do trabalho.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem trabalha na ==mineração==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Ordens de serviço e treinamentos",
+     "small": "riscos informados e capacitação"
+    },
+    {
+     "icon": "hard-hat",
+     "t": "Fichas de EPI",
+     "small": "o que recebeu e quando"
+    },
+    {
+     "icon": "camera",
+     "t": "Fotos e mensagens",
+     "small": "condição do local e avisos enviados"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas da frente",
+     "small": "quem viu o risco ou o acidente"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a norma ==diz==",
+   "items": [
+    {
+     "icon": "hand",
+     "label": "NR-22, ITEM 22.5.1",
+     "text": "É direito do trabalhador interromper suas tarefas ao constatar evidências de riscos graves e iminentes."
+    },
+    {
+     "icon": "hard-hat",
+     "label": "NR-22, ITEM 22.3.1, C",
+     "text": "A organização deve interromper toda atividade que exponha os trabalhadores a grave e iminente risco."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Existe **prazo** para entrar na Justiça. Se passar, você pode perder o direito. Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Risco **grave e iminente**: o mineiro pode **interromper a tarefa** (NR-22).",
+    "A empresa deve **parar a atividade** que exponha ao risco.",
+    "**Avise na hora** e **registre** data, local e testemunhas.",
+    "Existe **prazo**. Se passar, você pode perder o direito: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha na mineração",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Trabalha na ==mineração==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

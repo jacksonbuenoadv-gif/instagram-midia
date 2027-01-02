@@ -59,3 +59,9 @@ Story das 12h20: `python3 ferramentas/trilha.py posts/<hoje>` gera story.mp4 a p
 - Quando o titular pedir produção (ou tiver saldo de tokens a vencer), adiantar o máximo possível de dias seguintes, sem repetir tema recente.
 - Antes de guardar, conferir TODA citação legal (lei, súmula, tema, norma) em busca atual, preferindo fonte oficial. O que não for confirmado, sai do texto ou é avisado ao titular.
 - Registrar cada lote em dados/fila_pautas.md.
+
+## REGRA DO TITULAR (02/01/2027): INSS NÃO É TEMA, SEMPRE
+- O INSS (benefício, perícia, alta, B31/B91, limbo previdenciário, auxílio-acidente, aposentadoria por invalidez, benefício negado, recurso, cálculo de benefício) **não pode ser o tema** de post, carrossel, Reels, story, blog, Destaque ou legenda. Se a pauta for de INSS, **troque por outro tema** de acidente, doença ou direitos do trabalhador antes de produzir.
+- Vale para título, capa, selo, kicker, resposta curta e hashtags. Não usar "INSS" como gancho nem como palavra de SEO nas peças novas.
+- Menção pontual só quando indispensável à exatidão jurídica de outro tema (por exemplo, a CAT é comunicada à Previdência), sempre em segundo plano e nunca como assunto.
+- Vale também para as pautas de sugestões, fila e reserva: pauta de INSS sai da lista e é substituída.

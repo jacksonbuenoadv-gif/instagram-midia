@@ -58,7 +58,7 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
 | depois | Programação normal (inclua caminhoneiros de vez em quando, cerca de 1 vez a cada 7 a 10 dias) | |
 
 ## Foco definido pelo titular em 13/11/2026 (vale para todos os posts)
-- Foco principal: ACIDENTE DE TRABALHO e DOENÇA OCUPACIONAL (incluindo os temas de INSS, CAT, estabilidade e indenização ligados a eles). Alterne entre os dois.
+- Foco principal: ACIDENTE DE TRABALHO e DOENÇA OCUPACIONAL (incluindo CAT, estabilidade e indenização ligados a eles; INSS NÃO é tema, regra do titular de 02/01/2027). Alterne entre os dois.
 - Outras verbas trabalhistas (insalubridade, horas extras, FGTS etc.): no máximo 1 vez a cada 10 dias, e de preferência ligadas à saúde e segurança.
 - Caminhoneiros continuam, mas sempre pelo ângulo de acidente ou doença.
 - DOENÇA OCUPACIONAL: fale do jeito que as pessoas perguntam nas redes e no Google, sem dificultar.
@@ -84,24 +84,24 @@ Cada pasta posts/<data> já tem slides, capa em vídeo, story e legenda. A rotin
 |---|---|---|
 | 2027-01-02 | Zumbido no ouvido por causa do barulho do trabalho? | pronto |
 | 2027-01-03 | Me furei com agulha no trabalho. O que fazer? | pronto |
-| 2027-01-04 | O INSS deu alta e a empresa não me deixa voltar | pronto |
+| 2027-01-04 | Posso receber insalubridade e periculosidade juntas? (CLT art. 193 §2º; TST IRR 239-55) — substituiu o tema de INSS | pronto |
 | 2027-01-05 | Fui agredido no trabalho. É acidente de trabalho? | pronto |
 | 2027-01-06 | A empresa parou o FGTS enquanto estou afastado? | pronto |
 | 2027-01-07 | Afastado e a empresa cortou o plano de saúde? | pronto |
 | 2027-01-08 | Fui demitido com doença grave. Isso pode? | pronto |
 | 2027-01-09 | Bati com meu próprio carro a serviço. E agora? | pronto |
-| 2027-01-10 | Voltei do INSS e não consigo fazer a mesma função | pronto |
+| 2027-01-10 | Limpo banheiro no trabalho. Tenho direito a insalubridade? (Súmula 448, II, TST) — substituiu o tema de INSS | pronto |
 | 2027-01-11 | Quebrei um osso no trabalho. Quem paga meu salário? | pronto |
 | 2027-01-12 | Já tinha problema na coluna e o trabalho piorou | pronto |
 | 2027-01-13 | Fiquei com cicatriz do acidente de trabalho | pronto |
-| 2027-01-14 | Aposentadoria por invalidez por doença do trabalho | pronto |
+| 2027-01-14 | Sou menor e me machuquei em serviço perigoso. Tenho direito? (CF art. 7º XXXIII; Decreto 6.481/2008; CLT art. 440) — substituiu o tema de aposentadoria por invalidez (INSS) | pronto |
 | 2027-01-15 | Fui ajudar e me machuquei fora da minha função | pronto |
-| 2027-01-16 | INSS colocou B31 no lugar do B91. Dá para mudar? | pronto |
+| 2027-01-16 | Sou vigilante. Tenho direito a periculosidade? (CLT art. 193, II; Lei 12.740/2012) — substituiu o tema de INSS | pronto |
 | 2027-01-17 | Me acidentei e a empresa quer que eu peça as contas | pronto |
 | 2027-01-18 | Fui demitido doente. A empresa podia fazer isso? | pronto |
 | 2027-01-19 | Sou motoboy e me acidentei na entrega. Tenho direito? | pronto |
 
-Reserva (pasta reserva/, prontos, só usar 2 meses depois do tema parecido): limbo-previdenciario (a partir de 05/03), fratura-na-perna (a partir de 12/03), hernia-da-idade (a partir de 13/03). Para usar, copie a pasta para posts/<data>.
+Reserva (pasta reserva/, prontos, só usar 2 meses depois do tema parecido): fratura-na-perna (a partir de 12/03), hernia-da-idade (a partir de 13/03). Para usar, copie a pasta para posts/<data>.
 
 Reserva extra (pasta reserva/, carrossel v3 completo: slides, cover.mp4, story.mp4, legenda, alt.json, comentario.txt; produzida em 02/01/2027, sem tema parecido nos posts já feitos, então pode entrar em qualquer data livre copiando a pasta para posts/<data>):
 - `frigorifico-frio`: "Trabalho em frigorífico e dor nas mãos. Tenho direito?" (LER/DORT, CLT art. 253, Súmula 438 TST, NR-36). DOENÇA.
@@ -112,10 +112,12 @@ Reserva extra (pasta reserva/, carrossel v3 completo: slides, cover.mp4, story.m
 Reserva extra, lote 2 (pasta reserva/, mesmo formato; produzida em 02/01/2027; base legal conferida em fonte oficial quando acessível):
 - `estagiario-acidente`: "Sou estagiário e me machuquei. Tenho direito?" (Lei 11.788/2008, arts. 3º §2º, 9º IV, 14; CC arts. 186 e 927). ACIDENTE.
 - `domestica-acidente`: "Me machuquei trabalhando como doméstica. Tenho direito?" (Lei 8.213/91, arts. 18 §1º, 19, 22, 26 II, 118). ACIDENTE.
-- `mei-autonomo-acidente`: "Sou MEI ou autônomo e me acidentei. O INSS paga algo?" (Lei 8.213/91, arts. 18 §1º, 26 II, 59; regras do INSS sobre remarcação e recurso). INSS.
-- `pericia-inss-o-que-levar`: "Perícia do INSS: o que levar e como se preparar?" (orientação do INSS sobre atestado, remarcação e recurso; Lei 8.213/91, art. 26 II). INSS.
 - `agrotoxico-intoxicacao`: "Passei mal com agrotóxico no trabalho. Tenho direito?" (NR-31, item 31.8; Lei 8.213/91, arts. 20, 21, 26, 118). DOENÇA. Trabalhadores rurais.
-- `inss-e-indenizacao`: "Recebo do INSS. Ainda posso pedir indenização da empresa?" (Lei 8.213/91, art. 121; CF art. 7º XXVIII; CC arts. 949 e 950; Súmula 387 STJ; CLT art. 157). DIREITOS. Só usar a partir de 24/01/2027: o post de 25/11/2026 sobre tipos de indenização cai na regra dos 60 dias.
-Fotos de capa: dê preferência a fundo escuro (o kicker dourado some em fundo claro) e não repita a foto dos 3 últimos posts (19/01 usou jackson-bracos-cruzados; `inss-e-indenizacao` usa a mesma, então não coloque perto dessa data).
+Fotos de capa: dê preferência a fundo escuro (o kicker dourado some em fundo claro) e não repita a foto dos 3 últimos posts.
+Reserva extra, lote 3 (02/01/2027, substitutos dos temas de INSS; base legal conferida em fonte oficial quando acessível):
+- `temporario-acidente`: "Sou temporário e me acidentei. Tenho direito?" (Lei 6.019/74, arts. 9º §1º, 12 g e §2º; Lei 8.213/91 art. 22; CC 186 e 927). ACIDENTE.
+- `assedio-humilhacao-chefe`: "O chefe me humilha na frente de todos. É assédio moral?" (CLT arts. 223-B e 483 b, e; CC 186 e 927). SAÚDE MENTAL. Só depois de 24/02/2027 se o tema "meta abusiva" (25/12/2026) ainda estiver próximo, regra dos 60 dias.
+- `mineracao-direito-recusa`: "O risco na mina é grave. Posso parar o trabalho?" (NR-22, itens 22.5.1 e 22.3.1 c). SEGURANÇA, mineração MG.
+- `gestante-insalubre`: "Estou grávida e trabalho em local insalubre. A empresa deve me afastar?" (CLT art. 394-A; STF, ADI 5.938, 29/05/2019). DIREITOS.
 A cover.mp4 e o story.mp4 já estão prontos; se mudar a data, rode `python3 ferramentas/trilha.py posts/<data>` só se quiser uma trilha diferente.
 

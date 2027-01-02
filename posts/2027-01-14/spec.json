@@ -2,167 +2,177 @@
  "oab": "OAB/MG 211.217",
  "story": true,
  "video_cover": true,
- "seed": "2027-01-14",
+ "seed": "menor-18-trabalho-perigoso",
  "slides": [
   {
    "type": "cover",
-   "photo": "fotos/jackson-gravata-recostado.jpg",
+   "photo": "fotos/jackson-mesa-notebook-serio.jpg",
    "pos": "50% 0%",
-   "sticker": "NÃO CONSEGUE MAIS TRABALHAR?",
-   "kicker": "APOSENTADORIA",
-   "title": "==Aposentadoria por invalidez== por doença do trabalho",
-   "chip": "1 minuto de leitura · e o que fazer",
-   "next": "A diferença no cálculo"
+   "sticker": "MENOR DE 18? VEJA ISTO",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Sou ==menor== e me machuquei em serviço perigoso. Tenho direito?",
+   "chip": "1 minuto de leitura · menor de 18 e Lista TIP",
+   "next": "A resposta está no próximo slide"
   },
   {
    "type": "big",
    "bg": "gold",
-   "icon": "scale",
+   "icon": "user-round",
    "kicker": "RESPOSTA CURTA",
-   "big": "100%",
-   "big_label": "da média.",
+   "big": "TEM",
+   "big_label": "direitos, sim.",
    "paragraphs": [
-    "Quando a incapacidade permanente vem de **acidente ou doença do trabalho**, o cálculo é de **100% da média**.",
-    "Sem essa ligação, a regra geral começa em **60%**."
+    "A Constituição **proíbe trabalho perigoso, insalubre ou noturno** a quem tem **menos de 18 anos**.",
+    "Se houve acidente, a empresa pode ter que **responder** pelo que aconteceu."
    ],
-   "src": "EC 103/2019, art. 26, § 2º, III, e § 3º, II",
-   "next": "Confira o código"
+   "src": "CF, art. 7º, XXXIII; Decreto 6.481/2008",
+   "next": "O que é proibido"
   },
   {
    "type": "cards",
-   "title": "Do trabalho ou ==comum==?",
+   "title": "Menor de 18: ==o que pode==?",
    "cards": [
     {
-     "code": "DO TRABALHO",
-     "tag": "acidentária (B92)",
+     "code": "PODE",
+     "tag": "com regras",
      "ok": true,
      "items": [
       {
        "y": true,
-       "text": "100% da média"
+       "text": "Aprendiz a partir de 14"
       },
       {
        "y": true,
-       "text": "Ligada a acidente ou doença do serviço"
+       "text": "Trabalho a partir dos 16"
       },
       {
        "y": true,
-       "text": "Nexo reconhecido"
+       "text": "Tarefa sem risco nem noite"
       }
      ]
     },
     {
-     "code": "COMUM",
-     "tag": "previdenciária (B32)",
+     "code": "PROIBIDO",
+     "tag": "menor de 18",
      "ok": false,
      "items": [
       {
        "y": false,
-       "text": "60% + 2% por ano extra"
+       "text": "Trabalho perigoso ou insalubre"
       },
       {
        "y": false,
-       "text": "Sem ligação com o trabalho"
+       "text": "Trabalho noturno"
       },
       {
        "y": false,
-       "text": "Pode ser revista se o nexo existe"
+       "text": "Atividades da Lista TIP"
       }
      ]
     }
    ],
-   "tip": "Os anos extras contam acima de 20 (homem) ou 15 (mulher).",
-   "next": "Quando ela é devida"
+   "tip": "A Lista TIP traz 93 atividades proibidas (Decreto 6.481).",
+   "next": "Exemplos da lista"
   },
   {
    "type": "list",
    "bg": "light",
-   "title": "Para ter ==direito==",
-   "intro": "A perícia do INSS avalia:",
+   "icon": "triangle-alert",
+   "kicker": "LISTA TIP",
+   "title": "O que a lista ==proíbe==",
+   "intro": "Alguns exemplos para menores de 18:",
    "items": [
     {
-     "icon": "ban",
-     "b": "Incapacidade permanente",
-     "span": "sem possibilidade de trabalhar."
+     "icon": "arrow-up",
+     "b": "Trabalho em altura",
+     "span": "acima de 2 metros, com risco de queda."
     },
     {
-     "icon": "graduation-cap",
-     "b": "Sem reabilitação possível",
-     "span": "nem para outra função."
+     "icon": "settings",
+     "b": "Máquinas em movimento",
+     "span": "prensas, serras, guilhotinas e guindastes."
     },
     {
-     "icon": "calendar",
-     "b": "Reavaliações",
-     "span": "o INSS pode chamar para nova perícia."
+     "icon": "flask-conical",
+     "b": "Agrotóxicos",
+     "span": "aplicação, manuseio e descarte de embalagens."
     }
    ],
-   "src": "Lei 8.213/91, art. 42",
-   "next": "O que fazer se foi calculado errado"
+   "src": "Decreto 6.481/2008 (Lista TIP)",
+   "next": "O que fazer agora"
   },
   {
    "type": "options",
-   "title": "Se veio ==errado==",
+   "icon": "siren",
+   "kicker": "LOGO DEPOIS",
+   "title": "Se o jovem se machucou, ==faça==:",
    "options": [
     {
-     "icon": "file-search",
-     "b": "Conferir",
-     "span": "Ver o código e o cálculo na carta de concessão."
+     "icon": "stethoscope",
+     "b": "Procure atendimento",
+     "span": "Guarde atestado, exames e receitas do tratamento."
     },
     {
-     "icon": "scale",
-     "b": "Revisar",
-     "span": "Pedir o reconhecimento do nexo com o trabalho, no INSS ou na Justiça."
+     "icon": "mail",
+     "b": "Avise por escrito",
+     "span": "A família comunica a empresa, com data e hora."
     }
    ],
-   "warn": "Revisão tem prazo e depende de prova da ligação com o trabalho.",
-   "next": "Provas que valem dinheiro"
+   "warn": "Peça a CAT e guarde cópia. Quem cuida do menor deve acompanhar.",
+   "next": "O que você precisa guardar"
   },
   {
    "type": "checklist",
    "bg": "light",
+   "icon": "clipboard-check",
    "sticker": "SALVE ESTA LISTA",
    "kicker": "O QUE GUARDAR",
-   "title": "Provas que ==pesam==",
+   "title": "Provas do acidente do ==menor==",
    "items": [
     {
-     "icon": "file-text",
-     "t": "Carta de concessão",
-     "small": "com o código do benefício"
+     "icon": "id-card",
+     "t": "Documento e data de nascimento",
+     "small": "mostram a idade na época"
     },
     {
-     "icon": "clipboard-check",
-     "t": "CAT",
-     "small": "liga o caso ao trabalho"
+     "icon": "file-text",
+     "t": "Contrato, carteira ou mensagens",
+     "small": "função, horário e quem mandou"
     },
     {
      "icon": "stethoscope",
-     "t": "Laudos e prontuários",
-     "small": "a história da doença"
+     "t": "Atestados, exames e laudos",
+     "small": "lesão e tratamento"
     },
     {
-     "icon": "briefcase",
-     "t": "PPP e função",
-     "small": "o que você fazia"
+     "icon": "camera",
+     "t": "Fotos e testemunhas",
+     "small": "local, máquina e colegas"
     }
    ],
-   "next": "E o prazo?"
+   "next": "E o prazo? Não deixe passar"
   },
   {
    "type": "facts",
    "icon": "scale",
-   "kicker": "BASE LEGAL",
+   "kicker": "BASE LEGAL E PRAZO",
    "title": "O que a lei ==diz==",
    "items": [
     {
-     "icon": "gavel",
-     "label": "CÁLCULO",
-     "text": "Incapacidade permanente por acidente de trabalho, doença profissional ou do trabalho: 100% da média (EC 103/2019, art. 26, § 3º, II)."
+     "icon": "scale",
+     "label": "CF, ART. 7º, XXXIII",
+     "text": "Proíbe trabalho noturno, perigoso ou insalubre a menores de 18 anos e qualquer trabalho a menores de 16, salvo aprendiz a partir de 14."
     },
     {
-     "icon": "shield-check",
-     "label": "QUANDO CABE",
-     "text": "Devida a quem é considerado incapaz e sem reabilitação possível (Lei 8.213/91, art. 42).",
-     "key": true
+     "icon": "gavel",
+     "label": "DECRETO 6.481/2008",
+     "text": "Proíbe a Lista TIP a menores de 18, com exceções previstas no art. 2º."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Contra menores de 18 anos não corre prescrição (CLT, art. 440). Depois dos 18, o prazo passa a contar: consulte logo."
     }
    ],
    "next": "O resumo para salvar"
@@ -172,18 +182,19 @@
    "bg": "gold",
    "title": "Resumo em ==10 segundos==",
    "items": [
-    "Do trabalho: **100% da média**.",
-    "Comum: começa em **60%**.",
-    "Confira o **código** na carta.",
-    "Se o nexo não foi reconhecido, dá para **discutir**."
+    "Menor de 18 **não pode** fazer trabalho **perigoso, insalubre ou noturno**.",
+    "A **Lista TIP** proíbe altura, máquinas em movimento e agrotóxicos.",
+    "Se houve acidente, guarde **CAT, atestados e mensagens**.",
+    "Existe **prazo**. Depois dos 18, ele passa a contar: consulte logo."
    ],
-   "share": "Envie para um aposentado por invalidez",
+   "save": "Salve para consultar depois",
+   "share": "Envie para pais de adolescentes que trabalham",
    "next": "Fale comigo no WhatsApp"
   },
   {
    "type": "cta",
    "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
-   "title": "Sua aposentadoria veio ==menor==?",
+   "title": "Menor de 18 ==acidentado==?",
    "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
    "follow": "Siga para saber seus direitos"
   }

@@ -73,3 +73,9 @@ Os 7 pontos do texto e a nota de cada tema estão em `dados/regra_pauta.md` (apr
 - TELA FINAL (moderna, mesmos elementos): fundo azul-marinho com degradê, "JB" em quadrado dourado, JACKSON BUENO (branco) + ADVOGADOS (dourado) em Anton grande à esquerda, barrinha dourada, "ACIDENTE DE TRABALHO · BH/MG E TODO O BRASIL", "PRÓXIMO VÍDEO: <dia>, <hora>", botão verde "CHAMA NO WHATSAPP (31) 99979-2020", jacksonbueno.adv.br.
 - CAPA: identidade do escritório (centrada, etiqueta dourada, título grande, caixa dourada). Nunca copiar capas de terceiros.
 - Vale para todo Reels novo (série e tradicional); o motor é `ferramentas/cinema/duca_video.py`. Reels antigos não precisam ser refeitos.
+
+## REGRA DO TITULAR (02/01/2027): INSS NÃO É TEMA, SEMPRE
+- O INSS (benefício, perícia, alta, B31/B91, limbo previdenciário, auxílio-acidente, aposentadoria por invalidez, benefício negado, recurso, cálculo de benefício) **não pode ser o tema** de post, carrossel, Reels, story, blog, Destaque ou legenda. Se a pauta for de INSS, **troque por outro tema** de acidente, doença ou direitos do trabalhador antes de produzir.
+- Vale para título, capa, selo, kicker, resposta curta e hashtags. Não usar "INSS" como gancho nem como palavra de SEO nas peças novas.
+- Menção pontual só quando indispensável à exatidão jurídica de outro tema (por exemplo, a CAT é comunicada à Previdência), sempre em segundo plano e nunca como assunto.
+- Vale também para as pautas de sugestões, fila e reserva: pauta de INSS sai da lista e é substituída.

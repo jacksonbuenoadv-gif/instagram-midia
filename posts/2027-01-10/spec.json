@@ -2,167 +2,177 @@
  "oab": "OAB/MG 211.217",
  "story": true,
  "video_cover": true,
- "seed": "2027-01-10",
+ "seed": "limpeza-banheiro-insalubridade",
  "slides": [
   {
    "type": "cover",
-   "photo": "fotos/jackson-gravata-maos-unidas.jpg",
+   "photo": "fotos/jackson-mesa-notebook-serio.jpg",
    "pos": "50% 0%",
-   "sticker": "VOLTOU E NÃO AGUENTA A MESMA FUNÇÃO?",
-   "kicker": "RETORNO DO INSS",
-   "title": "Voltei do INSS e ==não consigo fazer a mesma função==",
-   "chip": "1 minuto de leitura · e o que fazer",
-   "next": "O que a lei garante"
+   "sticker": "LIMPEZA, VEJA ISTO",
+   "kicker": "ADICIONAL DE INSALUBRIDADE",
+   "title": "Limpo ==banheiro== no trabalho. Tenho direito a insalubridade?",
+   "chip": "1 minuto de leitura · limpeza e Súmula 448 do TST",
+   "next": "A resposta está no próximo slide"
   },
   {
    "type": "big",
    "bg": "gold",
-   "icon": "scale",
+   "icon": "spray-can",
    "kicker": "RESPOSTA CURTA",
-   "big": "VOCÊ",
-   "big_label": "pode mudar de função.",
+   "big": "PODE",
+   "big_label": "ter, sim.",
    "paragraphs": [
-    "Com limitação, o trabalho precisa ser **compatível** com a sua capacidade, e há a **reabilitação profissional** do INSS.",
-    "Forçar a mesma tarefa pode **piorar a lesão**."
+    "Para o TST, limpar **banheiro de uso público ou coletivo de grande circulação** e recolher o lixo dá **insalubridade em grau máximo**.",
+    "Limpeza de casa ou escritório é tratada de outro modo."
    ],
-   "src": "Lei 8.213/91, arts. 89 a 93",
-   "next": "Fique atento"
+   "src": "TST, Súmula 448, item II",
+   "next": "Quando vale a regra"
   },
   {
    "type": "cards",
-   "title": "No retorno, ==pode==?",
+   "title": "Limpeza de banheiro: ==quando==?",
    "cards": [
     {
-     "code": "DEVE",
-     "tag": "respeitar a limitação",
+     "code": "MÁXIMO",
+     "tag": "grau, pelo TST",
      "ok": true,
      "items": [
       {
        "y": true,
-       "text": "Seguir o ASO e o laudo médico"
+       "text": "Banheiro público ou coletivo"
       },
       {
        "y": true,
-       "text": "Adaptar posto ou função"
+       "text": "Grande circulação de pessoas"
       },
       {
        "y": true,
-       "text": "Encaminhar para reavaliação"
+       "text": "Coleta do lixo"
       }
      ]
     },
     {
-     "code": "NÃO DEVE",
-     "tag": "sinais de alerta",
+     "code": "ANÁLISE",
+     "tag": "o caso é examinado",
      "ok": false,
      "items": [
       {
        "y": false,
-       "text": "Ignorar restrição médica"
+       "text": "Casa ou escritório"
       },
       {
        "y": false,
-       "text": "Obrigar a carregar o proibido"
+       "text": "Pouca circulação"
       },
       {
-       "y": false,
-       "text": "Isolar ou humilhar quem voltou"
+       "y": true,
+       "text": "A perícia avalia o caso"
       }
      ]
     }
    ],
-   "tip": "Peça o exame de retorno antes de assumir a tarefa.",
-   "next": "Seus direitos no retorno"
+   "tip": "Grau máximo: 40% do salário mínimo (CLT, art. 192).",
+   "next": "Como provar"
   },
   {
    "type": "list",
    "bg": "light",
-   "title": "Direitos que ==acompanham== o retorno",
-   "intro": "Podem valer juntos:",
+   "icon": "clipboard-check",
+   "kicker": "COMO PROVAR",
+   "title": "O que ==mostra== a insalubridade",
+   "intro": "Conforme o caso, ajudam:",
    "items": [
     {
-     "icon": "shield-check",
-     "b": "Estabilidade de 12 meses",
-     "span": "após auxílio acidentário (art. 118)."
+     "icon": "users",
+     "b": "Quantas pessoas usam",
+     "span": "shopping, hospital, rodoviária, escola grande."
     },
     {
-     "icon": "coins",
-     "b": "Auxílio-acidente",
-     "span": "se a sequela reduzir a capacidade (art. 86)."
+     "icon": "clock",
+     "b": "Rotina de limpeza",
+     "span": "quantas vezes por dia e em quais locais."
     },
     {
-     "icon": "graduation-cap",
-     "b": "Reabilitação profissional",
-     "span": "preparo para outra atividade (art. 89)."
+     "icon": "file-search",
+     "b": "Perícia judicial",
+     "span": "o perito mede o risco e indica o grau."
     }
    ],
-   "src": "Lei 8.213/91",
-   "next": "O que a empresa e o INSS fazem"
+   "src": "TST, Súmula 448, item II",
+   "next": "O que fazer agora"
   },
   {
    "type": "options",
-   "title": "Quem ==faz o quê==",
+   "icon": "spray-can",
+   "kicker": "O QUE FAZER",
+   "title": "Se a empresa ==não paga==:",
    "options": [
     {
-     "icon": "stethoscope",
-     "b": "Empresa",
-     "span": "Fazer o exame de retorno e respeitar as restrições (NR-7)."
+     "icon": "file-text",
+     "b": "Confira o holerite",
+     "span": "Veja se existe adicional de insalubridade e em qual grau."
     },
     {
-     "icon": "graduation-cap",
-     "b": "INSS",
-     "span": "Oferecer reabilitação quando a pessoa não pode voltar à função."
+     "icon": "hard-hat",
+     "b": "Peça EPI",
+     "span": "Luvas, botas e produtos adequados são da empresa."
     }
    ],
-   "warn": "Não abandone o trabalho sem orientação: documente a restrição e a recusa.",
-   "next": "Guarde estas provas"
+   "warn": "O adicional não substitui luvas e demais EPIs.",
+   "next": "O que você precisa guardar"
   },
   {
    "type": "checklist",
    "bg": "light",
+   "icon": "clipboard-check",
    "sticker": "SALVE ESTA LISTA",
    "kicker": "O QUE GUARDAR",
-   "title": "Provas da ==limitação==",
+   "title": "Provas de quem ==faz limpeza==",
    "items": [
     {
      "icon": "file-text",
-     "t": "Laudo com restrições",
-     "small": "o que não pode fazer e por quanto tempo"
-    },
-    {
-     "icon": "clipboard-check",
-     "t": "ASO de retorno",
-     "small": "peça cópia"
-    },
-    {
-     "icon": "message-square",
-     "t": "Pedidos por escrito",
-     "small": "de mudança de função"
+     "t": "Holerites",
+     "small": "com ou sem adicional de insalubridade"
     },
     {
      "icon": "camera",
-     "t": "Rotina do posto",
-     "small": "peso, postura e movimentos"
+     "t": "Fotos dos locais",
+     "small": "banheiros e áreas que você limpa"
+    },
+    {
+     "icon": "hard-hat",
+     "t": "Fichas de EPI",
+     "small": "luvas, botas e produtos entregues"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas da equipe",
+     "small": "quem vê sua rotina todo dia"
     }
    ],
-   "next": "E o prazo?"
+   "next": "E o prazo? Não deixe passar"
   },
   {
    "type": "facts",
    "icon": "scale",
-   "kicker": "BASE LEGAL",
-   "title": "O que a lei ==diz==",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que o TST ==diz==",
    "items": [
     {
      "icon": "gavel",
-     "label": "REABILITAÇÃO",
-     "text": "A habilitação e a reabilitação profissional são devidas aos segurados incapacitados para o trabalho (art. 89)."
+     "label": "SÚMULA 448, II",
+     "text": "Higienizar banheiros de uso público ou coletivo de grande circulação e coletar o lixo dá insalubridade em grau máximo."
     },
     {
-     "icon": "shield-check",
-     "label": "ESTABILIDADE",
-     "text": "Quem recebeu auxílio acidentário tem garantia de **12 meses** após o fim do benefício (art. 118).",
-     "key": true
+     "icon": "scale",
+     "label": "CLT, ART. 192",
+     "text": "O adicional é de 10%, 20% ou 40% do salário mínimo, conforme o grau."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
     }
    ],
    "next": "O resumo para salvar"
@@ -172,18 +182,19 @@
    "bg": "gold",
    "title": "Resumo em ==10 segundos==",
    "items": [
-    "Limitação pede **função compatível**.",
-    "Faça o **exame de retorno** e leve laudos.",
-    "Pode haver **estabilidade** e **auxílio-acidente**.",
-    "Registre tudo **por escrito**."
+    "Banheiro **público ou coletivo de grande circulação**: insalubridade em **grau máximo**.",
+    "Casa ou escritório: **outro enquadramento**, com análise do caso.",
+    "A **perícia** mede o risco. Guarde holerites e fichas de EPI.",
+    "Existe **prazo** (regra geral 5 e 2 anos). Consulte logo."
    ],
-   "share": "Envie para quem voltou com sequela",
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha com limpeza",
    "next": "Fale comigo no WhatsApp"
   },
   {
    "type": "cta",
    "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
-   "title": "Voltou e ==não aguenta==?",
+   "title": "Trabalha com ==limpeza==?",
    "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
    "follow": "Siga para saber seus direitos"
   }

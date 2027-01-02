@@ -39,3 +39,9 @@ Notas iniciais estimadas em 25/12/2026. Especial aprovado pelo titular: "5 coisa
 ## Prioridade do titular (ordem de 02/01/2027)
 - **Vídeo gravado pelo titular tem prioridade:** se houver um na programação, ele entra primeiro, antes de qualquer vídeo nativo, real ou história. Ver `gravados/README.md`.
 - **Repetir tema é permitido** depois de mais de 2 meses (60 dias), mesmo que já tenha sido feito; o que já foi feito volta à programação futura com nova abordagem. Vale para vídeos, Reels e posts. A regra dos 90 dias dos clipes continua.
+
+## REGRA DO TITULAR (02/01/2027): INSS NÃO É TEMA, SEMPRE
+- O INSS (benefício, perícia, alta, B31/B91, limbo previdenciário, auxílio-acidente, aposentadoria por invalidez, benefício negado, recurso, cálculo de benefício) **não pode ser o tema** de post, carrossel, Reels, story, blog, Destaque ou legenda. Se a pauta for de INSS, **troque por outro tema** de acidente, doença ou direitos do trabalhador antes de produzir.
+- Vale para título, capa, selo, kicker, resposta curta e hashtags. Não usar "INSS" como gancho nem como palavra de SEO nas peças novas.
+- Menção pontual só quando indispensável à exatidão jurídica de outro tema (por exemplo, a CAT é comunicada à Previdência), sempre em segundo plano e nunca como assunto.
+- Vale também para as pautas de sugestões, fila e reserva: pauta de INSS sai da lista e é substituída.

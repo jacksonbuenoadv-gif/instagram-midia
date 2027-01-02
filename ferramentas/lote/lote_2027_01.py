@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Lote de carrosséis v3 produzidos com antecedência (02 a 15/01/2027). Gera spec.json, legenda.txt e alt.json em posts/<data>/.
+"""(02/01/2027: as datas 04, 10, 14 e 16/01 foram trocadas por temas sem INSS e NÃO devem ser regeradas por este script; regra do titular.)
+Lote de carrosséis v3 produzidos com antecedência (02 a 15/01/2027). Gera spec.json, legenda.txt e alt.json em posts/<data>/.
 Uso: python3 ferramentas/lote/lote_2027_01.py  (depois rode gerar_v3.py em cada pasta)"""
 import json, pathlib
 
@@ -55,25 +56,6 @@ post(data="2027-01-03", tipo="A", selo="SAÚDE E LIMPEZA, ATENÇÃO", kicker="AC
  res=["Furo com agulha no serviço é **acidente de trabalho**.", "Vá ao atendimento **na mesma hora**.", "Exija a **CAT**: você também pode registrar.", "Guarde **exames e ficha**. Existe **prazo**."],
  envie="um colega da saúde ou da limpeza", cta="Se furou ==no serviço==?",
  tags=["#enfermagem", "#acidentebiologico", "#CAT"])
-
-post(data="2027-01-04", tipo="D", selo="SEM SALÁRIO E SEM BENEFÍCIO?", kicker="ALTA DO INSS",
- titulo="O INSS deu ==alta== e a empresa não me deixa voltar", quem="Quem está sem salário e sem benefício precisa saber disso.",
- dor="INSS deu alta, médico da empresa não libera e o salário sumiu",
- big="ISSO", label="é o limbo.",
- ps=["Se você se apresenta e a empresa **impede o retorno**, ela não pode simplesmente deixar você **sem renda**.", "O TST entende que isso é **ilícito** e gera **dano moral presumido**."],
- src="TST, Tema 88 (tese vinculante)", n=["O que o TST decidiu", "O que fazer hoje mesmo", "Os erros que custam caro", "A saída da empresa", "Prove que você quis voltar", "E o prazo?"],
- c_title="Como ==agir== no limbo?", c1=("FAÇA", "para se proteger", ["Apresentar-se à empresa", "Pedir a recusa por escrito", "Guardar o resultado do INSS"]),
- c2=("EVITE", "o que te prejudica", ["Sumir esperando a empresa ligar", "Aceitar recusa só de boca", "Assinar documento sem ler"]), tip="Sem prova de que você tentou voltar, o pedido enfraquece.",
- l_title="Sinais de que você está no ==limbo==", l_intro="Veja se é o seu caso:",
- l=[("ban", "INSS encerrou o benefício", "e você recebeu alta."), ("stethoscope", "Médico da empresa diz inapto", "e não deixa você trabalhar."), ("wallet", "Sem salário nem benefício", "o contrato fica parado e a conta chega.")],
- l_src="Caso típico tratado no Tema 88 do TST",
- o_title="Caminhos da ==empresa==", o=[("user-check", "Receber de volta", "Aceitar o retorno, se preciso em função compatível com a sua limitação."), ("wallet", "Pagar", "Se impede o retorno, assumir a remuneração enquanto a situação não se resolve.")],
- o_warn="A empresa pode contestar a alta do INSS, mas não pode deixar você sem renda.",
- k_title="Prove que você ==quis voltar==", k=[("file-text", "Carta de alta do INSS", "com a data do fim do benefício"), ("send", "Pedido de retorno por escrito", "e-mail, mensagem ou carta protocolada"), ("stethoscope", "ASO e laudos", "o do médico da empresa e o seu"), ("wallet", "Holerites e extratos", "mostram que o salário parou")],
- lei=("TESE DO TST", "Impedir o retorno após a alta e inviabilizar a remuneração é ato ilícito, com dano moral presumido (Tema 88)."), lei2=("PRAZO", PRAZO),
- res=["Alta do INSS + empresa recusa = **limbo**.", "**Apresente-se** e peça a recusa por escrito.", "A empresa não pode deixar você **sem renda**.", "Guarde **alta, mensagens e holerites**."],
- envie="quem está parado sem receber", cta="Preso no ==limbo== do INSS?",
- tags=["#INSS", "#limboprevidenciario", "#altadoinss"])
 
 post(data="2027-01-05", tipo="A", selo="APANHOU OU FOI AGREDIDO NO SERVIÇO?", kicker="ACIDENTE DE TRABALHO",
  titulo="Fui ==agredido== no trabalho. É acidente de trabalho?", quem="Comércio, transporte, saúde e segurança precisam saber disso.",
@@ -170,25 +152,6 @@ post(data="2027-01-09", tipo="A", selo="USA SEU CARRO OU MOTO NO SERVIÇO?", kic
  envie="quem trabalha na rua", cta="Bateu ==a serviço==?",
  tags=["#acidentedetransito", "#motoboy", "#CAT"])
 
-post(data="2027-01-10", tipo="D", selo="VOLTOU E NÃO AGUENTA A MESMA FUNÇÃO?", kicker="RETORNO DO INSS",
- titulo="Voltei do INSS e ==não consigo fazer a mesma função==", quem="Quem ficou com limitação depois do acidente ou doença precisa saber.",
- dor="Voltou ao trabalho com limitação e mandaram fazer a mesma coisa",
- big="VOCÊ", label="pode mudar de função.",
- ps=["Com limitação, o trabalho precisa ser **compatível** com a sua capacidade, e há a **reabilitação profissional** do INSS.", "Forçar a mesma tarefa pode **piorar a lesão**."],
- src="Lei 8.213/91, arts. 89 a 93", n=["O que a lei garante", "Fique atento", "Seus direitos no retorno", "O que a empresa e o INSS fazem", "Guarde estas provas", "E o prazo?"],
- c_title="No retorno, ==pode==?", c1=("DEVE", "respeitar a limitação", ["Seguir o ASO e o laudo médico", "Adaptar posto ou função", "Encaminhar para reavaliação"]),
- c2=("NÃO DEVE", "sinais de alerta", ["Ignorar restrição médica", "Obrigar a carregar o proibido", "Isolar ou humilhar quem voltou"]), tip="Peça o exame de retorno antes de assumir a tarefa.",
- l_title="Direitos que ==acompanham== o retorno", l_intro="Podem valer juntos:",
- l=[("shield-check", "Estabilidade de 12 meses", "após auxílio acidentário (art. 118)."), ("coins", "Auxílio-acidente", "se a sequela reduzir a capacidade (art. 86)."), ("graduation-cap", "Reabilitação profissional", "preparo para outra atividade (art. 89).")],
- l_src="Lei 8.213/91",
- o_title="Quem ==faz o quê==", o=[("stethoscope", "Empresa", "Fazer o exame de retorno e respeitar as restrições (NR-7)."), ("graduation-cap", "INSS", "Oferecer reabilitação quando a pessoa não pode voltar à função.")],
- o_warn="Não abandone o trabalho sem orientação: documente a restrição e a recusa.",
- k_title="Provas da ==limitação==", k=[("file-text", "Laudo com restrições", "o que não pode fazer e por quanto tempo"), ("clipboard-check", "ASO de retorno", "peça cópia"), ("message-square", "Pedidos por escrito", "de mudança de função"), ("camera", "Rotina do posto", "peso, postura e movimentos")],
- lei=("REABILITAÇÃO", "A habilitação e a reabilitação profissional são devidas aos segurados incapacitados para o trabalho (art. 89)."), lei2=("ESTABILIDADE", "Quem recebeu auxílio acidentário tem garantia de **12 meses** após o fim do benefício (art. 118)."),
- res=["Limitação pede **função compatível**.", "Faça o **exame de retorno** e leve laudos.", "Pode haver **estabilidade** e **auxílio-acidente**.", "Registre tudo **por escrito**."],
- envie="quem voltou com sequela", cta="Voltou e ==não aguenta==?",
- tags=["#reabilitacao", "#auxilioacidente", "#retornoaotrabalho"])
-
 post(data="2027-01-11", tipo="A", selo="QUEBROU UM OSSO NO SERVIÇO?", kicker="ACIDENTE DE TRABALHO",
  titulo="==Quebrei um osso== no trabalho. Quem paga meu salário?", quem="Quem vai ficar engessado e parado precisa saber.",
  dor="Fraturou no trabalho e não sabe quem paga o salário",
@@ -245,25 +208,6 @@ post(data="2027-01-13", tipo="A", selo="FICOU COM CICATRIZ OU MARCA?", kicker="D
  res=["Marca permanente pode gerar **dano estético**.", "Pode somar com **dano moral**.", "Fotografe **com data** e guarde laudos.", "Há **prazo**: não espere a cicatriz fechar."],
  envie="quem ficou com marca", cta="Ficou com ==marca== do acidente?",
  tags=["#danoestetico", "#cicatriz", "#indenizacao"])
-
-post(data="2027-01-14", tipo="D", selo="NÃO CONSEGUE MAIS TRABALHAR?", kicker="APOSENTADORIA",
- titulo="==Aposentadoria por invalidez== por doença do trabalho", quem="Quem não consegue mais voltar ao serviço precisa conferir o cálculo.",
- dor="Acidente ou doença do trabalho que não deixa você voltar a trabalhar",
- big="100%", label="da média.",
- ps=["Quando a incapacidade permanente vem de **acidente ou doença do trabalho**, o cálculo é de **100% da média**.", "Sem essa ligação, a regra geral começa em **60%**."],
- src="EC 103/2019, art. 26, § 2º, III, e § 3º, II", n=["A diferença no cálculo", "Confira o código", "Quando ela é devida", "O que fazer se foi calculado errado", "Provas que valem dinheiro", "E o prazo?"],
- c_title="Do trabalho ou ==comum==?", c1=("DO TRABALHO", "acidentária (B92)", ["100% da média", "Ligada a acidente ou doença do serviço", "Nexo reconhecido"]),
- c2=("COMUM", "previdenciária (B32)", ["60% + 2% por ano extra", "Sem ligação com o trabalho", "Pode ser revista se o nexo existe"]), tip="Os anos extras contam acima de 20 (homem) ou 15 (mulher).",
- l_title="Para ter ==direito==", l_intro="A perícia do INSS avalia:",
- l=[("ban", "Incapacidade permanente", "sem possibilidade de trabalhar."), ("graduation-cap", "Sem reabilitação possível", "nem para outra função."), ("calendar", "Reavaliações", "o INSS pode chamar para nova perícia.")],
- l_src="Lei 8.213/91, art. 42",
- o_title="Se veio ==errado==", o=[("file-search", "Conferir", "Ver o código e o cálculo na carta de concessão."), ("scale", "Revisar", "Pedir o reconhecimento do nexo com o trabalho, no INSS ou na Justiça.")],
- o_warn="Revisão tem prazo e depende de prova da ligação com o trabalho.",
- k_title="Provas que ==pesam==", k=[("file-text", "Carta de concessão", "com o código do benefício"), ("clipboard-check", "CAT", "liga o caso ao trabalho"), ("stethoscope", "Laudos e prontuários", "a história da doença"), ("briefcase", "PPP e função", "o que você fazia")],
- lei=("CÁLCULO", "Incapacidade permanente por acidente de trabalho, doença profissional ou do trabalho: 100% da média (EC 103/2019, art. 26, § 3º, II)."), lei2=("QUANDO CABE", "Devida a quem é considerado incapaz e sem reabilitação possível (Lei 8.213/91, art. 42)."),
- res=["Do trabalho: **100% da média**.", "Comum: começa em **60%**.", "Confira o **código** na carta.", "Se o nexo não foi reconhecido, dá para **discutir**."],
- envie="um aposentado por invalidez", cta="Sua aposentadoria veio ==menor==?",
- tags=["#aposentadoriaporinvalidez", "#INSS", "#doencaocupacional"])
 
 post(data="2027-01-15", tipo="A", selo="SE MACHUCOU AJUDANDO FORA DA FUNÇÃO?", kicker="ACIDENTE DE TRABALHO",
  titulo="Fui ajudar e ==me machuquei fora da minha função==", quem="Quem 'só deu uma força' no serviço precisa saber.",
