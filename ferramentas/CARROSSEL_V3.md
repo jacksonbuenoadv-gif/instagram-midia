@@ -12,6 +12,15 @@ Continua valendo, porque é a verdade (princípio do titular desde 10/11/2026): 
 nenhum número, caso, depoimento ou estatística inventada; não dizer que o resultado é garantido (ninguém sabe antes de analisar);
 REGRA DOS PRAZOS de VISIBILIDADE.md.
 
+## SEO e GEO: regra universal, sempre (titular, 14/11/2026, reafirmada em 02/01/2027)
+Tudo o que está em VISIBILIDADE.md ("O que cada peça precisa ter") se soma a este padrão e nunca sai:
+- a pergunta como o trabalhador digita na capa e na 1ª linha da legenda; resposta direta com base legal logo depois;
+- palavra do povo junto da técnica ("dor nas costas (hérnia de disco)");
+- "advogado de acidente de trabalho" (ou "de doença ocupacional") + Belo Horizonte/MG e todo o Brasil + WhatsApp (31) 99979-2020
+  + jacksonbueno.adv.br, escritos sempre igual; assinatura de VISIBILIDADE.md antes das hashtags;
+- palavras-chave escritas nos slides (o Instagram lê o texto da imagem) e no **alt_text** de cada imagem ao publicar;
+- até 5 hashtags, uma delas #advogadoacidentedetrabalho ou #advogadodoencaocupacional.
+
 ## Estrutura (9 itens; o Instagram aceita no máximo 10)
 1. `cover` — foto do titular em tela cheia (fotos 4:5 de fotos/, **nunca a mesma dos 3 últimos posts**; de preferência olhando para a câmera),
    pergunta como o trabalhador digita com a palavra-chave em `==marca-texto==`, `sticker` (selo vermelho: para quem é o post, ex.
@@ -38,7 +47,8 @@ Fim: "📌 Salve para consultar depois." / "📤 Envie para <quem precisa>." / "
 Link na legenda não é clicável no Instagram: por isso o número escrito + a palavra DIREITO.
 
 ## Publicar (Windsor, create_carousel_post com items)
-items = [{"video_url": raw/cover.mp4}, {"image_url": raw/slide2.jpg}, ..., {"image_url": raw/slideN.jpg}] + caption.
+items = [{"video_url": raw/cover.mp4}, {"image_url": raw/slide2.jpg, "alt_text": "..."}, ..., {"image_url": raw/slideN.jpg, "alt_text": "..."}] + caption.
+alt_text de cada imagem (até 1000 caracteres): o texto do slide em uma ou duas frases, com a palavra-chave do tema e "advogado de acidente de trabalho em BH e todo o Brasil" no último.
 Links: https://raw.githubusercontent.com/jacksonbuenoadv-gif/instagram-midia/main/posts/<hoje>/<arquivo> (confira com curl: 200).
 Se o Instagram recusar claramente o vídeo, publique UMA vez com image_urls (slide1.jpg no lugar do vídeo).
 Primeiro comentário: pergunta curta do tema + "Comente DIREITO que eu te mando o WhatsApp no direct."
