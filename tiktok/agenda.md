@@ -157,3 +157,11 @@ Agendados em 28/12/2026 (os horários do dia seguinte de 26/12, 27/12 e 28/12 08
 | 31/12 | 08:30 | carrossel posts/2026-12-26 |
 | 01/01/2027 | 08:30 | carrossel posts/2026-12-27 |
 | 02/01/2027 | 08:30 | carrossel posts/2026-12-28 |
+| 02/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-02 (selo IA) |
+| 03/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-03 (selo IA) |
+| 04/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-04 (selo IA) |
+| 06/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-06 (selo IA) |
+| 08/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-08 (selo IA) |
+| 09/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-09 (selo IA) |
+| 10/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-10 (selo IA) |
+| 11/01/2027 | 20:00 | nativo tiktok/nativo/2027-01-11 (selo IA) |
