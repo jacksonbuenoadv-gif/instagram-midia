@@ -67,3 +67,9 @@ Os 7 pontos do texto e a nota de cada tema estão em `dados/regra_pauta.md` (apr
 - DINÂMICA INTERNA do vídeo (inspirada no @bernardoduca): clipe em tela cheia escurecido com degradê azul-marinho, fonte condensada (Anton) em maiúsculas, alinhada à esquerda, UMA palavra dourada por bloco, barrinha dourada, número grande nos passos, frase do gancho dividida em cima/embaixo, entrada linha a linha.
 - Motor: `ferramentas/cinema/duca_video.py` (lê `voz.wav` + `fonte/plano.json`; `--folha`, `--capa`, padrão renderiza). Depois: `ferramentas/serie/scripts/mix.py <trilha>` e loudnorm -14 LUFS.
 - Roteiro, voz, clipes e regras de prazo/SEO/GEO não mudam: só o visual.
+
+### Detalhes aprovados do PADRÃO V4 (titular, 02/01/2027: "Perfeito, adote como regra universal dos reels")
+- CABEÇALHO: versão completa (marca + categoria + linha fina) só nos ~3 s iniciais; some no meio; volta em versão discreta (quadradinho dourado + "JACKSON BUENO ADVOGADOS", pequeno, sem linha) ~3 s antes da tela final.
+- TELA FINAL (moderna, mesmos elementos): fundo azul-marinho com degradê, "JB" em quadrado dourado, JACKSON BUENO (branco) + ADVOGADOS (dourado) em Anton grande à esquerda, barrinha dourada, "ACIDENTE DE TRABALHO · BH/MG E TODO O BRASIL", "PRÓXIMO VÍDEO: <dia>, <hora>", botão verde "CHAMA NO WHATSAPP (31) 99979-2020", jacksonbueno.adv.br.
+- CAPA: identidade do escritório (centrada, etiqueta dourada, título grande, caixa dourada). Nunca copiar capas de terceiros.
+- Vale para todo Reels novo (série e tradicional); o motor é `ferramentas/cinema/duca_video.py`. Reels antigos não precisam ser refeitos.
