@@ -36,7 +36,7 @@ def bloco(f, linhas, hi, pos, t, t0, sz=None, Yb=1545, Yt=360, bar=True):
         c, al, h, pad = linha(l, sz, hi); top = (Yb - (n - i) * lh) if pos == "base" else (Yt + i * lh); k = eo((t - t0 - i * .08) / .2)
         if k > 0: paste(f, (c, al, top - pad), a=k, dy=(1 - k) * 44)
     if bar and pos == "base":
-        k = eo((t - t0 - n * .08) / .25); y = Yb + 20; w = int(170 * k)
+        k = eo((t - t0 - n * .08) / .25); y = Yb + 34; w = int(170 * k)
         if w > 0: cv2.rectangle(f, (MX, y), (MX + w, y + 10), GD[::-1], -1)
 def numero(f, num, t, t0):
     k = eo((t - t0) / .22)
@@ -50,6 +50,26 @@ def _hdr():
     d.rectangle((W - MX - lw - 34, 35, W - MX - lw - 18, 51), fill=GD + (255,)); d.rectangle((MX, 84, W - MX, 85), fill=OFF + (110,))
     a = np.asarray(im).astype(np.float32); al = a[..., 3:] / 255; return (a[..., 2::-1] * al, al, 240)
 HDR = _hdr()
+def _hdr2():
+    im = Image.new("RGBA", (W, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = font(800, 19); x = MX
+    d.rectangle((x, 38, x + 12, 50), fill=GD + (255,)); x += 30
+    for ch in "JACKSON BUENO ADVOGADOS": d.text((x, 32), ch, font=f, fill=OFF + (200,)); x += f.getlength(ch) + 2.2
+    a = np.asarray(im).astype(np.float32); al = a[..., 3:] / 255; return (a[..., 2::-1] * al, al, 240)
+HDR2 = _hdr2()
+def card():
+    bg = np.zeros((H, W, 3), np.float32); bg[:] = np.array([30, 16, 8], np.float32) * 1.1; bg += (np.clip(1 - yy / 1500, 0, 1) ** 2 * 26)[..., None] * np.array([1.0, .6, .3], np.float32)
+    im = Image.fromarray(np.clip(bg, 0, 255).astype(np.uint8)[..., ::-1]).convert("RGBA"); d = ImageDraw.Draw(im)
+    d.rectangle((MX, 300, MX + 86, 386), outline=GD + (255,), width=5); d.text((MX + 43, 345), "JB", font=font(800, 40), fill=GD + (255,), anchor="mm")
+    y = 520
+    for tx, col, sz in (("JACKSON", OFF, 230), ("BUENO", OFF, 230), ("ADVOGADOS", GD, 150)):
+        d.text((MX, y), tx, font=af(sz), fill=col + (255,)); y += int(sz * 1.02)
+    d.rectangle((MX, y + 70, MX + 170, y + 80), fill=GD + (255,))
+    d.text((MX, y + 124), "ACIDENTE DE TRABALHO  ·  BH/MG E TODO O BRASIL", font=font(700, 30), fill=OFF + (230,))
+    d.text((MX, 1345), PL.get("proximo", "PRÓXIMO VÍDEO: SÁBADO, 12H"), font=af(54), fill=OFF + (255,))
+    d.rounded_rectangle((MX, 1430, W - MX, 1550), 60, fill=(37, 190, 90, 255)); d.text((W // 2, 1490), "CHAMA NO WHATSAPP  (31) 99979-2020", font=font(800, 38), fill=(255, 255, 255, 255), anchor="mm")
+    d.text((MX, 1640), "jacksonbueno.adv.br", font=font(700, 36), fill=GD + (255,))
+    return np.asarray(im.convert("RGB"))[..., ::-1].copy()
+CARD = card()
 _a = np.clip(1 - yy / 720, 0, 1) ** 1.5 * .82; _b = np.clip((yy - 780) / 1000, 0, 1) ** 1.15 * .93; GRAD = cv2.merge([(255 * (1 - np.maximum(_a, _b))).astype(np.uint8)] * 3)
 NAVY = np.array([30, 16, 8], np.uint8)  # BGR do azul-marinho da marca
 NV = (255 - GRAD).astype(np.float32) / 255 * NAVY.astype(np.float32) * .9
@@ -72,7 +92,7 @@ def p_fim(c, t, p):
     a_ = eo((t - VOZ) / .4); ell(c, 540, 640, 116, 116); stroke(c, GD, 6, a_); ctext(c, "JB", 540, 636, 108, GD, 700, True, a_); ctext(c, "Jackson Bueno Advogados", 540, 850, 58, WHITE, 800, True, a_); ctext(c, "Acidente de trabalho · BH/MG e todo o Brasil", 540, 930, 34, (206, 212, 226), 600, False, a_); ctext(c, "jacksonbueno.adv.br", 540, 1310, 44, GD, 800, False, a_); ctext(c, PL.get("proximo", "PRÓXIMO VÍDEO: SÁBADO, 12H"), 540, 1040, 40, WHITE, 800, False, a_); rr(c, 200, 1120, 680, 110, 55); fill(c, GREEN, a_); ctext(c, "WhatsApp (31) 99979-2020", 540, 1175, 42, WHITE, 800, False, a_)
 def quadro(n):
     t = n / FPS; k = [i for i, q in enumerate(P) if q[0] <= t + 1e-6][-1]; s, nome, st, z0, z1, cx, cy, g = P[k]
-    if nome == "FIM": return frame(palco, p_fim, t, (t - VOZ) / FIM, (540, 960, 1.0), n=n)[..., :3]
+    if nome == "FIM": k = eo((t - VOZ) / .45); return cv2.addWeighted(CARD, k, np.zeros_like(CARD), 1 - k, 0)
     e = t - s; b = P[k + 1][0]; p = cl(e / (b - s)); f = clipe(k, e); z = z0 + (z1 - z0) * (1 - (1 - p) ** 1.6) + (.07 * (1 - eo(e / .28)) if k else 0); hit = k in IMPACTO
     q = 16 * math.exp(-e * 9) if hit else 0
     M = np.float32([[z, 0, W / 2 - z * cx * W + q * math.sin(e * 71)], [0, z, H / 2 - z * cy * H + q * math.cos(e * 57)]]); M[0, 2] = min(0, max(W - z * W, M[0, 2])); M[1, 2] = min(0, max(H - z * H, M[1, 2]))
@@ -80,7 +100,8 @@ def quadro(n):
     if g != 1: f = cv2.convertScaleAbs(f, alpha=g)
     h = cv2.cvtColor(f, cv2.COLOR_BGR2HSV); h[..., 1] = cv2.convertScaleAbs(h[..., 1], alpha=.64); f = cv2.LUT(cv2.cvtColor(h, cv2.COLOR_HSV2BGR), LUT); f = cv2.multiply(f, VIG, scale=1 / 255); f = grade(f); f = cv2.subtract(cv2.add(f, GR[n % 5]), (4, 4, 4, 0))
     if hit and e < .12: f = cv2.addWeighted(f, 1 - .5 * (1 - e / .12), np.full_like(f, 255), .5 * (1 - e / .12), 0)
-    paste(f, HDR, a=1.)
+    if t < 3.4: paste(f, HDR, a=1. if t < 2.9 else cl((3.4 - t) / .5))
+    elif t > VOZ - 3.2: paste(f, HDR2, a=min(eo((t - (VOZ - 3.2)) / .4), cl((VOZ - t) / .4 + .0) if t > VOZ - .4 else 1))
     H_ = PL.get("hook")
     if H_ and t < H_["e"]: bloco(f, H_["topo"], H_.get("topo_hi", []), "topo", t, 0, sz=H_.get("sz", 205), bar=False); bloco(f, H_["base"], H_.get("base_hi", []), "base", t, .12)
     for x in PL["textos"]:
