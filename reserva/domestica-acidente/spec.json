@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "domestica-acidente",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 0%",
+   "sticker": "DOMÉSTICA, VEJA ISTO",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me machuquei trabalhando como ==doméstica==. Tenho direito?",
+   "chip": "1 minuto de leitura · trabalho doméstico e a lei",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "house",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "pode ser.",
+   "paragraphs": [
+    "A lei define acidente de trabalho também o ocorrido **a serviço de empregador doméstico**.",
+    "O **empregador doméstico** deve comunicar o acidente ao INSS (CAT)."
+   ],
+   "src": "Lei 8.213/91, arts. 19 e 22",
+   "next": "O que conta como acidente"
+  },
+  {
+   "type": "cards",
+   "title": "Na casa da família, ==conta==?",
+   "cards": [
+    {
+     "code": "TEM A VER",
+     "tag": "com o trabalho: pode ser acidente",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Queda ao limpar ou subir em escada"
+      },
+      {
+       "y": true,
+       "text": "Corte ou queimadura ao cozinhar"
+      },
+      {
+       "y": true,
+       "text": "Lesão ao levantar peso"
+      }
+     ]
+    },
+    {
+     "code": "PRECISA DE ANÁLISE",
+     "tag": "o caso é examinado",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Acidente fora do serviço"
+      },
+      {
+       "y": false,
+       "text": "Lesão sem ligação"
+      },
+      {
+       "y": true,
+       "text": "Na dúvida, procure orientação"
+      }
+     ]
+    }
+   ],
+   "tip": "Acidente no serviço doméstico também gera CAT.",
+   "next": "O que pode vir depois"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "shield-check",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que pode ==entrar==",
+   "intro": "Conforme o caso, a doméstica segurada pode ter:",
+   "items": [
+    {
+     "icon": "hand-coins",
+     "b": "Auxílio-acidente",
+     "span": "a lei inclui o empregado doméstico (art. 18, §1º)."
+    },
+    {
+     "icon": "calendar-check",
+     "b": "Sem carência no acidente",
+     "span": "não se exigem as 12 contribuições (art. 26, II)."
+    },
+    {
+     "icon": "shield-check",
+     "b": "Estabilidade de 12 meses",
+     "span": "pode valer após auxílio-doença acidentário (art. 118)."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 18, 26 e 118",
+   "next": "O que o empregador deve fazer"
+  },
+  {
+   "type": "options",
+   "icon": "file-text",
+   "kicker": "A CAT",
+   "title": "O empregador ==deve==:",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Comunicar",
+     "span": "Emitir a CAT até o 1º dia útil seguinte ao acidente (art. 22)."
+    },
+    {
+     "icon": "users",
+     "b": "Se ele não emitir",
+     "span": "Você, o médico ou o sindicato podem comunicar (art. 22, §2º)."
+    }
+   ],
+   "warn": "Carteira assinada e INSS em dia facilitam o benefício.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas do acidente no ==trabalho doméstico==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Atestados, laudos e exames",
+     "small": "lesão e tratamento"
+    },
+    {
+     "icon": "file-text",
+     "t": "CAT ou prova da comunicação",
+     "small": "protocolo e mensagens"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens com o empregador",
+     "small": "tarefas, horários e aviso"
+    },
+    {
+     "icon": "receipt",
+     "t": "Carteira, recibos e holerites",
+     "small": "mostram o vínculo e o salário"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCEITO",
+     "text": "Acidente do trabalho é o ocorrido no exercício do trabalho a serviço de empresa ou de empregador doméstico (Lei 8.213/91, art. 19)."
+    },
+    {
+     "icon": "file-text",
+     "label": "CAT",
+     "text": "O empregador doméstico deve comunicar o acidente até o 1º dia útil seguinte (art. 22)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Existe **prazo** para entrar na Justiça. Se passar, você pode perder o direito. Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Acidente **a serviço de empregador doméstico** também é **acidente de trabalho**.",
+    "O empregador deve emitir a **CAT**. Se não emitir, você pode comunicar.",
+    "Pode haver **auxílio-acidente**, **sem carência** e **estabilidade**.",
+    "Existe **prazo**. Se passar, você pode perder o direito: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha em casa de família",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Acidente no ==trabalho doméstico==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

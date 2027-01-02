@@ -109,5 +109,13 @@ Reserva extra (pasta reserva/, carrossel v3 completo: slides, cover.mp4, story.m
 - `calor-no-trabalho`: "Passei mal de calor no trabalho. É acidente de trabalho?" (orientação do MTE de dez/2026, NR-15 Anexo 3, Lei 8.213/91 arts. 19 e 22). ACIDENTE. Melhor usar no verão.
 - `desconto-salario-acidente`: "A empresa quer descontar do salário o prejuízo do acidente. Pode?" (CLT art. 462 e §1º, art. 2º; Lei 8.213/91 art. 60 §3º). DIREITOS.
 - `telemarketing`: "Trabalho em telemarketing e adoeci. Tenho direito?" (NR-17 Anexo II). DOENÇA. Só usar depois de 15/02/2027: o tema "voz e telemarketing" saiu em 17 e 19/12/2026 (regra dos 60 dias).
+Reserva extra, lote 2 (pasta reserva/, mesmo formato; produzida em 02/01/2027; base legal conferida em fonte oficial quando acessível):
+- `estagiario-acidente`: "Sou estagiário e me machuquei. Tenho direito?" (Lei 11.788/2008, arts. 3º §2º, 9º IV, 14; CC arts. 186 e 927). ACIDENTE.
+- `domestica-acidente`: "Me machuquei trabalhando como doméstica. Tenho direito?" (Lei 8.213/91, arts. 18 §1º, 19, 22, 26 II, 118). ACIDENTE.
+- `mei-autonomo-acidente`: "Sou MEI ou autônomo e me acidentei. O INSS paga algo?" (Lei 8.213/91, arts. 18 §1º, 26 II, 59; regras do INSS sobre remarcação e recurso). INSS.
+- `pericia-inss-o-que-levar`: "Perícia do INSS: o que levar e como se preparar?" (orientação do INSS sobre atestado, remarcação e recurso; Lei 8.213/91, art. 26 II). INSS.
+- `agrotoxico-intoxicacao`: "Passei mal com agrotóxico no trabalho. Tenho direito?" (NR-31, item 31.8; Lei 8.213/91, arts. 20, 21, 26, 118). DOENÇA. Trabalhadores rurais.
+- `inss-e-indenizacao`: "Recebo do INSS. Ainda posso pedir indenização da empresa?" (Lei 8.213/91, art. 121; CF art. 7º XXVIII; CC arts. 949 e 950; Súmula 387 STJ; CLT art. 157). DIREITOS. Só usar a partir de 24/01/2027: o post de 25/11/2026 sobre tipos de indenização cai na regra dos 60 dias.
+Fotos de capa: dê preferência a fundo escuro (o kicker dourado some em fundo claro) e não repita a foto dos 3 últimos posts (19/01 usou jackson-bracos-cruzados; `inss-e-indenizacao` usa a mesma, então não coloque perto dessa data).
 A cover.mp4 e o story.mp4 já estão prontos; se mudar a data, rode `python3 ferramentas/trilha.py posts/<data>` só se quiser uma trilha diferente.
 

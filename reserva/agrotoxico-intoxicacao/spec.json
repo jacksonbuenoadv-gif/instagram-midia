@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "agrotoxico-intoxicacao",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-mesa-notebook-serio.jpg",
+   "pos": "50% 0%",
+   "sticker": "TRABALHADOR RURAL, VEJA",
+   "kicker": "DOENÇA OCUPACIONAL",
+   "title": "Passei mal com ==agrotóxico== no trabalho. Tenho direito?",
+   "chip": "1 minuto de leitura · intoxicação e NR-31",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "sprout",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE",
+   "big_label": "ter, sim.",
+   "paragraphs": [
+    "Intoxicação por **agrotóxico** ligada ao trabalho pode ser **doença do trabalho**, equiparada a acidente.",
+    "A **NR-31** exige treinamento, EPI e afastamento de quem passa mal."
+   ],
+   "src": "Lei 8.213/91, arts. 20 e 21; NR-31, item 31.8",
+   "next": "O que a empresa deve cumprir"
+  },
+  {
+   "type": "cards",
+   "title": "Agrotóxico: a empresa ==deve==",
+   "cards": [
+    {
+     "code": "DEVE FAZER",
+     "tag": "pela NR-31",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Treinamento (mínimo de 20 horas)"
+      },
+      {
+       "y": true,
+       "text": "EPI e roupa adequados e limpos"
+      },
+      {
+       "y": true,
+       "text": "Água, sabão e toalha"
+      }
+     ]
+    },
+    {
+     "code": "PROIBIDO",
+     "tag": "pela NR-31",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Menor de 18, maior de 60, gestante"
+      },
+      {
+       "y": false,
+       "text": "Entrar antes do intervalo do rótulo"
+      },
+      {
+       "y": false,
+       "text": "Reutilizar embalagem vazia"
+      }
+     ]
+    }
+   ],
+   "tip": "Produto só com registro, e conforme receita e rótulo.",
+   "next": "Se você passou mal"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "INTOXICAÇÃO",
+   "title": "Se você passar mal, a empresa ==deve==:",
+   "options": [
+    {
+     "icon": "ambulance",
+     "b": "Afastar na hora",
+     "span": "Tirar você do serviço e levar a atendimento médico (NR-31, item 31.8.11)."
+    },
+    {
+     "icon": "file-text",
+     "b": "Levar rótulo e bula",
+     "span": "Entregar ao médico as informações do produto usado."
+    }
+   ],
+   "warn": "A empresa também deve comunicar o acidente ou a doença pela CAT.",
+   "next": "O que pode vir depois"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "shield-check",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que pode ==entrar==",
+   "intro": "Se a intoxicação for do trabalho:",
+   "items": [
+    {
+     "icon": "file-text",
+     "b": "CAT e benefício acidentário",
+     "span": "doença do trabalho equivale a acidente (art. 20)."
+    },
+    {
+     "icon": "calendar-check",
+     "b": "Sem carência",
+     "span": "não se exigem as 12 contribuições (art. 26, II)."
+    },
+    {
+     "icon": "shield-check",
+     "b": "Estabilidade de 12 meses",
+     "span": "após o auxílio-doença acidentário (art. 118)."
+    }
+   ],
+   "src": "Lei 8.213/91, arts. 20, 26 e 118",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem se intoxicou no ==campo==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Atendimento médico do dia",
+     "small": "ficha, exames e atestado"
+    },
+    {
+     "icon": "camera",
+     "t": "Foto do produto usado",
+     "small": "nome, rótulo e bula"
+    },
+    {
+     "icon": "hard-hat",
+     "t": "Treinamento e entrega de EPI",
+     "small": "registros ou a falta deles"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas da mesma área",
+     "small": "quem trabalhou com o mesmo produto"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "DOENÇA DO TRABALHO",
+     "text": "É equiparada a acidente de trabalho a doença adquirida ou desencadeada em razão das condições do trabalho (Lei 8.213/91, arts. 20 e 21)."
+    },
+    {
+     "icon": "sprout",
+     "label": "NR-31, ITEM 31.8",
+     "text": "Regras do uso de agrotóxicos: treinamento, EPI, intervalo de reentrada e afastamento em caso de intoxicação."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Intoxicação por agrotóxico do trabalho **pode ser doença do trabalho**.",
+    "A **NR-31** exige **treinamento, EPI** e afastamento de quem passa mal.",
+    "Guarde **atendimento, foto do produto** e registros de **EPI**.",
+    "Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem trabalha na lavoura",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Adoeceu com ==agrotóxico==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

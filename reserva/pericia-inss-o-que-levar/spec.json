@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "pericia-inss-o-que-levar",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-notebook-perfil.jpg",
+   "pos": "50% 0%",
+   "sticker": "AFASTADO PELO INSS? VEJA",
+   "kicker": "INSS E PERÍCIA",
+   "title": "Perícia do INSS: o que ==levar== e como se preparar?",
+   "chip": "1 minuto de leitura · atestado, exames e prazos",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "file-check",
+   "kicker": "RESPOSTA CURTA",
+   "big": "LEVE",
+   "big_label": "tudo por escrito.",
+   "paragraphs": [
+    "O INSS exige **atestado médico completo**: identificação, **CID ou doença**, data, **tempo de repouso** e assinatura do médico.",
+    "**Exames e laudos** são complementares."
+   ],
+   "src": "Orientação do INSS (gov.br)",
+   "next": "Como será a análise"
+  },
+  {
+   "type": "cards",
+   "title": "Como será a ==análise==?",
+   "cards": [
+    {
+     "code": "DOCUMENTAL",
+     "tag": "em regra",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Pedido online no Meu INSS"
+      },
+      {
+       "y": true,
+       "text": "Atestado e exames anexados"
+      },
+      {
+       "y": true,
+       "text": "Sem ir à agência, em regra"
+      }
+     ]
+    },
+    {
+     "code": "PRESENCIAL",
+     "tag": "nos casos previstos",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Só nas situações da lei"
+      },
+      {
+       "y": true,
+       "text": "Leve atestados e exames"
+      },
+      {
+       "y": true,
+       "text": "Conte suas limitações"
+      }
+     ]
+    }
+   ],
+   "tip": "Arquivos legíveis e sem rasuras evitam problema.",
+   "next": "Erros que custam o benefício"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "triangle-alert",
+   "kicker": "CUIDADO",
+   "title": "Erros que ==atrapalham==",
+   "intro": "Evite:",
+   "items": [
+    {
+     "icon": "file-x",
+     "b": "Atestado incompleto",
+     "span": "sem CID ou doença, sem tempo de repouso ou sem assinatura."
+    },
+    {
+     "icon": "image-off",
+     "b": "Arquivo ilegível ou rasurado",
+     "span": "o INSS exige documentos legíveis."
+    },
+    {
+     "icon": "calendar-x",
+     "b": "Faltar sem remarcar",
+     "span": "impede novo pedido por 30 dias."
+    }
+   ],
+   "src": "Orientação do INSS (gov.br)",
+   "next": "Os prazos que importam"
+  },
+  {
+   "type": "options",
+   "icon": "clock",
+   "kicker": "PRAZOS",
+   "title": "Prazos que ==importam==:",
+   "options": [
+    {
+     "icon": "calendar-clock",
+     "b": "Remarcar",
+     "span": "Uma única vez, em até 7 dias da data, pela Central 135 ou Meu INSS."
+    },
+    {
+     "icon": "gavel",
+     "b": "Recorrer",
+     "span": "Se o INSS negar, recurso administrativo em 30 dias da ciência da decisão."
+    }
+   ],
+   "warn": "Discorda do resultado? Procure um advogado antes de perder o prazo.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "O que ==levar== e guardar",
+   "items": [
+    {
+     "icon": "file-check",
+     "t": "Atestado completo e legível",
+     "small": "com CID, data, repouso e assinatura"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Exames e laudos recentes",
+     "small": "imagens, relatórios e resultados"
+    },
+    {
+     "icon": "pill",
+     "t": "Receitas e relatórios do tratamento",
+     "small": "mostram o que você já fez"
+    },
+    {
+     "icon": "list-checks",
+     "t": "Lista das suas limitações",
+     "small": "o que você não consegue mais fazer no serviço"
+    }
+   ],
+   "next": "Os números da lei"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "file-check",
+     "label": "ATESTADO",
+     "text": "Deve ter identificação do segurado, CID ou descrição da doença, data, tempo de repouso e assinatura do médico."
+    },
+    {
+     "icon": "calendar-check",
+     "label": "CARÊNCIA",
+     "text": "Regra geral de 12 contribuições, dispensada em acidente e em doença do trabalho (Lei 8.213/91, art. 26, II)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Recurso em **30 dias** da ciência da decisão e remarcação só em até **7 dias**. Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Leve **atestado completo**, **exames** e **laudos** legíveis.",
+    "A análise é, em regra, **documental**. Presencial só nos casos previstos.",
+    "**Remarque** uma vez, em até **7 dias**. Faltar impede novo pedido por **30 dias**.",
+    "Se o INSS negar, **recurso em 30 dias**. Consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem vai passar por perícia",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Perícia do INSS ==marcada==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

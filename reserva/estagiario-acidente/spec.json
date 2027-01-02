@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "estagiario-acidente",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-mesa-notebook-sorrindo.jpg",
+   "pos": "50% 6%",
+   "sticker": "ESTAGIÁRIO, VEJA ISTO",
+   "kicker": "ACIDENTE NO ESTÁGIO",
+   "title": "Sou ==estagiário== e me machuquei. Tenho direito?",
+   "chip": "1 minuto de leitura · estágio, seguro e segurança",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "graduation-cap",
+   "kicker": "RESPOSTA CURTA",
+   "big": "TEM",
+   "big_label": "direitos, sim.",
+   "paragraphs": [
+    "Estagiário **não é empregado**, mas a empresa deve contratar **seguro contra acidentes pessoais**.",
+    "As regras de **saúde e segurança** também valem para o estágio."
+   ],
+   "src": "Lei 11.788/2008, arts. 9º, IV, e 14",
+   "next": "O que a empresa deve cumprir"
+  },
+  {
+   "type": "cards",
+   "title": "Estágio: o que a empresa ==deve==",
+   "cards": [
+    {
+     "code": "DEVE FAZER",
+     "tag": "pela lei do estágio",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Contratar seguro de acidentes"
+      },
+      {
+       "y": true,
+       "text": "Cumprir as regras de segurança"
+      },
+      {
+       "y": true,
+       "text": "Indicar quem oriente você"
+      }
+     ]
+    },
+    {
+     "code": "NÃO PODE",
+     "tag": "é irregular",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Deixar sem seguro"
+      },
+      {
+       "y": false,
+       "text": "Mandar para risco sem proteção"
+      },
+      {
+       "y": false,
+       "text": "Usar estágio como emprego"
+      }
+     ]
+    }
+   ],
+   "tip": "Estágio fora da lei pode virar vínculo de emprego (art. 3º, §2º).",
+   "next": "O que pode entrar"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "shield-check",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que pode ==entrar==",
+   "intro": "Conforme o caso, o acidente pode gerar:",
+   "items": [
+    {
+     "icon": "shield-check",
+     "b": "Seguro de acidentes pessoais",
+     "span": "pago pela apólice que a empresa deve contratar."
+    },
+    {
+     "icon": "banknote",
+     "b": "Indenização da empresa",
+     "span": "se houve falha de segurança (Código Civil, arts. 186 e 927)."
+    },
+    {
+     "icon": "briefcase",
+     "b": "Reconhecimento de vínculo",
+     "span": "se o estágio não seguiu a lei (art. 3º, §2º)."
+    }
+   ],
+   "src": "Lei 11.788/2008, arts. 3º, 9º e 14",
+   "next": "O que fazer logo depois"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "LOGO DEPOIS",
+   "title": "Se você se machucou, ==faça==:",
+   "options": [
+    {
+     "icon": "stethoscope",
+     "b": "Procure atendimento",
+     "span": "Guarde atestado, exames e receitas do tratamento."
+    },
+    {
+     "icon": "mail",
+     "b": "Avise por escrito",
+     "span": "Comunique a empresa e a escola ou faculdade, com data e hora."
+    }
+   ],
+   "warn": "Peça cópia do termo de compromisso e da apólice do seguro.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem se machucou no ==estágio==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Termo de compromisso de estágio",
+     "small": "mostra as regras e a jornada combinadas"
+    },
+    {
+     "icon": "shield-check",
+     "t": "Apólice do seguro de acidentes",
+     "small": "peça o número e a cópia"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Atestados, exames e laudos",
+     "small": "tudo o que mostre a lesão"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens e testemunhas",
+     "small": "quem viu ou soube do acidente"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "shield-check",
+     "label": "SEGURO",
+     "text": "A parte concedente deve contratar seguro contra acidentes pessoais (Lei 11.788/2008, art. 9º, IV)."
+    },
+    {
+     "icon": "hard-hat",
+     "label": "SEGURANÇA",
+     "text": "A legislação de saúde e segurança se aplica ao estagiário, e a concedente responde por ela (art. 14)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Existe **prazo** para entrar na Justiça. Se passar, você pode perder o direito. Consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Estagiário **não é empregado**, mas a empresa deve ter **seguro de acidentes**.",
+    "As regras de **saúde e segurança** valem para o estágio.",
+    "Estágio fora da lei pode virar **vínculo de emprego**.",
+    "Existe **prazo**. Se passar, você pode perder o direito: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem faz estágio",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se machucou no ==estágio==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "mei-autonomo-acidente",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-retrato-terno.jpg",
+   "pos": "50% 0%",
+   "sticker": "MEI E AUTÔNOMO, VEJA",
+   "kicker": "INSS E ACIDENTE",
+   "title": "Sou ==MEI== ou autônomo e me acidentei. O INSS paga algo?",
+   "chip": "1 minuto de leitura · MEI, carência e benefício",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "wallet",
+   "kicker": "RESPOSTA CURTA",
+   "big": "PODE,",
+   "big_label": "se estiver em dia.",
+   "paragraphs": [
+    "O INSS paga **auxílio por incapacidade temporária** a quem fica incapaz por **mais de 15 dias**, com avaliação médica.",
+    "Em **acidente**, a **carência de 12 contribuições é dispensada**."
+   ],
+   "src": "Lei 8.213/91, arts. 26, II, e 59",
+   "next": "O que MEI pode e o que a lei não lista"
+  },
+  {
+   "type": "cards",
+   "title": "MEI acidentado: o que ==conta==?",
+   "cards": [
+    {
+     "code": "PODE ENTRAR",
+     "tag": "com contribuição em dia",
+     "ok": true,
+     "items": [
+      {
+       "y": true,
+       "text": "Auxílio por incapacidade"
+      },
+      {
+       "y": true,
+       "text": "Sem carência se foi acidente"
+      },
+      {
+       "y": true,
+       "text": "Precisa ser segurado (em dia)"
+      }
+     ]
+    },
+    {
+     "code": "A LEI NÃO LISTA",
+     "tag": "para o contribuinte individual",
+     "ok": false,
+     "items": [
+      {
+       "y": false,
+       "text": "Auxílio-acidente"
+      },
+      {
+       "y": false,
+       "text": "Estabilidade de 12 meses"
+      },
+      {
+       "y": true,
+       "text": "Sem registro, o caso muda"
+      }
+     ]
+    }
+   ],
+   "tip": "MEI em dia protege o seu benefício.",
+   "next": "O que fazer agora"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "list-checks",
+   "kicker": "PASSO A PASSO",
+   "title": "O que ==fazer== agora",
+   "intro": "Para pedir o benefício:",
+   "items": [
+    {
+     "icon": "smartphone",
+     "b": "Peça pelo Meu INSS",
+     "span": "com login gov.br e o atestado anexado."
+    },
+    {
+     "icon": "file-text",
+     "b": "Atestado completo",
+     "span": "com CID ou doença, data, tempo de repouso e assinatura."
+    },
+    {
+     "icon": "banknote",
+     "b": "Mantenha o pagamento",
+     "span": "em dia, para não perder a qualidade de segurado."
+    }
+   ],
+   "src": "Orientação do INSS (gov.br)",
+   "next": "Os prazos do INSS"
+  },
+  {
+   "type": "options",
+   "icon": "clock",
+   "kicker": "PRAZOS DO INSS",
+   "title": "Atenção aos ==prazos==:",
+   "options": [
+    {
+     "icon": "calendar-clock",
+     "b": "Remarcar",
+     "span": "Só uma vez, em até 7 dias da data, pelo Meu INSS ou Central 135."
+    },
+    {
+     "icon": "ban",
+     "b": "Faltar sem remarcar",
+     "span": "Impede novo pedido por 30 dias."
+    }
+   ],
+   "warn": "Se o INSS negar, o recurso tem prazo de 30 dias da ciência da decisão.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem é ==MEI== e se acidentou",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Atestados, laudos e exames",
+     "small": "mostram a lesão e o afastamento"
+    },
+    {
+     "icon": "receipt",
+     "t": "Guias do MEI pagas",
+     "small": "provam a contribuição em dia"
+    },
+    {
+     "icon": "camera",
+     "t": "Registro do acidente",
+     "small": "fotos, boletim e testemunhas"
+    },
+    {
+     "icon": "briefcase",
+     "t": "Notas e contratos do serviço",
+     "small": "mostram a atividade que você exercia"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "hand-coins",
+     "label": "BENEFÍCIO",
+     "text": "Auxílio por incapacidade para quem fica incapaz por mais de 15 dias consecutivos (Lei 8.213/91, art. 59)."
+    },
+    {
+     "icon": "calendar-check",
+     "label": "CARÊNCIA",
+     "text": "Regra geral de 12 contribuições, dispensada em acidente de qualquer natureza (art. 26, II)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "key": true,
+     "text": "Recurso ao INSS: **30 dias** da ciência da decisão. Para cobrar atrasados na Justiça também há prazo: consulte logo."
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "**MEI** em dia pode pedir o **auxílio por incapacidade temporária**.",
+    "Em **acidente**, a **carência de 12 contribuições** é dispensada.",
+    "**Auxílio-acidente** e **estabilidade**: em regra, a lei não prevê para o contribuinte individual.",
+    "Recurso em **30 dias**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para MEI e autônomo",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "MEI e ==acidentado==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}
