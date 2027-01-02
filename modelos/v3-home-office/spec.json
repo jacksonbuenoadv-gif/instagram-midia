@@ -185,19 +185,18 @@
     "Em casa, **pode ser acidente de trabalho** se tiver ligação com o serviço.",
     "**Doença também conta:** coluna, tendinite, ansiedade e burnout.",
     "A empresa deve **instruir** e **emitir a CAT**.",
-    "Guarde **laudos, mensagens e fotos**. Prazo: **5 anos** / **2 anos**."
+    "Guarde **laudos, mensagens e fotos**. Existe **prazo** (regra geral 5 anos / 2 anos, com exceções): consulte logo."
    ],
    "save": "Salve para consultar depois",
    "share": "Envie para quem trabalha em casa",
-   "next": "Ficou com dúvida?"
+   "next": "Fale comigo no WhatsApp"
   },
   {
    "type": "cta",
    "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
    "title": "Se machucou trabalhando ==em casa==?",
-   "text": "Guarde as provas e envie sua pergunta pelo **link na bio**.",
-   "follow": "Siga para saber seus direitos",
-   "comment": "Comente sua dúvida"
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
   }
  ]
 }

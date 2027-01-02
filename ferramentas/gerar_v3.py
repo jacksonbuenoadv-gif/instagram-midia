@@ -24,7 +24,7 @@ Tipos de slide ("type"):
  checklist{bg?, kicker?, title, items:[{t, small, icon?}], sticker?, next?}
  facts    {bg?, kicker?, title, items:[{icon, label, text}], src?, next?}   (blocos com ícone; bom para base legal)
  summary  {bg?, title, items[], save?, share?}                              (resumo para salvar/enviar)
- cta      {title, text, photo?, follow?, comment?}                         (sempre o último; rodapé com OAB)
+ cta      {title, text, photo?, whatsapp?, keyword?, follow?}             (sempre o último: WhatsApp, palavra DIREITO, seguir)
 Spec: {"oab": "...", "story": true, "video_cover": true, "seed": "AAAA-MM-DD", "slides": [...]}
 Limite do Instagram: no máximo 10 itens no carrossel.
 """
@@ -202,10 +202,13 @@ body.light .row span{color:#555b68} body.gold .row span{color:#2a3142}
 /* cta */
 body.cta .ph{left:auto;width:58%;background-position:50% 20%}
 body.cta .phg{background:linear-gradient(90deg,#070b15 0%,#070b15 42%,rgba(7,11,21,.75) 52%,rgba(7,11,21,0) 75%),linear-gradient(0deg,#070b15 0%,rgba(7,11,21,0) 30%)}
-body.cta .main{right:330px;top:180px;bottom:60px;justify-content:center}
+body.cta .main{right:370px;top:170px;bottom:150px;justify-content:center} body.cta .p{font-size:34px}
 body.cta h2{font-size:64px}
 .btn{display:flex;align-items:center;gap:16px;border-radius:999px;padding:22px 34px 22px 24px;font-size:29px;font-weight:800;margin-top:22px;align-self:flex-start}
 .btn .t{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.btn.w{background:#25d366;color:#06281a;font-size:34px;padding:24px 38px 24px 24px;box-shadow:0 14px 34px rgba(37,211,102,.35)} .btn.w .t{background:#06281a;color:#25d366;width:64px;height:64px}
+.btn.w small{display:block;font-size:18px;font-weight:800;letter-spacing:2.5px;opacity:.75;margin-bottom:2px}
+.kw{display:inline-block;background:var(--gold2);color:var(--ink);font-weight:900;padding:0 .25em;border-radius:.15em;letter-spacing:1px}
 .btn.f{background:var(--gold);color:var(--ink)} .btn.f .t{background:var(--ink);color:var(--gold2)}
 .btn.c{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);color:#fff} .btn.c .t{background:var(--gold);color:var(--ink)}
 .sign{margin-top:40px;font-size:20px;color:var(--muted);line-height:1.5;font-weight:500}
@@ -313,10 +316,12 @@ def render(s, n, story=False, anim=False):
         return page(n, f'<h2 class="sumt">{md(s["title"])}</h2><div class="sumcard"><div class="stamp">RESUMO PARA SALVAR</div>{its}</div>{acts}', s, bg)
     if t == "cta":
         pre = f'<div class="ph" style="background-image:url({photo_url(s["photo"])})"></div><div class="phg"></div>' if s.get("photo") else ""
-        btns = (f'<div class="btn f"><div class="t">{icon("user-plus", 30, 2.6)}</div>{s.get("follow","Siga @jacksonbueno.adv")}</div>'
-                f'<div class="btn c"><div class="t">{icon("message-circle", 30, 2.6)}</div>{s.get("comment","Comente sua dúvida")}</div>')
+        wa = s.get("whatsapp", "(31) 99979-2020")
+        btns = (f'<div class="btn w"><div class="t">{icon("phone", 34, 2.6)}</div><div><small>WHATSAPP</small>{wa}</div></div>'
+                f'<div class="btn c"><div class="t">{icon("message-circle", 30, 2.6)}</div><div>Comente <span class="kw">{s.get("keyword","DIREITO")}</span> e receba o link no direct</div></div>'
+                f'<div class="btn f"><div class="t">{icon("user-plus", 30, 2.6)}</div>{s.get("follow","Siga @jacksonbueno.adv")}</div>')
         inner = (f'<h2>{md(s["title"])}</h2><p class="p">{md(s["text"])}</p>{btns}'
-                 f'<div class="sign">Conteúdo informativo. Não substitui a análise individual do seu caso.<br>Jackson Bueno Advogados · {OAB}</div>')
+                 f'<div class="sign">Jackson Bueno Advogados · {OAB} · BH, interior de MG e todo o Brasil</div>')
         name = '<div class="name"><b>Dr. Jackson Bueno</b><small>ADVOGADO · ACIDENTE E DOENÇA DO TRABALHO</small></div>'
         return page(n, inner, s, "dark", "cta", story, anim, pre + name)
     raise ValueError(t)

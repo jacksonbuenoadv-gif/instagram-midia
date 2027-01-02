@@ -68,6 +68,8 @@ A rotina diária segue esta fila antes da programação normal. Depois de public
   - Frases curtas, palavras simples, nada de juridiquês. Base legal no rodapé do slide, sem pesar o texto.
   - Para achar a pergunta: WebSearch com o sintoma + "trabalho" e veja como as pessoas escrevem (perguntas do Google, comentários, fóruns), além de dados/pautas_search_console.md.
 
+> **Desde 02/01/2027 o post diário segue ferramentas/CARROSSEL_V3.md** (capa sempre com foto do titular em tela cheia + selo; não repetir a foto dos 3 últimos posts). As regras de estilo abaixo valem só para ferramentas/gerar.py (usado em divulgações).
+
 ## Regras de capa (pedido do titular: capas não podem ficar com a mesma cara)
 - Estilos: classic, photo, split, gold, light (ver cabeçalho de ferramentas/gerar.py).
 - Nunca repita o estilo do dia anterior; em cada 5 dias, use pelo menos 3 estilos diferentes.
