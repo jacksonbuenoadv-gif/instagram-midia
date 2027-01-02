@@ -1,0 +1,187 @@
+{
+ "tema": "Dor nas costas por causa do trabalho",
+ "base_legal": "Lei 8.213/91, arts. 20 e 21, I",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Suas costas doem depois do trabalho? Presta atenção nisso.",
+   "blocos": [
+    {
+     "linhas": [
+      "DOR NAS",
+      "COSTAS?"
+     ],
+     "clip": "dor_lombar_maos_nas_costas",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 1,
+     "kicker": "PODE NÃO SER IDADE",
+     "tam": 160,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Muita gente ouve que é idade, peso ou postura.",
+   "blocos": [
+    {
+     "linhas": [
+      "“É A IDADE”"
+     ],
+     "clip": "dor_lombar_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "“É O PESO”"
+     ],
+     "clip": "armazem_caixa_pesada",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só que se o trabalho ajudou a piorar, pode ser doença do trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "PORÉM..."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 170
+    },
+    {
+     "linhas": [
+      "SE O TRABALHO",
+      "AJUDOU A PIORAR"
+     ],
+     "clip": "conferindo_caixa_deposito",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "PODE SER DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "costas_bandagem",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Não precisa ser a única causa. A lei chama isso de concausa.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO PRECISA SER",
+      "A ÚNICA CAUSA"
+     ],
+     "clip": "carregando_caixas",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "CONCAUSA",
+      "LEI 8.213, ART. 21"
+     ],
+     "clip": "lendo_documentos_preocupada",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Guarde exames, atestados e anote o peso que você carregava.",
+   "blocos": [
+    {
+     "linhas": [
+      "GUARDE EXAMES",
+      "E ATESTADOS"
+     ],
+     "clip": "medica_duvida",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "ANOTE O PESO",
+      "QUE CARREGAVA"
+     ],
+     "clip": "entregadora_caixa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder o próximo.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 110,
+     "centro": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "legenda": "Dor nas costas por causa do trabalho: tenho direito?\nSe o trabalho causou ou piorou a lesão, pode ser doença ocupacional (Lei 8.213/91, arts. 20 e 21, I). Precisa de prova médica.\n💬 Você carrega peso no serviço? Comenta.\n⚠️ Não basta sentir dor: é preciso diagnóstico em exame ou laudo e ligação com o trabalho, confirmada em perícia. Problema sem relação com o serviço não gera direito.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#dornascostas #herniadedisco #doencaocupacional #doencadotrabalho",
+ "trilha": "tiktok/nativo/2027-01-08/trilha.wav",
+ "cauda": 0.5
+}

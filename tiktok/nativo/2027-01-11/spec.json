@@ -1,0 +1,191 @@
+{
+ "tema": "Fui demitido e descobri doença do trabalho depois",
+ "base_legal": "TST Súmula 378, II; Lei 8.213/91, art. 118",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Foi demitido e só depois descobriu que a doença veio do trabalho?",
+   "blocos": [
+    {
+     "linhas": [
+      "DEMITIDO",
+      "E",
+      "DOENTE?"
+     ],
+     "clip": "demitido_caixa_pertences",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 2,
+     "kicker": "AINDA PODE DAR TEMPO",
+     "tam": 160,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Não ache que acabou.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO ACABOU."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 170
+    }
+   ]
+  },
+  {
+   "fala": "A Justiça do Trabalho reconhece estabilidade mesmo quando a doença é constatada depois da demissão.",
+   "blocos": [
+    {
+     "linhas": [
+      "A JUSTIÇA",
+      "RECONHECE"
+     ],
+     "clip": "martelo_mesa_pb",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "MESMO DESCOBRINDO",
+      "DEPOIS"
+     ],
+     "clip": "choque_olhando_celular",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "SÚMULA 378",
+      "DO TST"
+     ],
+     "clip": "assinatura_documento_mesa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Pode significar voltar pro emprego ou receber o período.",
+   "blocos": [
+    {
+     "linhas": [
+      "VOLTAR PRO",
+      "EMPREGO"
+     ],
+     "clip": "arrumando_caixa_mesa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "OU RECEBER",
+      "O PERÍODO"
+     ],
+     "clip": "contando_notas_caixa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Mas tem prazo. Junte exames, laudos e a sua rescisão, e não deixe pra depois.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEM PRAZO"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "JUNTE EXAMES",
+      "E LAUDOS"
+     ],
+     "clip": "reacao_surpresa_mulher",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "NÃO DEIXE",
+      "PRA DEPOIS"
+     ],
+     "clip": "despertador_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder o próximo.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 110,
+     "centro": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "legenda": "Fui demitido e descobri depois que a doença é do trabalho. Ainda tenho direito?\nPode ter: a estabilidade pode ser reconhecida mesmo com a doença constatada após a saída (Súmula 378, II, TST). Existe prazo.\n💬 Saiu da empresa doente? Comenta.\n⚠️ Só vale com laudo que ligue a doença ao serviço que você fazia. Doença sem essa ligação não gera direito. Há prazo para pedir.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#demitido #doencaocupacional #estabilidade #direitodotrabalhador",
+ "trilha": "tiktok/nativo/2027-01-11/trilha.wav",
+ "cauda": 0.5
+}

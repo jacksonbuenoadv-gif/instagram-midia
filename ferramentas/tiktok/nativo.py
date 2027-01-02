@@ -110,6 +110,7 @@ def layer_capa(x):
 
 
 def fixo(parte):
+    if not parte: return Image.new("RGBA", (W, H), (0, 0, 0, 0))
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = ImageFont.truetype(FT % '800', 40); w = d.textlength(parte, font=f)
     d.rounded_rectangle((W / 2 - w / 2 - 28, 190, W / 2 + w / 2 + 28, 256), 33, fill=(15, 22, 36, 200), outline=GOLD, width=3)

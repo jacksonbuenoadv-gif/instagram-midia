@@ -94,3 +94,9 @@ casos reais de clientes, falar mal de empresa citada, voz Chatterbox/Piper, alte
 ## Atenção jurídica (conferido em 31/12/2026)
 - **EC 141/2026:** desde 16/12/2026, 2 folgas semanais e teto de 42 h (40 h em 16/12/2027). Não dizer "44 horas" nem "6x1" como regra atual. Há exceções (norma coletiva, 12x36): conferir em gov.br/trabalho-e-emprego antes de citar.
 - **ANAC (Res. 813/2026, desde 26/10/2026):** acabou a obrigação de comunicação após 1 h; seguem alimentação após 2 h e hospedagem após 4 h.
+
+## REGRA UNIVERSAL DO TITULAR (01/01/2027)
+Todo vídeo: **viralizar, ganhar seguidores e fechar contratos**, e **afastar curiosos e quem não tem direito**.
+Na legenda, sempre uma linha "⚠️ Requisitos: ..." com o que precisa existir para haver direito (fato ligado ao trabalho, prova,
+laudo, afastamento acima de 15 dias quando for estabilidade por acidente, culpa ou risco para indenização, prazo) e o que NÃO dá direito,
+seguida de "Se é o seu caso, me chama no WhatsApp do perfil." Pode passar dos 400 caracteres (até ~800).

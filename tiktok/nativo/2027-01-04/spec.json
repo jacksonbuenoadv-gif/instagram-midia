@@ -1,0 +1,311 @@
+{
+ "tema": "Voltei do acidente: a empresa pode me demitir?",
+ "serie": "Caiu de moto indo trabalhar",
+ "parte": "PARTE 3/3",
+ "voz": "Gemini Daro (AI Studio, sintética: ligar 'Conteúdo gerado por IA')",
+ "base_legal": "Lei 8.213/91, art. 118; Súmula 378 do TST",
+ "frases": [
+  {
+   "fala": "A empresa pode te mandar embora depois que você volta do acidente?",
+   "blocos": [
+    {
+     "linhas": [
+      "PODE TE",
+      "DEMITIR?"
+     ],
+     "clip": "arrumando_caixa_mesa",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "VOLTOU DO ACIDENTE?",
+     "tam": 165,
+     "y": 1090
+    },
+    {
+     "linhas": [
+      "DEPOIS QUE VOCÊ",
+      "VOLTA DO ACIDENTE"
+     ],
+     "clip": "tornozelo_imobilizado",
+     "ini": 2.0,
+     "zoom": [
+      1.15,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Muita gente acha que sim. Cuidado.",
+   "blocos": [
+    {
+     "linhas": [
+      "MUITA GENTE",
+      "ACHA QUE SIM"
+     ],
+     "clip": "reacao_surpresa_mulher",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "CUIDADO."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "destaque": 0,
+     "tam": 180
+    }
+   ]
+  },
+  {
+   "fala": "Se o acidente te deixou afastado por mais de quinze dias,",
+   "blocos": [
+    {
+     "linhas": [
+      "AFASTADO MAIS",
+      "DE 15 DIAS"
+     ],
+     "clip": "paciente_leito_hospital",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "e ele é reconhecido como acidente de trabalho,",
+   "blocos": [
+    {
+     "linhas": [
+      "E É ACIDENTE",
+      "DE TRABALHO?"
+     ],
+     "clip": "medico_paciente_mascara",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "em regra você tem doze meses de emprego garantido depois que o afastamento acaba, salvo justa causa.",
+   "blocos": [
+    {
+     "linhas": [
+      "EM REGRA:",
+      "12 MESES",
+      "DE EMPREGO"
+     ],
+     "clip": "reforma_trabalhador_macacao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 120
+    },
+    {
+     "linhas": [
+      "DEPOIS QUE O",
+      "AFASTAMENTO ACABA"
+     ],
+     "clip": "despertador_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "SALVO",
+      "JUSTA CAUSA"
+     ],
+     "clip": "papeis_na_mesa_cobranca",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Artigo cento e dezoito da Lei oito mil duzentos e treze.",
+   "blocos": [
+    {
+     "linhas": [
+      "LEI 8.213/91",
+      "ARTIGO 118"
+     ],
+     "clip": "assinatura_documento_mesa",
+     "ini": 6.0,
+     "zoom": [
+      1.2,
+      1.32
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "E indenização? No acidente de caminho, ela não é automática:",
+   "blocos": [
+    {
+     "linhas": [
+      "E INDENIZAÇÃO?"
+     ],
+     "clip": "contando_notas_caixa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "NO TRAJETO, NÃO",
+      "É AUTOMÁTICA"
+     ],
+     "clip": "avenida_taxis_moto",
+     "ini": 3.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "depende de a empresa ter responsabilidade, por exemplo quando a moto é usada no serviço.",
+   "blocos": [
+    {
+     "linhas": [
+      "DEPENDE DA",
+      "RESPONSABILIDADE",
+      "DA EMPRESA"
+     ],
+     "clip": "chefe_telefone_papel",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "tam": 105
+    },
+    {
+     "linhas": [
+      "EX.: MOTO USADA",
+      "NO SERVIÇO"
+     ],
+     "clip": "motoboy_pacote_moto",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "E tem prazo na Justiça: se passar, você pode perder o direito.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEM PRAZO",
+      "NA JUSTIÇA"
+     ],
+     "clip": "martelo_juiz_batendo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "SE PASSAR, PODE",
+      "PERDER O DIREITO"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PARA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "destaque": 1,
+     "tam": 105
+    }
+   ]
+  }
+ ],
+ "legenda": "Voltei do acidente de trabalho: a empresa pode me demitir?\nEm regra, quem ficou afastado por mais de 15 dias por acidente de trabalho tem 12 meses de estabilidade após o fim do afastamento, salvo justa causa (Lei 8.213/91, art. 118; Súmula 378 do TST). No acidente de trajeto, a indenização não é automática. Há prazo na Justiça.\n💬 Comente VOLTEI se você já passou por isso.\n▶️ Parte 3/3 · Siga @jacksonbueno.adv.\n⚠️ Vale quando: o acidente foi no percurso entre casa e trabalho, sem desvio relevante por interesse próprio, e há prova (atendimento médico no dia, testemunhas). Estabilidade: em regra, afastamento acima de 15 dias.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#estabilidade #acidentedetrabalho #demissao #motoboy #direitodotrabalhador",
+ "trilha": "tiktok/nativo/2027-01-04/trilha.wav",
+ "inicios": [
+  0,
+  1.8,
+  3.65,
+  5.0,
+  5.65,
+  8.75,
+  11.1,
+  14.4,
+  16.15,
+  17.45,
+  20.9,
+  22.25,
+  24.7,
+  27.25,
+  30.15,
+  31.65,
+  34.15
+ ],
+ "cauda": 0.3,
+ "tecnicas": "pergunta de medo de perda, crença corrigida, condição e número concreto, autoridade, urgência sem alarme, gancho da próxima série"
+}

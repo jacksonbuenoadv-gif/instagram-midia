@@ -1,0 +1,189 @@
+{
+ "tema": "Assalto indo para o trabalho é acidente de trabalho?",
+ "base_legal": "Lei 8.213/91, art. 21, IV, d; art. 22",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Foi assaltado indo pro trabalho e se machucou? Então escuta.",
+   "blocos": [
+    {
+     "linhas": [
+      "ASSALTADO",
+      "NO",
+      "CAMINHO?"
+     ],
+     "clip": "luzes_policia_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "QUASE NINGUÉM SABE",
+     "tam": 160,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Muita gente acha que é só caso de polícia.",
+   "blocos": [
+    {
+     "linhas": [
+      "“É SÓ CASO",
+      "DE POLÍCIA”"
+     ],
+     "clip": "viatura_policia_rua",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Não é só. Pode ser acidente de trajeto, que a lei equipara a acidente de trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO É SÓ."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 170
+    },
+    {
+     "linhas": [
+      "PODE SER ACIDENTE",
+      "DE TRAJETO"
+     ],
+     "clip": "onibus_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "EQUIPARADO A",
+      "ACIDENTE DE TRABALHO"
+     ],
+     "clip": "moto_noite_cidade",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Vale também pro trauma. Medo, crise de pânico, não conseguir voltar.",
+   "blocos": [
+    {
+     "linhas": [
+      "VALE PRO TRAUMA"
+     ],
+     "clip": "olho_com_lagrima",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "CRISE DE PÂNICO"
+     ],
+     "clip": "insonia_cama_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Faça o boletim de ocorrência, procure um médico e avise a empresa por escrito.",
+   "blocos": [
+    {
+     "linhas": [
+      "1. BOLETIM",
+      "DE OCORRÊNCIA"
+     ],
+     "clip": "policial_viatura_radio",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "2. MÉDICO"
+     ],
+     "clip": "ambulancia_lateral",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "3. AVISE",
+      "POR ESCRITO"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder o próximo.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 110,
+     "centro": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "legenda": "Fui assaltado indo para o trabalho: é acidente de trabalho?\nEm regra, o acidente no percurso é equiparado a acidente de trabalho (Lei 8.213/91, art. 21, IV, d). Inclui o trauma, se comprovado.\n💬 Já passou por isso? Comenta.\n⚠️ Requisitos: assalto no percurso casa-trabalho, sem desvio relevante por interesse próprio, com boletim de ocorrência e atendimento médico. Indenização paga pela empresa não é automática.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#acidentedetrajeto #assalto #acidentedetrabalho #sindromedopanico",
+ "trilha": "tiktok/nativo/2027-01-09/trilha.wav",
+ "cauda": 0.5
+}

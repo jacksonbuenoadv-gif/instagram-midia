@@ -1,0 +1,177 @@
+{
+ "tema": "Perdi o dedo na máquina: quais os direitos?",
+ "base_legal": "Lei 8.213/91, arts. 22 e 118; Código Civil, arts. 949 e 950; NR-12",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Machucou a mão numa máquina? Não volte sem saber disso.",
+   "blocos": [
+    {
+     "linhas": [
+      "MÃO NA",
+      "MÁQUINA?"
+     ],
+     "clip": "serra_fita_luva",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 1,
+     "kicker": "ANTES DE VOLTAR",
+     "tam": 160,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "A empresa tem que emitir a Cáti até o primeiro dia útil seguinte.",
+   "blocos": [
+    {
+     "linhas": [
+      "CAT ATÉ O 1º",
+      "DIA ÚTIL"
+     ],
+     "clip": "enfaixando_punho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Dependendo do afastamento, você pode ter doze meses de estabilidade na volta.",
+   "blocos": [
+    {
+     "linhas": [
+      "PODE TER",
+      "12 MESES"
+     ],
+     "clip": "curativo_mao_corte",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "DE ESTABILIDADE"
+     ],
+     "clip": "maos_massagem_dor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "E se a máquina não tinha proteção, pode caber indenização, inclusive pelo dano estético.",
+   "blocos": [
+    {
+     "linhas": [
+      "MÁQUINA SEM",
+      "PROTEÇÃO?"
+     ],
+     "clip": "torno_mecanico_maos",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "PODE CABER",
+      "INDENIZAÇÃO"
+     ],
+     "clip": "martelo_juiz_batendo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "ATÉ PELA",
+      "MARCA QUE FICOU"
+     ],
+     "clip": "mao_enfaixada_homem",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Anote quem viu e como a máquina estava no dia. Ela pode ser consertada depois.",
+   "blocos": [
+    {
+     "linhas": [
+      "ANOTE QUEM VIU"
+     ],
+     "clip": "metalurgico_torno",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "PODEM",
+      "CONSERTAR DEPOIS"
+     ],
+     "clip": "fabrica_cnc_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder o próximo.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 110,
+     "centro": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "legenda": "Perdi o dedo ou machuquei a mão na máquina: quais os meus direitos?\nCAT, possível estabilidade de 12 meses e, havendo falha da empresa, indenização (Lei 8.213/91, arts. 22 e 118).\n💬 Comenta MÁQUINA se você trabalha com uma.\n⚠️ Requisitos: aconteceu a serviço, com lesão comprovada. Estabilidade: em regra, afastamento acima de 15 dias. Indenização exige dano e falha ou atividade de risco da empresa.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#acidentedetrabalho #amputacao #acidentecommaquina #nr12",
+ "trilha": "tiktok/nativo/2027-01-10/trilha.wav",
+ "cauda": 0.5
+}

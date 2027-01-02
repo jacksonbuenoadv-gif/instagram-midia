@@ -1,0 +1,209 @@
+{
+ "tema": "Acidente por culpa do empregado é acidente de trabalho?",
+ "base_legal": "Lei 8.213/91, arts. 19 e 22; art. 118; Código Civil, art. 945",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Se machucou no trabalho e a empresa disse que a culpa foi sua? Escuta.",
+   "blocos": [
+    {
+     "linhas": [
+      "A CULPA",
+      "FOI",
+      "SUA?"
+     ],
+     "clip": "mao_curativo_repouso",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "A EMPRESA NÃO TE CONTA",
+     "tam": 160,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Mesmo com um erro seu, continua sendo acidente de trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "MESMO COM",
+      "ERRO SEU"
+     ],
+     "clip": "operaria_obra_luva",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "É ACIDENTE",
+      "DE TRABALHO"
+     ],
+     "clip": "corredor_centro_cirurgico",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "A empresa tem que emitir a Cáti, e a estabilidade pode existir do mesmo jeito.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEM QUE EMITIR",
+      "A CAT"
+     ],
+     "clip": "organizando_papeis_trabalho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "E PODE TER",
+      "ESTABILIDADE"
+     ],
+     "clip": "assinatura_papel_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "A indenização é outra história. Sua culpa pode diminuir o valor.",
+   "blocos": [
+    {
+     "linhas": [
+      "INDENIZAÇÃO É",
+      "OUTRA HISTÓRIA"
+     ],
+     "clip": "martelo_juiz_batendo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "SUA CULPA",
+      "PODE DIMINUIR"
+     ],
+     "clip": "martelo_mesa_pb",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Mas se faltou treinamento, proteção ou tinha pressa demais, a empresa também responde.",
+   "blocos": [
+    {
+     "linhas": [
+      "FALTOU",
+      "TREINAMENTO?"
+     ],
+     "clip": "fabrica_operario_inspecao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "FALTOU",
+      "PROTEÇÃO?"
+     ],
+     "clip": "torno_engrenagem_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "PRESSA",
+      "DEMAIS?"
+     ],
+     "clip": "chefe_gritando_reuniao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Não assine nada assumindo a culpa antes de entender isso.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO ASSINE",
+      "ASSUMINDO A CULPA"
+     ],
+     "clip": "papeis_na_mesa_cobranca",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Me segue pra não perder o próximo.",
+   "blocos": [
+    {
+     "linhas": [
+      "ME SEGUE",
+      "PRA MAIS"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1,
+     "tam": 110,
+     "centro": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "legenda": "Me machuquei no trabalho e disseram que a culpa foi minha. E agora?\nContinua sendo acidente de trabalho. A culpa pode reduzir ou afastar a indenização, conforme o caso.\n💬 Já tentaram jogar a culpa em você? Comenta.\n⚠️ Requisitos: aconteceu no serviço e há prova (atendimento médico, testemunhas). Indenização exige dano e falha ou atividade de risco da empresa; culpa só do empregado pode afastá-la. Estabilidade: em regra, afastamento acima de 15 dias.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#acidentedetrabalho #cat #direitodotrabalhador #segurancadotrabalho",
+ "trilha": "tiktok/nativo/2027-01-06/trilha.wav",
+ "cauda": 0.5
+}

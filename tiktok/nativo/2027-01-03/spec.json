@@ -1,19 +1,19 @@
 {
- "tema": "Voltei do acidente: a empresa pode me demitir?",
+ "tema": "Caiu de moto indo trabalhar: o que fazer no mesmo dia",
  "serie": "Caiu de moto indo trabalhar",
- "parte": "PARTE 3/3",
+ "parte": "PARTE 2/3",
  "voz": "Gemini Daro (AI Studio, sintética: ligar 'Conteúdo gerado por IA')",
- "base_legal": "Lei 8.213/91, art. 118; Súmula 378 do TST",
+ "base_legal": "Lei 8.213/91, art. 22 (CAT)",
  "frases": [
   {
-   "fala": "A empresa pode te mandar embora depois que você volta do acidente?",
+   "fala": "Caiu de moto indo trabalhar?",
    "blocos": [
     {
      "linhas": [
-      "PODE TE",
-      "DEMITIR?"
+      "CAIU DE",
+      "MOTO?"
      ],
-     "clip": "arrumando_caixa_mesa",
+     "clip": "moto_alagamento",
      "ini": 1.0,
      "zoom": [
       1.1,
@@ -21,33 +21,131 @@
      ],
      "estilo": "capa",
      "destaque": 0,
-     "kicker": "VOLTOU DO ACIDENTE?",
+     "kicker": "FAÇA ISSO NO MESMO DIA",
      "tam": 165,
      "y": 1090
-    },
-    {
-     "linhas": [
-      "DEPOIS QUE VOCÊ",
-      "VOLTA DO ACIDENTE"
-     ],
-     "clip": "tornozelo_imobilizado",
-     "ini": 2.0,
-     "zoom": [
-      1.15,
-      1.3
-     ]
     }
    ]
   },
   {
-   "fala": "Muita gente acha que sim. Cuidado.",
+   "fala": "Faz isso no mesmo dia.",
    "blocos": [
     {
      "linhas": [
-      "MUITA GENTE",
-      "ACHA QUE SIM"
+      "FAZ ISSO",
+      "NO MESMO DIA"
      ],
-     "clip": "reacao_surpresa_mulher",
+     "clip": "ambulancia_lateral",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro: vai no médico e fala que você estava indo pro trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "1. VÁ AO MÉDICO"
+     ],
+     "clip": "medico_consulta",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "E FALE: EU ESTAVA",
+      "INDO PRO TRABALHO"
+     ],
+     "clip": "medico_conversa_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Isso tem que ficar anotado no prontuário.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEM QUE ESTAR",
+      "NO PRONTUÁRIO"
+     ],
+     "clip": "medica_exames_papel",
+     "ini": 2.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Segundo: avisa a empresa por escrito, pode ser no WhatsApp.",
+   "blocos": [
+    {
+     "linhas": [
+      "2. AVISE A EMPRESA",
+      "POR ESCRITO"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "PODE SER",
+      "NO WHATSAPP"
+     ],
+     "clip": "choque_olhando_celular",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Terceiro: tira foto da moto, do local, do machucado, e guarda o nome de quem viu.",
+   "blocos": [
+    {
+     "linhas": [
+      "3. FOTO DA MOTO",
+      "E DO LOCAL"
+     ],
+     "clip": "moto_retrovisor_rua",
+     "ini": 2.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "FOTO DO",
+      "MACHUCADO"
+     ],
+     "clip": "curativo_mao_corte",
      "ini": 1.0,
      "zoom": [
       1.06,
@@ -56,7 +154,55 @@
     },
     {
      "linhas": [
-      "CUIDADO."
+      "NOME DE",
+      "QUEM VIU"
+     ],
+     "clip": "pedestres_faixa_semaforo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Teve polícia ou socorro? Pega o boletim de ocorrência e o registro do atendimento.",
+   "blocos": [
+    {
+     "linhas": [
+      "TEVE POLÍCIA",
+      "OU SOCORRO?"
+     ],
+     "clip": "viatura_policia_rua",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "PEGUE O BOLETIM",
+      "E O ATENDIMENTO"
+     ],
+     "clip": "maca_ambulancia",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "E a CAT?",
+   "blocos": [
+    {
+     "linhas": [
+      "E A CAT?"
      ],
      "clip": "COR:#0f1624",
      "ini": 1.0,
@@ -65,70 +211,37 @@
       1.0
      ],
      "destaque": 0,
-     "tam": 180
+     "tam": 170
     }
    ]
   },
   {
-   "fala": "Se o acidente te deixou afastado por mais de quinze dias,",
+   "fala": "A empresa tem até o primeiro dia útil seguinte pra fazer.",
    "blocos": [
     {
      "linhas": [
-      "AFASTADO MAIS",
-      "DE 15 DIAS"
+      "ATÉ O 1º DIA",
+      "ÚTIL SEGUINTE"
      ],
-     "clip": "paciente_leito_hospital",
+     "clip": "relogio_escuro",
      "ini": 1.0,
      "zoom": [
       1.06,
       1.18
      ],
-     "destaque": 1
+     "destaque": 0
     }
    ]
   },
   {
-   "fala": "e ele é reconhecido como acidente de trabalho,",
+   "fala": "Se ela não fizer, você mesmo pode registrar.",
    "blocos": [
     {
      "linhas": [
-      "E É ACIDENTE",
-      "DE TRABALHO?"
+      "A EMPRESA",
+      "NÃO FEZ?"
      ],
-     "clip": "medico_paciente_mascara",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 1
-    }
-   ]
-  },
-  {
-   "fala": "em regra você tem doze meses de emprego garantido depois que o afastamento acaba, salvo justa causa.",
-   "blocos": [
-    {
-     "linhas": [
-      "EM REGRA:",
-      "12 MESES",
-      "DE EMPREGO"
-     ],
-     "clip": "reforma_trabalhador_macacao",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 1,
-     "tam": 120
-    },
-    {
-     "linhas": [
-      "DEPOIS QUE O",
-      "AFASTAMENTO ACABA"
-     ],
-     "clip": "despertador_close",
+     "clip": "chefe_telefone_papel",
      "ini": 1.0,
      "zoom": [
       1.06,
@@ -137,10 +250,10 @@
     },
     {
      "linhas": [
-      "SALVO",
-      "JUSTA CAUSA"
+      "VOCÊ MESMO",
+      "PODE REGISTRAR"
      ],
-     "clip": "papeis_na_mesa_cobranca",
+     "clip": "assinatura_papel_close",
      "ini": 1.0,
      "zoom": [
       1.06,
@@ -151,123 +264,32 @@
    ]
   },
   {
-   "fala": "Artigo cento e dezoito da Lei oito mil duzentos e treze.",
+   "fala": "Na parte três eu te conto o que pode segurar o seu emprego.",
    "blocos": [
     {
      "linhas": [
-      "LEI 8.213/91",
-      "ARTIGO 118"
+      "PARTE 3:",
+      "O QUE PODE SEGURAR",
+      "SEU EMPREGO"
      ],
-     "clip": "assinatura_documento_mesa",
-     "ini": 6.0,
+     "clip": "demitido_caixa_pertences",
+     "ini": 1.0,
      "zoom": [
-      1.2,
-      1.32
+      1.06,
+      1.18
      ],
-     "destaque": 1
+     "destaque": 2,
+     "tam": 100
     }
    ]
   },
   {
-   "fala": "E indenização? No acidente de caminho, ela não é automática:",
-   "blocos": [
-    {
-     "linhas": [
-      "E INDENIZAÇÃO?"
-     ],
-     "clip": "contando_notas_caixa",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 0
-    },
-    {
-     "linhas": [
-      "NO TRAJETO, NÃO",
-      "É AUTOMÁTICA"
-     ],
-     "clip": "avenida_taxis_moto",
-     "ini": 3.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 1
-    }
-   ]
-  },
-  {
-   "fala": "depende de a empresa ter responsabilidade, por exemplo quando a moto é usada no serviço.",
-   "blocos": [
-    {
-     "linhas": [
-      "DEPENDE DA",
-      "RESPONSABILIDADE",
-      "DA EMPRESA"
-     ],
-     "clip": "chefe_telefone_papel",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "tam": 105
-    },
-    {
-     "linhas": [
-      "EX.: MOTO USADA",
-      "NO SERVIÇO"
-     ],
-     "clip": "motoboy_pacote_moto",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 1
-    }
-   ]
-  },
-  {
-   "fala": "E tem prazo na Justiça: se passar, você pode perder o direito.",
-   "blocos": [
-    {
-     "linhas": [
-      "TEM PRAZO",
-      "NA JUSTIÇA"
-     ],
-     "clip": "martelo_juiz_batendo",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 0
-    },
-    {
-     "linhas": [
-      "SE PASSAR, PODE",
-      "PERDER O DIREITO"
-     ],
-     "clip": "relogio_escuro",
-     "ini": 1.0,
-     "zoom": [
-      1.06,
-      1.18
-     ],
-     "destaque": 1
-    }
-   ]
-  },
-  {
-   "fala": "Me segue.",
+   "fala": "Me segue pra não perder.",
    "blocos": [
     {
      "linhas": [
       "ME SEGUE",
-      "PARA MAIS"
+      "PRA NÃO PERDER"
      ],
      "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
      "ini": 1.0,
@@ -285,27 +307,28 @@
    ]
   }
  ],
- "legenda": "Voltei do acidente de trabalho: a empresa pode me demitir?\nEm regra, quem ficou afastado por mais de 15 dias por acidente de trabalho tem 12 meses de estabilidade após o fim do afastamento, salvo justa causa (Lei 8.213/91, art. 118; Súmula 378 do TST). No acidente de trajeto, a indenização não é automática. Há prazo na Justiça.\n💬 Comente VOLTEI se você já passou por isso.\n▶️ Parte 3/3 · Siga @jacksonbueno.adv.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#estabilidade #acidentedetrabalho #demissao #motoboy #direitodotrabalhador",
+ "legenda": "Caiu de moto indo trabalhar? O que fazer no mesmo dia\n1) Vá ao médico e diga que estava indo para o trabalho. 2) Avise a empresa por escrito. 3) Fotografe a moto, o local e o machucado e anote testemunhas. A empresa deve emitir a CAT até o 1º dia útil seguinte; se não emitir, você pode registrar (Lei 8.213/91, art. 22).\n📌 Salve este vídeo. Comente CAT se a empresa não quis fazer.\n▶️ Parte 2/3 · Siga @jacksonbueno.adv para a parte 3 amanhã.\n⚠️ Vale quando: o acidente foi no percurso entre casa e trabalho, sem desvio relevante por interesse próprio, e há prova (atendimento médico no dia, testemunhas). Estabilidade: em regra, afastamento acima de 15 dias.\nSe é o seu caso, me chama no WhatsApp do perfil.\n👨‍⚖️ Dr. Jackson Bueno · advogado de acidente de trabalho e doença ocupacional · BH/MG e todo o Brasil · WhatsApp no perfil\n#acidentedetrajeto #acidentedetrabalho #motoboy #cat #direitodotrabalhador",
  "trilha": "tiktok/nativo/2027-01-03/trilha.wav",
  "inicios": [
   0,
-  1.8,
-  3.65,
-  5.0,
-  5.65,
-  8.75,
-  11.1,
-  14.4,
-  16.15,
-  17.45,
-  20.9,
-  22.25,
-  24.7,
-  27.25,
-  30.15,
-  31.65,
-  34.15
+  1.55,
+  3.05,
+  5.4,
+  7.1,
+  9.3,
+  11.55,
+  12.95,
+  15.85,
+  16.9,
+  17.8,
+  19.3,
+  22.45,
+  23.2,
+  26.2,
+  27.2,
+  28.85,
+  32.2
  ],
- "cauda": 0.3,
- "tecnicas": "pergunta de medo de perda, crença corrigida, condição e número concreto, autoridade, urgência sem alarme, gancho da próxima série"
+ "cauda": 0.5,
+ "tecnicas": "laço aberto, lista numerada, instrução salvável, terceiro laço (emprego), comando com razão"
 }
