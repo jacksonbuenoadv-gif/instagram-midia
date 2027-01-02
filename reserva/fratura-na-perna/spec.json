@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-05",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-retrato-terno.jpg",
+   "pos": "50% 0%",
+   "sticker": "FRATURA NO SERVIÇO?",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "==Quebrei a perna== no trabalho: quais são meus direitos?",
+   "chip": "1 minuto de leitura · fratura no trabalho",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "bone",
+   "kicker": "RESPOSTA CURTA",
+   "big": "CINCO",
+   "big_label": "direitos para conferir.",
+   "paragraphs": [
+    "CAT, benefício do INSS, FGTS no afastamento, **12 meses de emprego** e indenização.",
+    "Nem todos dependem de **culpa da empresa**."
+   ],
+   "src": "Leis 8.213/91 e 8.036/90",
+   "next": "Quem paga o quê?"
+  },
+  {
+   "type": "cards",
+   "title": "INSS e empresa: ==quem paga o quê==?",
+   "cards": [
+    {
+     "code": "INSS",
+     "tag": "não depende de culpa",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Benefício acidentário, do 16º dia em diante"
+      },
+      {
+       "y": 1,
+       "text": "Sem exigir tempo mínimo de contribuição"
+      },
+      {
+       "y": 1,
+       "text": "Auxílio-acidente, se ficar sequela"
+      }
+     ]
+    },
+    {
+     "code": "EMPRESA",
+     "tag": "paga a parte dela",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Os 15 primeiros dias parados"
+      },
+      {
+       "y": 1,
+       "text": "FGTS durante o afastamento acidentário"
+      },
+      {
+       "y": 1,
+       "text": "Indenização, se for responsável"
+      }
+     ]
+    }
+   ],
+   "tip": "INSS não impede de cobrar a empresa.",
+   "next": "Que indenização é essa?"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "hand-coins",
+   "kicker": "INDENIZAÇÃO",
+   "title": "O que dá para ==pedir==?",
+   "intro": "Se a empresa for responsável pelo acidente:",
+   "items": [
+    {
+     "icon": "heart-crack",
+     "b": "Dano moral",
+     "span": "pela dor e pelo que você passou."
+    },
+    {
+     "icon": "scan-face",
+     "b": "Dano estético",
+     "span": "cicatriz, perna torta, jeito de andar."
+    },
+    {
+     "icon": "calendar-clock",
+     "b": "Pensão",
+     "span": "se você perdeu força ou capacidade."
+    }
+   ],
+   "src": "CC, arts. 949 e 950; STJ, Súmula 387",
+   "next": "O que fazer nos primeiros dias"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "PRIMEIROS DIAS",
+   "title": "Não deixe ==para depois==:",
+   "options": [
+    {
+     "icon": "hospital",
+     "b": "Conte como foi no hospital",
+     "span": "Diga que foi no trabalho. Isso fica no prontuário e vira prova."
+    },
+    {
+     "icon": "file-text",
+     "b": "Cobre a CAT",
+     "span": "A empresa deve fazer até o 1º dia útil seguinte (Lei 8.213/91, art. 22)."
+    }
+   ],
+   "warn": "A empresa não fez a CAT? Você, o médico ou o sindicato podem registrar.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem ==quebrou a perna==",
+   "items": [
+    {
+     "icon": "camera",
+     "t": "Fotos do local",
+     "small": "piso, escada, máquina, falta de proteção"
+    },
+    {
+     "icon": "users",
+     "t": "Nome de quem viu",
+     "small": "colegas que estavam perto"
+    },
+    {
+     "icon": "hospital",
+     "t": "Prontuário e raio-X",
+     "small": "peça a cópia no hospital"
+    },
+    {
+     "icon": "receipt",
+     "t": "Recibos",
+     "small": "remédio, fisioterapia e transporte"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "ESTABILIDADE",
+     "text": "12 meses de garantia no emprego depois do fim do benefício acidentário (Lei 8.213/91, art. 118)."
+    },
+    {
+     "icon": "activity",
+     "label": "SEQUELA",
+     "text": "Se reduzir a capacidade para o trabalho, pode caber auxílio-acidente (Lei 8.213/91, art. 86)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Fratura no serviço é **acidente de trabalho**.",
+    "INSS e empresa pagam coisas **diferentes**.",
+    "Ficou sequela? Pode caber **auxílio-acidente e pensão**.",
+    "Guarde **fotos, prontuário e CAT**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem se acidentou",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "==Quebrou== um osso no trabalho?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-04",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-escritorio-com-caneta.jpg",
+   "pos": "50% 0%",
+   "sticker": "DEMITIDO DOENTE?",
+   "kicker": "DOENÇA DO TRABALHO",
+   "title": "Fui ==demitido doente==. A empresa podia fazer isso?",
+   "chip": "1 minuto de leitura · demissão e doença",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "circle-help",
+   "kicker": "RESPOSTA CURTA",
+   "big": "DEPENDE",
+   "big_label": "da causa da doença.",
+   "paragraphs": [
+    "Se o trabalho **causou ou piorou** a doença, você pode ter 12 meses de garantia no emprego.",
+    "Se a doença é **grave e gera preconceito**, a demissão se presume discriminatória."
+   ],
+   "src": "TST, Tema 125 e Súmula 443",
+   "next": "Veja em qual lado você está"
+  },
+  {
+   "type": "cards",
+   "title": "Quando a demissão ==pode cair==?",
+   "cards": [
+    {
+     "code": "PODE CAIR",
+     "tag": "vale analisar já",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Trabalho causou ou piorou a doença"
+      },
+      {
+       "y": 1,
+       "text": "Doença grave que gera preconceito"
+      },
+      {
+       "y": 1,
+       "text": "Demissão durante o benefício do INSS"
+      }
+     ]
+    },
+    {
+     "code": "EM REGRA, VALE",
+     "tag": "mas confira antes",
+     "ok": false,
+     "items": [
+      {
+       "y": 0,
+       "text": "Doença sem ligação com o trabalho"
+      },
+      {
+       "y": 0,
+       "text": "Sem estabilidade nem afastamento"
+      },
+      {
+       "y": 1,
+       "text": "Estava de atestado? Analise o caso"
+      }
+     ]
+    }
+   ],
+   "tip": "Exame de saída \"apto\" não encerra o caso.",
+   "next": "E se eu descobri só depois?"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "search",
+   "kicker": "DESCOBRI DEPOIS",
+   "title": "Saí e ==só depois== soube. Perdi?",
+   "intro": "Não necessariamente. O TST já decidiu que não é obrigatório:",
+   "items": [
+    {
+     "icon": "calendar-x",
+     "b": "Ter ficado 15 dias afastado",
+     "span": "se a ligação com o trabalho for provada depois."
+    },
+    {
+     "icon": "file-x",
+     "b": "Ter recebido o B91",
+     "span": "o benefício acidentário do INSS."
+    },
+    {
+     "icon": "link",
+     "b": "O que importa",
+     "span": "provar que a doença veio do trabalho."
+    }
+   ],
+   "src": "TST, Tema 125",
+   "next": "O que dá para pedir"
+  },
+  {
+   "type": "options",
+   "icon": "gavel",
+   "kicker": "NA JUSTIÇA",
+   "title": "O que o juiz ==pode decidir==:",
+   "options": [
+    {
+     "icon": "undo-2",
+     "b": "Voltar ao emprego",
+     "span": "É a reintegração, quando a garantia ainda está valendo."
+    },
+    {
+     "icon": "banknote",
+     "b": "Receber o período",
+     "span": "Quando a volta não é mais possível (TST, Súmula 396)."
+    }
+   ],
+   "warn": "Depende de perícia e das provas. Indenização pela doença é outro pedido.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem foi ==demitido doente==",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "t": "Laudos e exames com data",
+     "small": "de antes e de depois da demissão"
+    },
+    {
+     "icon": "file-text",
+     "t": "Atestados entregues",
+     "small": "e a prova de que a empresa recebeu"
+    },
+    {
+     "icon": "file-check",
+     "t": "Exame de saída (ASO)",
+     "small": "o que o médico escreveu"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagem da demissão",
+     "small": "data e motivo que a empresa deu"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "TST, TEMA 125",
+     "text": "Não exige 15 dias de afastamento nem B91, se a ligação com o trabalho for reconhecida depois."
+    },
+    {
+     "icon": "shield",
+     "label": "SÚMULA 443",
+     "text": "Dispensa de quem tem doença grave que gera estigma se presume discriminatória."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Demissão de doente **depende da causa** da doença.",
+    "Trabalho causou ou piorou? Pode haver **12 meses de garantia**.",
+    "Descobriu depois de sair? **Ainda pode** ter direito.",
+    "Guarde **laudos, atestados e exame de saída**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem foi demitido doente",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Te mandaram embora ==doente==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

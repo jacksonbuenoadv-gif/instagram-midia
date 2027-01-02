@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-07",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-bracos-cruzados.jpg",
+   "pos": "50% 0%",
+   "sticker": "MOTOBOY, PRESTE ATENÇÃO",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Sou ==motoboy== e me acidentei na entrega. Tenho direito?",
+   "chip": "1 minuto de leitura · acidente de moto no trabalho",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "bike",
+   "kicker": "RESPOSTA CURTA",
+   "big": "SIM,",
+   "big_label": "se você é empregado.",
+   "paragraphs": [
+    "Acidente fazendo entrega é **acidente de trabalho**, mesmo longe da empresa.",
+    "Sem carteira assinada? Dá para pedir o **reconhecimento do vínculo** primeiro."
+   ],
+   "src": "Lei 8.213/91, arts. 19 e 21, IV",
+   "next": "E se a culpa foi do outro carro?"
+  },
+  {
+   "type": "cards",
+   "title": "A empresa ==responde== pelo acidente?",
+   "cards": [
+    {
+     "code": "PODE SIM",
+     "tag": "mesmo sem ter batido em você",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Moto todo dia é atividade de risco"
+      },
+      {
+       "y": 1,
+       "text": "Pressa e meta de entrega exigidas"
+      },
+      {
+       "y": 1,
+       "text": "Moto sem manutenção"
+      }
+     ]
+    },
+    {
+     "code": "CUIDADO",
+     "tag": "isso enfraquece o caso",
+     "ok": false,
+     "items": [
+      {
+       "y": 0,
+       "text": "Culpa só do motoboy"
+      },
+      {
+       "y": 0,
+       "text": "Sem prova de que estava trabalhando"
+      },
+      {
+       "y": 1,
+       "text": "Boletim e mensagens ajudam"
+      }
+     ]
+    }
+   ],
+   "tip": "Em atividade de risco, a empresa pode responder mesmo sem culpa (STF, Tema 932).",
+   "next": "O que mais é seu por lei"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "list-checks",
+   "kicker": "SEUS DIREITOS",
+   "title": "O que o motoboy ==pode cobrar==?",
+   "intro": "Com carteira, ou com o vínculo reconhecido:",
+   "items": [
+    {
+     "icon": "flame",
+     "b": "Adicional de periculosidade",
+     "span": "trabalho em moto é atividade perigosa por lei."
+    },
+    {
+     "icon": "shield",
+     "b": "12 meses de emprego",
+     "span": "depois do benefício acidentário do INSS."
+    },
+    {
+     "icon": "hand-coins",
+     "b": "Indenização",
+     "span": "se a empresa for responsável."
+    }
+   ],
+   "src": "CLT, art. 193, § 4º; Lei 8.213/91, art. 118",
+   "next": "Na hora do acidente, faça isto"
+  },
+  {
+   "type": "options",
+   "icon": "siren",
+   "kicker": "NA HORA",
+   "title": "Bateu na entrega? ==Faça isto==:",
+   "options": [
+    {
+     "icon": "file-text",
+     "b": "Boletim de ocorrência",
+     "span": "Diga que estava trabalhando, para quem e qual era a entrega."
+    },
+    {
+     "icon": "smartphone",
+     "b": "Tire print de tudo",
+     "span": "Pedido, rota, horário e a conversa com a empresa."
+    }
+   ],
+   "warn": "A empresa não fez a CAT? Você, o médico ou o sindicato podem registrar.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem ==se acidentou de moto==",
+   "items": [
+    {
+     "icon": "smartphone",
+     "t": "Prints da entrega",
+     "small": "hora, endereço e quem mandou"
+    },
+    {
+     "icon": "file-text",
+     "t": "Boletim de ocorrência",
+     "small": "com a informação de que era serviço"
+    },
+    {
+     "icon": "hospital",
+     "t": "Prontuário do hospital",
+     "small": "e a cópia dos exames"
+    },
+    {
+     "icon": "users",
+     "t": "Testemunhas",
+     "small": "quem viu e quem trabalhava com você"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "STF, TEMA 932",
+     "text": "Em atividade que expõe o trabalhador a risco especial, a empresa pode responder mesmo sem culpa."
+    },
+    {
+     "icon": "bike",
+     "label": "PERIGO",
+     "text": "São perigosas as atividades de trabalhador em motocicleta (CLT, art. 193, § 4º)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "Acidente na entrega é **acidente de trabalho**.",
+    "Moto é **atividade de risco**: a empresa pode responder.",
+    "Confira **CAT, periculosidade e 12 meses de emprego**.",
+    "Guarde **prints e boletim**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para um motoboy",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Se acidentou ==fazendo entrega==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

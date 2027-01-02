@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-03",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-gravata-bracos-cruzados.jpg",
+   "pos": "50% 0%",
+   "sticker": "NÃO ASSINE ANTES DE LER",
+   "kicker": "ACIDENTE DE TRABALHO",
+   "title": "Me acidentei e a empresa quer que eu ==peça as contas==. E agora?",
+   "chip": "1 minuto de leitura · pressão para pedir demissão",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "hand",
+   "kicker": "RESPOSTA CURTA",
+   "big": "NÃO",
+   "big_label": "peça no impulso.",
+   "paragraphs": [
+    "Quem pede demissão, em regra, **fica sem** a multa de 40%, sem o saque do FGTS e sem o seguro-desemprego.",
+    "E pode abrir mão da **garantia de 12 meses** no emprego."
+   ],
+   "src": "Leis 8.036/90, 7.998/90 e 8.213/91, art. 118",
+   "next": "Existe outro caminho para sair"
+  },
+  {
+   "type": "cards",
+   "title": "Dois jeitos de ==sair==. Qual a diferença?",
+   "cards": [
+    {
+     "code": "PEDIR CONTAS",
+     "tag": "você sai por vontade própria",
+     "ok": false,
+     "items": [
+      {
+       "y": 0,
+       "text": "Sem multa de 40% do FGTS"
+      },
+      {
+       "y": 0,
+       "text": "Sem saque do FGTS, em regra"
+      },
+      {
+       "y": 0,
+       "text": "Sem seguro-desemprego"
+      }
+     ]
+    },
+    {
+     "code": "INDIRETA",
+     "tag": "a empresa errou e a Justiça reconhece",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Verbas como se fosse dispensado"
+      },
+      {
+       "y": 1,
+       "text": "Vale para falta grave da empresa"
+      },
+      {
+       "y": 1,
+       "text": "Precisa de prova"
+      }
+     ]
+    }
+   ],
+   "tip": "O nome é rescisão indireta (CLT, art. 483).",
+   "next": "Você está sendo pressionado?"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "triangle-alert",
+   "kicker": "SINAIS DE PRESSÃO",
+   "title": "Isso acontece ==com você==?",
+   "intro": "Depois do acidente ou da cirurgia, a empresa começa a:",
+   "items": [
+    {
+     "icon": "arrow-down-right",
+     "b": "Mudar para serviço pior",
+     "span": "tirou da sua função sem explicar."
+    },
+    {
+     "icon": "weight",
+     "b": "Exigir o que o médico proibiu",
+     "span": "mandou pegar peso com restrição médica."
+    },
+    {
+     "icon": "user-x",
+     "b": "Isolar ou humilhar",
+     "span": "para você desistir sozinho."
+    }
+   ],
+   "src": "CLT, art. 483",
+   "next": "A lei te dá dois escudos"
+  },
+  {
+   "type": "options",
+   "icon": "shield",
+   "kicker": "SUA PROTEÇÃO",
+   "title": "O que pode ==proteger== você:",
+   "options": [
+    {
+     "icon": "calendar-check",
+     "b": "12 meses de emprego",
+     "span": "Garantia depois do benefício acidentário do INSS (Lei 8.213/91, art. 118)."
+    },
+    {
+     "icon": "users",
+     "b": "Assistência do sindicato",
+     "span": "Quem tem estabilidade só pede demissão com essa assistência (CLT, art. 500)."
+    }
+   ],
+   "warn": "Não pare de ir trabalhar sem orientação: a empresa pode alegar abandono.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas de quem está sendo ==pressionado==",
+   "items": [
+    {
+     "icon": "file-text",
+     "t": "Restrição do médico",
+     "small": "o papel que diz o que você não pode fazer"
+    },
+    {
+     "icon": "message-square",
+     "t": "Mensagens da chefia",
+     "small": "ordens, cobranças e mudança de função"
+    },
+    {
+     "icon": "notebook-pen",
+     "t": "Anotação do dia a dia",
+     "small": "data, o que falaram e quem viu"
+    },
+    {
+     "icon": "file-check",
+     "t": "CAT e papéis do INSS",
+     "small": "mostram o acidente e o tipo de benefício"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "FALTA DA EMPRESA",
+     "text": "Exigir serviço acima das suas forças ou tratar com rigor excessivo pode gerar rescisão indireta (CLT, art. 483)."
+    },
+    {
+     "icon": "shield",
+     "label": "ESTABILIDADE",
+     "text": "12 meses de garantia depois do fim do benefício acidentário (Lei 8.213/91, art. 118)."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "**Não peça as contas** no impulso: você pode perder direitos.",
+    "Empresa errou? Pode caber **rescisão indireta**.",
+    "Acidentado pode ter **12 meses de garantia** no emprego.",
+    "Guarde **restrição médica e mensagens**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem está sofrendo pressão",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Estão te ==forçando a sair==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}

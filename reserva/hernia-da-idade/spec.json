@@ -1,0 +1,202 @@
+{
+ "oab": "OAB/MG 211.217",
+ "story": true,
+ "video_cover": true,
+ "seed": "2027-01-08",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "fotos/jackson-sala-reuniao.jpg",
+   "pos": "50% 0%",
+   "sticker": "DISSERAM QUE É DA IDADE?",
+   "kicker": "DOENÇA DO TRABALHO",
+   "title": "A empresa disse que minha hérnia é ==da idade==. Perco o direito?",
+   "chip": "1 minuto de leitura · doença degenerativa e trabalho",
+   "next": "A resposta está no próximo slide"
+  },
+  {
+   "type": "big",
+   "bg": "gold",
+   "icon": "spline",
+   "kicker": "RESPOSTA CURTA",
+   "big": "NÃO",
+   "big_label": "necessariamente.",
+   "paragraphs": [
+    "Se o trabalho **piorou** a doença, a empresa pode ter que indenizar.",
+    "O trabalho não precisa ser a única causa. Basta ter **contribuído**."
+   ],
+   "src": "Lei 8.213/91, art. 21, I",
+   "next": "Isso tem nome, e o TST aceita"
+  },
+  {
+   "type": "cards",
+   "title": "\"É desgaste.\" E ==agora==?",
+   "cards": [
+    {
+     "code": "TEM CHANCE",
+     "tag": "o trabalho contribuiu",
+     "ok": true,
+     "items": [
+      {
+       "y": 1,
+       "text": "Peso, repetição ou postura ruim"
+      },
+      {
+       "y": 1,
+       "text": "Trabalhava bem antes e piorou lá"
+      },
+      {
+       "y": 1,
+       "text": "Colegas com o mesmo problema"
+      }
+     ]
+    },
+    {
+     "code": "FICA DIFÍCIL",
+     "tag": "nada liga ao serviço",
+     "ok": false,
+     "items": [
+      {
+       "y": 0,
+       "text": "Nenhum esforço no trabalho"
+      },
+      {
+       "y": 0,
+       "text": "Mesma dor, sem piora, há anos"
+      },
+      {
+       "y": 1,
+       "text": "Só a perícia define"
+      }
+     ]
+    }
+   ],
+   "tip": "O nome disso é concausa: mais de uma causa para a mesma doença.",
+   "next": "O que a empresa costuma dizer"
+  },
+  {
+   "type": "list",
+   "bg": "light",
+   "icon": "message-square-quote",
+   "kicker": "O QUE ELES DIZEM",
+   "title": "Três frases para ==não aceitar==",
+   "intro": "Nenhuma delas, sozinha, acaba com o seu direito:",
+   "items": [
+    {
+     "icon": "calendar",
+     "b": "\"Isso é da idade\"",
+     "span": "o que importa é se o trabalho piorou."
+    },
+    {
+     "icon": "file-question",
+     "b": "\"Você já entrou assim\"",
+     "span": "o exame de entrada mostra como você chegou."
+    },
+    {
+     "icon": "circle-slash",
+     "b": "\"O INSS deu doença comum\"",
+     "span": "a Justiça do Trabalho faz a própria perícia."
+    }
+   ],
+   "src": "Lei 8.213/91, art. 21, I; jurisprudência do TST",
+   "next": "Como virar esse jogo"
+  },
+  {
+   "type": "options",
+   "icon": "swords",
+   "kicker": "COMO PROVAR",
+   "title": "Mostre o ==antes e o depois==:",
+   "options": [
+    {
+     "icon": "log-in",
+     "b": "Antes",
+     "span": "Exame de entrada apto, sem dor e sem afastamento."
+    },
+    {
+     "icon": "trending-down",
+     "b": "Depois",
+     "span": "Exames piorando, atestados e o serviço que você fazia todo dia."
+    }
+   ],
+   "warn": "Nunca esconda doença antiga: contada do jeito certo, ela não acaba com o caso.",
+   "next": "O que você precisa guardar"
+  },
+  {
+   "type": "checklist",
+   "bg": "light",
+   "icon": "clipboard-check",
+   "sticker": "SALVE ESTA LISTA",
+   "kicker": "O QUE GUARDAR",
+   "title": "Provas contra o ==\"é da idade\"==",
+   "items": [
+    {
+     "icon": "file-check",
+     "t": "Exame de entrada (ASO)",
+     "small": "mostra que você chegou apto"
+    },
+    {
+     "icon": "stethoscope",
+     "t": "Exames em ordem de data",
+     "small": "para ver a piora ano a ano"
+    },
+    {
+     "icon": "weight",
+     "t": "Como era o serviço",
+     "small": "peso, altura, repetição e horas"
+    },
+    {
+     "icon": "users",
+     "t": "Colegas que viram",
+     "small": "e quem também adoeceu lá"
+    }
+   ],
+   "next": "E o prazo? Não deixe passar"
+  },
+  {
+   "type": "facts",
+   "icon": "scale",
+   "kicker": "BASE LEGAL E PRAZO",
+   "title": "O que a lei ==diz==",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "CONCAUSA",
+     "text": "Vale como acidente do trabalho o que contribuiu diretamente, mesmo sem ser a única causa (Lei 8.213/91, art. 21, I)."
+    },
+    {
+     "icon": "landmark",
+     "label": "TST",
+     "text": "Já reconheceu a responsabilidade da empresa por hérnia de disco agravada pelo serviço."
+    },
+    {
+     "icon": "hourglass",
+     "label": "PRAZO",
+     "text": "Regra geral de **5 anos** durante o contrato e até **2 anos** depois de sair da empresa, com exceções (CF, art. 7º, XXIX). Consulte logo.",
+     "key": true
+    }
+   ],
+   "next": "O resumo para salvar"
+  },
+  {
+   "type": "summary",
+   "bg": "gold",
+   "title": "Resumo em ==10 segundos==",
+   "items": [
+    "\"É da idade\" **não encerra** o seu caso.",
+    "Se o trabalho **piorou**, pode haver indenização.",
+    "Mostre o **antes e o depois**, com exames.",
+    "Guarde **ASO de entrada e exames**. Existe **prazo**: consulte logo."
+   ],
+   "save": "Salve para consultar depois",
+   "share": "Envie para quem ouviu isso",
+   "next": "Fale comigo no WhatsApp"
+  },
+  {
+   "type": "cta",
+   "photo": "fotos/jackson-mesa-sorrindo_cta.jpg",
+   "title": "Disseram que a sua dor é ==da idade==?",
+   "text": "Me chama no WhatsApp e conte o seu caso. Eu analiso com você.",
+   "follow": "Siga para saber seus direitos"
+  }
+ ]
+}
