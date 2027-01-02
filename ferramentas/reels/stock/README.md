@@ -162,3 +162,9 @@ Regra de uso (14/11/2026): nenhum clipe repetido no mesmo Reels; um clipe só vo
 | idoso_cama_sentado_dor | homem sentado na beira da cama, mão no colchão, de lado | dor ao levantar, coluna, cansaço | 9645554 |
 | costas_nuas_maos_atras | costas de um homem com as mãos atrás, fundo claro | dor nas costas, coluna (capa de dor) | 7117963 |
 | homem_costas_janela | homem de costas em pé perto da janela | coluna, dor, postura | 8313064 |
+| escada_trabalhador_azul | trabalhador subindo escada encostada na casa com ferramenta | queda de escada, altura | 38949053 |
+| escada_muro_tijolo | operário subindo escada de madeira junto ao muro, céu azul | queda de escada, obra | 39665107 |
+| formas_altura_obra | operários montando formas amarelas em altura | altura, obra, queda | 36601739 |
+| tornozelo_dor_grama | mãos segurando o tornozelo dolorido | torção, queda, tornozelo | 7299332 |
+| perna_dor_homem_curvado | homem curvado segurando a perna com dor | dor na perna, queda, lesão | 7299360 |
+| panturrilha_dor_grama | mãos apertando a panturrilha | dor na perna, lesão | 7299361 |
