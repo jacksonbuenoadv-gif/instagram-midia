@@ -168,3 +168,76 @@ Regra de uso (14/11/2026): nenhum clipe repetido no mesmo Reels; um clipe só vo
 | tornozelo_dor_grama | mãos segurando o tornozelo dolorido | torção, queda, tornozelo | 7299332 |
 | perna_dor_homem_curvado | homem curvado segurando a perna com dor | dor na perna, queda, lesão | 7299360 |
 | panturrilha_dor_grama | mãos apertando a panturrilha | dor na perna, lesão | 7299361 |
+| campo_agricultor_plantacao | agricultor andando entre fileiras de plantação | rural, campo, agro | 10041397 |
+| mulher_estresse_maos_cabeca | mulher com as mãos na cabeça na mesa do escritório | estresse, burnout, pressão | 12909004 |
+| mulher_cansada_escritorio | mulher cansada lendo papel na mesa | estresse, trabalho de escritório | 12909006 |
+| armazem_empilhadeira_alta | operador de empilhadeira em armazém com estantes altas | logística, armazém | 16971219 |
+| mina_areia_aerea | vista aérea de mina de areia com esteira | mineração, extração | 17285277 |
+| mina_esteira_aerea | vista aérea de mina com esteira longa | mineração | 17285284 |
+| soldador_agachado_faiscas | soldador agachado com faíscas | solda, metalúrgico | 17786766 |
+| mina_parede_rocha | operário pequeno numa parede de rocha | mineração, pedreira | 18761159 |
+| soldador_estrutura_faiscas | soldador trabalhando dentro de estrutura | solda, espaço confinado | 27212739 |
+| guindaste_por_do_sol | guindaste de obra ao pôr do sol | obra, construção | 28823329 |
+| cozinheiro_trabalhando | cozinheiro preparando pratos | cozinha, restaurante | 29980688 |
+| obra_aerea_cidade | vista aérea de obra grande | construção civil | 30358186 |
+| maquina_corte_industrial | máquina de corte industrial em galpão | indústria, máquina | 30409127 |
+| esteira_laranjas | laranjas em esteira de seleção | indústria de alimentos | 31715274 |
+| esteira_limao_fabrica | limões em esteira de fábrica | indústria de alimentos | 32953312 |
+| esteira_limao_rolos | rolos de esteira com limões | máquina, indústria | 32953313 |
+| esteira_limao_azul | limões caindo numa esteira azul | indústria de alimentos | 32953327 |
+| caixa_limoes_esteira | limões despejados em caixa | indústria | 32953328 |
+| trator_campo_aereo | trator arando campo (vista aérea) | rural, agro | 33132574 |
+| agricultor_motocultivador | agricultor com motocultivador | rural | 34655958 |
+| eletricista_cesto_escada | trabalhador no cesto elevado ao lado de escada | altura, eletricista | 34679312 |
+| operaria_esmerilhadeira | trabalhadora com esmerilhadeira e faíscas | indústria, faíscas | 34771761 |
+| faxina_corredor_branco | funcionária limpando corredor | limpeza | 34786211 |
+| torre_ponte_construcao | torre de ponte em construção com guindastes | obra, altura | 35053223 |
+| bloco_marmore_pedreira | caminhão com bloco de mármore | pedreira, mineração | 35761695 |
+| onibus_cabine_motorista_1 | cabine de ônibus com o motorista dirigindo | motorista de ônibus | 36538095 |
+| onibus_cabine_motorista_2 | cabine de ônibus, motorista e painel | motorista de ônibus | 36538096 |
+| onibus_cabine_motorista_3 | cabine de ônibus, volante e rua | motorista de ônibus | 36538097 |
+| galpao_empilhadeira_caixas | galpão com empilhadeira e caixas | logística | 37651089 |
+| descarregando_container | homem descarregando contêiner | carga e descarga | 37794235 |
+| tecelagem_maquinas | máquinas de tecelagem em fábrica | indústria têxtil | 40360995 |
+| solda_luz_azul | solda com luz azul intensa | solda, olhos | 40491500 |
+| caminhao_pb_estrada | cavalo mecânico em preto e branco | caminhoneiro | 40609000 |
+| estrada_pb_asfalto | estrada em preto e branco | trajeto, estrada | 40912435 |
+| oficina_fumaca_soldador | trabalhador em oficina com fumaça | fumos, oficina | 41111554 |
+| caminhao_estrada_terra | caminhão em estrada de terra | mineração, caminhão | 41466964 |
+| trator_outono_campo | trator no campo no outono | rural | 41656537 |
+| onibus_azul_avenida | ônibus azul e moto na avenida | trânsito, trajeto | 41928371 |
+| medica_radiografia | médica olhando radiografia | exames, laudo | 4352126 |
+| radiografia_coluna_mao | mão apontando radiografia de coluna | coluna, laudo | 5030439 |
+| eletricista_poste_fios | eletricista no poste | altura, eletricidade | 5288339 |
+| medico_tablet_jaleco | médico com tablet | consulta | 5453585 |
+| martelo_juiz_executivo | martelo de juiz com homem ao fundo | justiça | 5637306 |
+| oficina_escura_industrial | oficina industrial escura | indústria | 5846455 |
+| equipe_medica_posando | equipe médica em pé no corredor | hospital | 6130565 |
+| operario_macacao_vermelho | operário de macacão vermelho olhando para cima | indústria, obra | 6196255 |
+| moto_contra_luz | moto contra a luz | motoboy | 6868091 |
+| motoboy_camiseta_vermelha_rua | entregador ao lado da moto | motoboy | 6868092 |
+| casal_notebook_papeis | casal vendo papéis e notebook | contas, documentos | 6962837 |
+| mulher_celular_mesa | mulher mexendo no celular | mensagem | 6964003 |
+| guindastes_cidade_entardecer | guindastes sobre a cidade | obra | 7066709 |
+| ressonancia_homem_sentado | homem sentado junto ao aparelho de ressonância | exames | 7088942 |
+| ressonancia_homem_deitado | paciente deitado para ressonância | exames | 7089361 |
+| ressonancia_tubo | paciente entrando no aparelho | exames | 7089938 |
+| medico_barbudo_exame | médico ao lado da maca de exame | exames | 7089941 |
+| ressonancia_mulher | paciente mulher no exame | exames | 7089944 |
+| motoboy_capacete_oculos | motoboy de capacete e óculos | motoboy | 7362657 |
+| operario_galpao_macacao | homem de macacão em galpão com caixas | indústria | 7464110 |
+| escritorio_homem_celular | homem ao celular no escritório | escritório | 7581268 |
+| homem_pasta_vermelha | homem de terno lendo pasta | escritório | 7581274 |
+| escritorio_chefe_funcionario | chefe e funcionário no escritório | assédio, cobrança | 7591946 |
+| reuniao_tensa_escritorio | reunião tensa no escritório | assédio | 7593321 |
+| mao_assinando_contrato | mãos assinando contrato | contrato | 7735908 |
+| advogada_justica_estatua | mesa de advocacia com estátua da justiça | advogado, justiça | 8061747 |
+| familia_cafe_preocupada | família na mesa da cozinha | família | 8122790 |
+| cozinha_mulher_filha | mulher e filha na cozinha | família | 8122968 |
+| mulher_papeis_calculadora | mulher estressada com papéis e calculadora | contas | 8344351 |
+| medicos_radiografia_cabeca | médicos olhando radiografia | exames | 8460389 |
+| homem_estressado_mesa | homem pensativo na mesa de escritório | estresse | 8731296 |
+| mulher_pensativa_mesa | mulher pensativa na mesa | preocupação | 8731319 |
+| mulher_executiva_sorriso | executiva com caderno | escritório | 8731452 |
+| caderno_mesa_branca | caderno na mesa branca | anotação | 8814707 |
+| headsets_pendurados | fones de atendimento pendurados | telemarketing | 8865593 |
