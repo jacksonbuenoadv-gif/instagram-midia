@@ -60,3 +60,10 @@ palavra-chave, artigo no site, canal no YouTube, avaliações), anote em `dados/
 
 ## Legendas e temas dos vídeos
 Os 7 pontos do texto e a nota de cada tema estão em `dados/regra_pauta.md` (aprovados pelo titular em 25/12/2026).
+
+## PADRÃO VISUAL V4 (ordem do titular, 02/01/2027) — vale para TODOS os vídeos, stories e capas
+- Mantém a identidade do escritório: azul-marinho + dourado, foto do Dr. Jackson, cabeçalho "JACKSON BUENO ADVOGADOS", tela final com WhatsApp. Só pequenas variações.
+- CAPA: identidade antiga melhorada (centrada; etiqueta dourada "DR. JACKSON BUENO · ADVOGADO"; título grande; caixa dourada; "trabalhador, essa é para você"). NÃO copiar capas do Bernardo Duca. Minimalista, contraste alto, simétrica.
+- DINÂMICA INTERNA do vídeo (inspirada no @bernardoduca): clipe em tela cheia escurecido com degradê azul-marinho, fonte condensada (Anton) em maiúsculas, alinhada à esquerda, UMA palavra dourada por bloco, barrinha dourada, número grande nos passos, frase do gancho dividida em cima/embaixo, entrada linha a linha.
+- Motor: `ferramentas/cinema/duca_video.py` (lê `voz.wav` + `fonte/plano.json`; `--folha`, `--capa`, padrão renderiza). Depois: `ferramentas/serie/scripts/mix.py <trilha>` e loudnorm -14 LUFS.
+- Roteiro, voz, clipes e regras de prazo/SEO/GEO não mudam: só o visual.
