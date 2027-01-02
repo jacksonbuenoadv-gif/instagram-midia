@@ -1,0 +1,176 @@
+{
+ "tema": "Ansiedade e burnout por causa do trabalho dão direito?",
+ "base_legal": "Lei 8.213/91, arts. 20 e 21, I; Portaria GM/MS 1.999/2023",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Domingo à noite o seu peito aperta só de pensar em segunda?",
+   "blocos": [
+    {
+     "linhas": [
+      "DOMINGO",
+      "O PEITO",
+      "APERTA?"
+     ],
+     "clip": "insonia_cama_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "NÃO É FRESCURA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Meta impossível, grito, mensagem de madrugada.",
+   "blocos": [
+    {
+     "linhas": [
+      "META",
+      "IMPOSSÍVEL"
+     ],
+     "clip": "callcenter_digitando",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "GRITO"
+     ],
+     "clip": "chefe_gritando_reuniao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "MENSAGEM DE",
+      "MADRUGADA"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Ansiedade, depressão e burnout podem ser doença do trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "PODE SER",
+      "DOENÇA DO TRABALHO"
+     ],
+     "clip": "homem_cabeca_nas_maos",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Não basta estar cansado. Precisa de médico e de prova do que acontece lá.",
+   "blocos": [
+    {
+     "linhas": [
+      "PRECISA DE",
+      "MÉDICO"
+     ],
+     "clip": "medico_paciente_mascara",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "E DE PROVA"
+     ],
+     "clip": "lendo_documentos_preocupada",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Cuide de você primeiro, e guarde as mensagens.",
+   "blocos": [
+    {
+     "linhas": [
+      "CUIDE DE VOCÊ"
+     ],
+     "clip": "mulher_chorando_perfil",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Ansiedade e burnout por causa do trabalho dão direito? Advogado em BH, interior de MG e todo o Brasil\nPodem dar, quando o trabalho causou ou piorou o transtorno.\n⚠️ Requisitos: Precisa de diagnóstico e prova das condições de trabalho. Cansaço ou problema só pessoal não bastam.\n❓ Burnout está na lista oficial? Sim, na lista de doenças relacionadas ao trabalho do Ministério da Saúde.\n❓ Posso usar mensagens do grupo? Sim, como prova.\nBase: Lei 8.213/91, arts. 20 e 21, I; Portaria GM/MS 1.999/2023.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadodoencaocupacional #burnout #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/08-burnout/trilha.wav",
+ "cauda": 0.5
+}

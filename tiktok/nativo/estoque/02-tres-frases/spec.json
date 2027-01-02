@@ -1,0 +1,167 @@
+{
+ "tema": "Sofri acidente no trabalho e a empresa quer esconder, o que fazer?",
+ "base_legal": "Lei 8.213/91, arts. 19 e 22",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Três frases que você não deve aceitar depois de um acidente no serviço.",
+   "blocos": [
+    {
+     "linhas": [
+      "3 FRASES",
+      "DEPOIS DO",
+      "ACIDENTE"
+     ],
+     "clip": "curativo_mao_corte",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "NÃO ACEITE",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Um. Diz no hospital que foi em casa. Nunca.",
+   "blocos": [
+    {
+     "linhas": [
+      "1. “DIZ QUE",
+      "FOI EM CASA”"
+     ],
+     "clip": "medico_consulta",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "NUNCA."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Dois. A gente acerta por fora, sem Cáti.",
+   "blocos": [
+    {
+     "linhas": [
+      "2. “ACERTA",
+      "POR FORA”"
+     ],
+     "clip": "contando_notas_caixa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Três. Assina aqui que foi descuido seu.",
+   "blocos": [
+    {
+     "linhas": [
+      "3. “ASSINA QUE",
+      "FOI DESCUIDO”"
+     ],
+     "clip": "papeis_na_mesa_cobranca",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Fale a verdade no atendimento, avise a empresa por escrito e guarde tudo.",
+   "blocos": [
+    {
+     "linhas": [
+      "FALE A",
+      "VERDADE"
+     ],
+     "clip": "medica_exames_papel",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "AVISE POR",
+      "ESCRITO"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Sofri acidente no trabalho e a empresa quer esconder, o que fazer? Advogado em BH, interior de MG e todo o Brasil\nNão aceite: informe o acidente no atendimento médico e peça a CAT.\n⚠️ Requisitos: Vale para acidente real, ocorrido a serviço ou no percurso, com prova (atendimento, testemunhas). Inventar acidente é fraude.\n❓ A empresa decide se faz a CAT? Não. Se ela não fizer, você, o sindicato ou o médico podem registrar.\n❓ Qual o prazo da empresa? Até o primeiro dia útil seguinte ao acidente.\nBase: Lei 8.213/91, arts. 19 e 22.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #cat #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/02-tres-frases/trilha.wav",
+ "cauda": 0.5
+}

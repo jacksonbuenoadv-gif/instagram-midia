@@ -1,0 +1,166 @@
+{
+ "tema": "Caminhoneiro acidentado na estrada, a empresa responde?",
+ "base_legal": "Lei 8.213/91, art. 21, IV, c; Código Civil, art. 927, parágrafo único",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "É motorista e bateu o caminhão durante a viagem?",
+   "blocos": [
+    {
+     "linhas": [
+      "BATEU NA",
+      "ESTRADA A",
+      "SERVIÇO?"
+     ],
+     "clip": "caminhao_por_do_sol_frente",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "MOTORISTA, ESCUTA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Isso não é só problema de trânsito. É acidente de trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO É SÓ",
+      "TRÂNSITO"
+     ],
+     "clip": "guarda_transito",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "É ACIDENTE",
+      "DE TRABALHO"
+     ],
+     "clip": "estrada_pb_caminhoes",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "E como dirigir na estrada é atividade de risco, a empresa pode responder mesmo sem culpa, conforme o caso.",
+   "blocos": [
+    {
+     "linhas": [
+      "ATIVIDADE",
+      "DE RISCO"
+     ],
+     "clip": "caminhao_vermelho_rodovia",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "PODE RESPONDER"
+     ],
+     "clip": "martelo_mesa_pb",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Guarde o boletim, o tacógrafo e a jornada.",
+   "blocos": [
+    {
+     "linhas": [
+      "BOLETIM E",
+      "TACÓGRAFO"
+     ],
+     "clip": "motorista_sentado_cabine",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E as mensagens cobrando horário.",
+   "blocos": [
+    {
+     "linhas": [
+      "MENSAGENS",
+      "COBRANDO"
+     ],
+     "clip": "choque_olhando_celular",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Caminhoneiro acidentado na estrada, a empresa responde? Advogado em BH, interior de MG e todo o Brasil\nPode responder, conforme o caso, porque a atividade é de risco.\n⚠️ Requisitos: Precisa estar a serviço, com dano comprovado. Culpa exclusiva do motorista pode afastar a indenização.\n❓ Autônomo tem o mesmo direito? Só se ficar provado o vínculo de emprego.\n❓ Dormindo na cabine conta? Depende do caso.\nBase: Lei 8.213/91, art. 21, IV, c; Código Civil, art. 927, parágrafo único.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #caminhoneiro #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/15-caminhoneiro/trilha.wav",
+ "cauda": 0.5
+}

@@ -1,0 +1,153 @@
+{
+ "tema": "Acidente de trabalho fatal, o que a família pode receber?",
+ "base_legal": "Código Civil, arts. 927 e 948",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Quando um trabalhador morre num acidente de trabalho, a família fica com a dor e com as contas.",
+   "blocos": [
+    {
+     "linhas": [
+      "MORREU",
+      "NO",
+      "TRABALHO?"
+     ],
+     "clip": "corredor_centro_cirurgico",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "PARA A FAMÍLIA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Se a empresa tiver responsabilidade, podem ser pedidos indenização e pensão para quem dependia dele.",
+   "blocos": [
+    {
+     "linhas": [
+      "INDENIZAÇÃO"
+     ],
+     "clip": "martelo_mesa_pb",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "PENSÃO PARA",
+      "DEPENDENTES"
+     ],
+     "clip": "contas_vencidas_sofa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Guardem o boletim e a certidão de óbito.",
+   "blocos": [
+    {
+     "linhas": [
+      "BOLETIM E",
+      "CERTIDÃO"
+     ],
+     "clip": "organizando_papeis_trabalho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Também o contrato e o nome dos colegas.",
+   "blocos": [
+    {
+     "linhas": [
+      "CONTRATO E",
+      "COLEGAS"
+     ],
+     "clip": "assinatura_documento_mesa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Se aconteceu perto de você, envie à família com respeito.",
+   "blocos": [
+    {
+     "linhas": [
+      "ENVIE COM",
+      "RESPEITO"
+     ],
+     "clip": "olho_com_lagrima",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Acidente de trabalho fatal, o que a família pode receber? Advogado em BH, interior de MG e todo o Brasil\nPodem caber indenização e pensão quando a empresa responde pelo acidente.\n⚠️ Requisitos: Precisa ser acidente ou doença do trabalho com culpa da empresa ou atividade de risco. Morte sem ligação com o serviço não gera essa indenização.\n❓ Quem pode pedir? Em regra, cônjuge, companheiro, filhos e quem dependia dele.\n❓ Há prazo? Sim, por isso procure orientação logo.\nBase: Código Civil, arts. 927 e 948.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #acidentefatal #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/12-fatal/trilha.wav",
+ "cauda": 0.5
+}

@@ -1,0 +1,155 @@
+{
+ "tema": "Afastado por acidente, a empresa pode cortar o plano de saúde?",
+ "base_legal": "Súmula 440 do TST",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Se afastou por acidente de trabalho e a empresa cortou o plano de saúde?",
+   "blocos": [
+    {
+     "linhas": [
+      "CORTARAM",
+      "SEU",
+      "PLANO?"
+     ],
+     "clip": "paciente_leito_hospital",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "ELA NÃO TE AVISA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Em regra, ela não pode.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO PODE."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Enquanto o contrato estiver suspenso por esse afastamento, o plano que você já tinha deve continuar.",
+   "blocos": [
+    {
+     "linhas": [
+      "AFASTADO POR",
+      "ACIDENTE"
+     ],
+     "clip": "internada_leito",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "O PLANO",
+      "CONTINUA"
+     ],
+     "clip": "medico_paciente_mascara",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Se você pagava uma parte, continua pagando essa parte.",
+   "blocos": [
+    {
+     "linhas": [
+      "SUA PARTE",
+      "CONTINUA"
+     ],
+     "clip": "contas_vencidas_sofa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Cortaram? Guarde o aviso e a carteirinha.",
+   "blocos": [
+    {
+     "linhas": [
+      "GUARDE O",
+      "AVISO"
+     ],
+     "clip": "papeis_na_mesa_cobranca",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Afastado por acidente, a empresa pode cortar o plano de saúde? Advogado em BH, interior de MG e todo o Brasil\nEm regra não: o plano deve ser mantido.\n⚠️ Requisitos: Precisa já ter o plano pela empresa e estar afastado por acidente ou doença do trabalho (ou aposentado por invalidez). Quem não tinha plano não passa a ter.\n❓ Doença do trabalho também? Sim, quando o afastamento é reconhecido como acidentário.\n❓ Posso deixar de pagar minha parte? Não: a coparticipação continua.\nBase: Súmula 440 do TST.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #planodesaude #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/05-plano-saude/trilha.wav",
+ "cauda": 0.5
+}

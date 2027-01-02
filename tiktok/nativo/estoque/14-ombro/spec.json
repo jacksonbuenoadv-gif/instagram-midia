@@ -1,0 +1,178 @@
+{
+ "tema": "Dor no ombro por causa do trabalho dá direito?",
+ "base_legal": "Lei 8.213/91, arts. 20 e 21, I",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Dói para pentear o cabelo, vestir a camisa, dormir de lado?",
+   "blocos": [
+    {
+     "linhas": [
+      "DOR NO",
+      "OMBRO?",
+      "OLHA ISSO"
+     ],
+     "clip": "professora_escrevendo_costas",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "DÓI PARA VESTIR?",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Se você trabalha com o braço levantado ou carregando peso, pode ser doença do trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "BRAÇO",
+      "LEVANTADO?"
+     ],
+     "clip": "professora_lousa_alunos",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "CARREGANDO",
+      "PESO?"
+     ],
+     "clip": "armazem_caixa_pesada",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Tendinite e bursite aparecem em quem repete o mesmo esforço.",
+   "blocos": [
+    {
+     "linhas": [
+      "TENDINITE"
+     ],
+     "clip": "fabrica_operario_inspecao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "E BURSITE"
+     ],
+     "clip": "dor_pescoco_computador",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Faça o exame, guarde o laudo e anote suas tarefas.",
+   "blocos": [
+    {
+     "linhas": [
+      "FAÇA O EXAME"
+     ],
+     "clip": "medico_conversa_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "ANOTE SUAS",
+      "TAREFAS"
+     ],
+     "clip": "conferindo_caixa_deposito",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Não trabalhe anos só no remédio.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO VIVA",
+      "DE REMÉDIO"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Dor no ombro por causa do trabalho dá direito? Advogado em BH, interior de MG e todo o Brasil\nPode dar, quando o trabalho causou ou agravou a lesão.\n⚠️ Requisitos: Precisa de diagnóstico e ligação com a atividade. Desgaste sem nenhuma relação com o serviço não conta.\n❓ Precisa ser a única causa? Não: basta o trabalho ter contribuído.\n❓ Professor pode ter? Sim, escrever no quadro é movimento repetido.\nBase: Lei 8.213/91, arts. 20 e 21, I.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadodoencaocupacional #tendinite #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/14-ombro/trilha.wav",
+ "cauda": 0.5
+}

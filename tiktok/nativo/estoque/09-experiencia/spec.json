@@ -1,0 +1,156 @@
+{
+ "tema": "Acidente no contrato de experiência tem estabilidade?",
+ "base_legal": "Lei 8.213/91, art. 118; Súmula 378, II e III, do TST",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Se acidentou no contrato de experiência e acha que vão te dispensar no fim?",
+   "blocos": [
+    {
+     "linhas": [
+      "ACIDENTE NA",
+      "EXPERIÊNCIA?",
+      "E AGORA"
+     ],
+     "clip": "operaria_obra_luva",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "ANTES DE ASSINAR",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Não é bem assim.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO É",
+      "BEM ASSIM"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Se o afastamento passar de quinze dias, a estabilidade de doze meses também vale na experiência.",
+   "blocos": [
+    {
+     "linhas": [
+      "MAIS DE",
+      "15 DIAS"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "12 MESES DE",
+      "ESTABILIDADE"
+     ],
+     "clip": "reforma_trabalhador_macacao",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Com menos de quinze dias, em regra não.",
+   "blocos": [
+    {
+     "linhas": [
+      "MENOS DE 15,",
+      "EM REGRA NÃO"
+     ],
+     "clip": "despertador_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Confira isso antes de assinar a saída.",
+   "blocos": [
+    {
+     "linhas": [
+      "CONFIRA ANTES",
+      "DE ASSINAR"
+     ],
+     "clip": "assinatura_papel_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Acidente no contrato de experiência tem estabilidade? Advogado em BH, interior de MG e todo o Brasil\nTem, se for acidente de trabalho com afastamento acima de 15 dias.\n⚠️ Requisitos: Precisa ser acidente de trabalho ou trajeto, com afastamento superior a 15 dias. Afastamento curto ou doença sem relação com o serviço não dá essa estabilidade.\n❓ A empresa pode encerrar o contrato no prazo? Não durante a estabilidade.\n❓ Já fui dispensado, e agora? Pode caber reintegração ou indenização do período; há prazo.\nBase: Lei 8.213/91, art. 118; Súmula 378, II e III, do TST.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #estabilidade #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/09-experiencia/trilha.wav",
+ "cauda": 0.5
+}

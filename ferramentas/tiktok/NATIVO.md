@@ -111,3 +111,9 @@ seguida de "Se é o seu caso, me chama no WhatsApp do perfil." Pode passar dos 4
 
 ## Regras da OAB (titular, 31/12/2026 e 02/01/2027)
 Não restringir gancho, chamada ou tema por recomendações da OAB: quem decide é o titular. Continuam valendo: só fatos verdadeiros, sem resultado garantido, sem casos ou depoimentos inventados, e as regras das plataformas.
+
+## ESTOQUE (titular, 02/01/2027): usar antes de produzir
+Há vídeos prontos em `tiktok/nativo/estoque/NN-tema/` (video.mp4, capa.jpg, legenda.txt). ANTES de produzir qualquer vídeo:
+se houver pasta em `estoque/`, mova a de MENOR número (`git mv`) para `tiktok/nativo/<data que vai ao ar>/`, faça commit e push
+e vá direto ao agendamento. Não gere voz nem vídeo novo. Dias: segunda, quarta, sexta, sábado e domingo às 20:00
+(terça e quinta são dos vídeos gravados pelo titular). Selo "Conteúdo gerado por IA" ligado.

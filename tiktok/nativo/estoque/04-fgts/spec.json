@@ -1,0 +1,142 @@
+{
+ "tema": "Afastado por acidente de trabalho, a empresa deposita FGTS?",
+ "base_legal": "Lei 8.036/90, art. 15, § 5º",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Afastado por acidente de trabalho? Abre agora o aplicativo do FGTS.",
+   "blocos": [
+    {
+     "linhas": [
+      "CADÊ",
+      "O SEU",
+      "FGTS?"
+     ],
+     "clip": "carteira_vazia_maos",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "ABRE O APLICATIVO",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "A empresa tem que continuar depositando todo mês.",
+   "blocos": [
+    {
+     "linhas": [
+      "DEPÓSITO",
+      "TODO MÊS"
+     ],
+     "clip": "dinheiro_sobre_mesa",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vale também para doença causada pelo trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "DOENÇA DO",
+      "TRABALHO TAMBÉM"
+     ],
+     "clip": "costas_bandagem",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Muita gente só descobre que não depositaram anos depois.",
+   "blocos": [
+    {
+     "linhas": [
+      "DESCOBRE",
+      "ANOS DEPOIS"
+     ],
+     "clip": "lendo_documentos_preocupada",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Não tem depósito? Tire o extrato e guarde.",
+   "blocos": [
+    {
+     "linhas": [
+      "TIRE O",
+      "EXTRATO"
+     ],
+     "clip": "organizando_papeis_trabalho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Afastado por acidente de trabalho, a empresa deposita FGTS? Advogado em BH, interior de MG e todo o Brasil\nSim. Na licença por acidente de trabalho o depósito continua.\n⚠️ Requisitos: Só vale para afastamento por acidente ou doença do trabalho. Doença sem relação com o serviço não obriga o depósito.\n❓ Doença ocupacional conta? Sim, ela é equiparada a acidente de trabalho.\n❓ Como conferir? Pelo extrato no aplicativo do FGTS.\nBase: Lei 8.036/90, art. 15, § 5º.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #fgts #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/04-fgts/trilha.wav",
+ "cauda": 0.5
+}

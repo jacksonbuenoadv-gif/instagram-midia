@@ -1,0 +1,166 @@
+{
+ "tema": "Acidente na hora do almoço é acidente de trabalho?",
+ "base_legal": "Lei 8.213/91, art. 21, § 1º e IV, d",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Se machucou no almoço, dentro da empresa, e disseram que você estava de folga?",
+   "blocos": [
+    {
+     "linhas": [
+      "ACIDENTE",
+      "NO",
+      "ALMOÇO?"
+     ],
+     "clip": "esfregao_piso_close",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "DISSERAM QUE ERA FOLGA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Errado.",
+   "blocos": [
+    {
+     "linhas": [
+      "ERRADO."
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "No intervalo, no local de trabalho, a lei considera que você está no exercício do trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "NO INTERVALO"
+     ],
+     "clip": "despertador_close",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "DENTRO DA",
+      "EMPRESA"
+     ],
+     "clip": "fabrica_cnc_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Indo comer em casa, costuma ser tratado como trajeto.",
+   "blocos": [
+    {
+     "linhas": [
+      "INDO PRA CASA",
+      "É TRAJETO"
+     ],
+     "clip": "pedestres_faixa_semaforo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Passeio por conta própria é outra história. Anote a hora e quem viu.",
+   "blocos": [
+    {
+     "linhas": [
+      "PASSEIO É",
+      "OUTRA COISA"
+     ],
+     "clip": "onibus_cobrador",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "ANOTE QUEM VIU"
+     ],
+     "clip": "organizando_papeis_trabalho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Acidente na hora do almoço é acidente de trabalho? Advogado em BH, interior de MG e todo o Brasil\nDentro da empresa, no intervalo, conta como acidente de trabalho.\n⚠️ Requisitos: Precisa ter ocorrido no local de trabalho ou no percurso para a refeição, com prova. Desvio por assunto particular pode afastar.\n❓ Precisa de CAT? Sim, como em qualquer acidente de trabalho.\n❓ Escorreguei no refeitório, conta? Em regra sim.\nBase: Lei 8.213/91, art. 21, § 1º e IV, d.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #acidentedetrajeto #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/07-almoco/trilha.wav",
+ "cauda": 0.5
+}

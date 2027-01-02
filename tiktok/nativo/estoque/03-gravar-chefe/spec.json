@@ -1,0 +1,168 @@
+{
+ "tema": "Posso gravar meu chefe como prova do acidente de trabalho?",
+ "base_legal": "STF, Tema 237 de repercussão geral",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "A empresa manda esconder o acidente. Posso gravar essa conversa?",
+   "blocos": [
+    {
+     "linhas": [
+      "POSSO",
+      "GRAVAR MEU",
+      "CHEFE?"
+     ],
+     "clip": "chefe_gritando_reuniao",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "PODE USAR COMO PROVA",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Se você participa da conversa, em regra a gravação vale como prova.",
+   "blocos": [
+    {
+     "linhas": [
+      "VOCÊ ESTÁ",
+      "NA CONVERSA?"
+     ],
+     "clip": "discussao_escritorio_mulher",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "VALE COMO",
+      "PROVA"
+     ],
+     "clip": "martelo_mesa_pb",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Mesmo sem o outro saber.",
+   "blocos": [
+    {
+     "linhas": [
+      "MESMO SEM",
+      "ELE SABER"
+     ],
+     "clip": "fofoca_no_ouvido",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O que não pode é deixar o celular escondido para gravar conversa dos outros.",
+   "blocos": [
+    {
+     "linhas": [
+      "CONVERSA",
+      "DOS OUTROS",
+      "NÃO"
+     ],
+     "clip": "callcenter_supervisor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 2
+    }
+   ]
+  },
+  {
+   "fala": "Guarde o arquivo original e não publique na internet.",
+   "blocos": [
+    {
+     "linhas": [
+      "GUARDE O",
+      "ORIGINAL"
+     ],
+     "clip": "celular_na_cama_noite",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "NÃO PUBLIQUE"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Posso gravar meu chefe como prova do acidente de trabalho? Advogado em BH, interior de MG e todo o Brasil\nEm regra sim, quando você participa da conversa.\n⚠️ Requisitos: Você precisa participar da conversa. Gravar conversa alheia às escondidas não vale. A gravação sozinha não garante direito: o acidente ou a doença precisam ser reais.\n❓ Precisa avisar que está gravando? Não, se você é um dos participantes.\n❓ Posso postar o áudio? Não faça isso: use só como prova no processo.\nBase: STF, Tema 237 de repercussão geral.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #provas #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/03-gravar-chefe/trilha.wav",
+ "cauda": 0.5
+}

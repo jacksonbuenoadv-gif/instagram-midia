@@ -1,0 +1,161 @@
+{
+ "tema": "Como provar acidente de trajeto?",
+ "base_legal": "Lei 8.213/91, arts. 21, IV, d, e 22",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Sofreu acidente no caminho e a empresa duvida? Faça quatro coisas.",
+   "blocos": [
+    {
+     "linhas": [
+      "COMO",
+      "PROVAR O",
+      "TRAJETO"
+     ],
+     "clip": "moto_rua_entardecer",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "FAÇA HOJE",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Um. Fale no hospital que estava indo ou voltando do serviço.",
+   "blocos": [
+    {
+     "linhas": [
+      "1. FALE NO",
+      "HOSPITAL"
+     ],
+     "clip": "maca_ambulancia",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Dois. Salve o trajeto do aplicativo.",
+   "blocos": [
+    {
+     "linhas": [
+      "2. SALVE O",
+      "TRAJETO"
+     ],
+     "clip": "avenida_taxis_moto",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Três. Guarde o horário do ponto.",
+   "blocos": [
+    {
+     "linhas": [
+      "3. HORÁRIO",
+      "DO PONTO"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Quatro. Anote quem viu.",
+   "blocos": [
+    {
+     "linhas": [
+      "4. ANOTE",
+      "QUEM VIU"
+     ],
+     "clip": "pedestres_faixa_semaforo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Só funciona se for verdade. Inventar acidente é fraude.",
+   "blocos": [
+    {
+     "linhas": [
+      "SÓ SE FOR",
+      "VERDADE"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Como provar acidente de trajeto? Advogado em BH, interior de MG e todo o Brasil\nCom atendimento médico, trajeto, horário e testemunhas.\n⚠️ Requisitos: O acidente precisa ter sido no percurso casa-trabalho, sem desvio relevante por interesse próprio.\n❓ Preciso de boletim de ocorrência? Ajuda muito, sobretudo em acidente de trânsito.\n❓ De bicicleta ou a pé conta? Sim, o meio de transporte não importa.\nBase: Lei 8.213/91, arts. 21, IV, d, e 22.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #acidentedetrajeto #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/11-provar-trajeto/trilha.wav",
+ "cauda": 0.5
+}

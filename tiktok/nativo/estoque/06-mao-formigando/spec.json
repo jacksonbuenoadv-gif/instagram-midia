@@ -1,0 +1,168 @@
+{
+ "tema": "Mão formigando por causa do trabalho é doença ocupacional?",
+ "base_legal": "Lei 8.213/91, art. 20",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Você acorda sacudindo a mão porque ela dormiu de novo?",
+   "blocos": [
+    {
+     "linhas": [
+      "MÃO",
+      "DORMINDO",
+      "À NOITE?"
+     ],
+     "clip": "maos_massagem_dor",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "VOCÊ SACODE A MÃO?",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Se passa o dia repetindo o mesmo movimento, pode ser túnel do carpo ligado ao trabalho.",
+   "blocos": [
+    {
+     "linhas": [
+      "MESMO",
+      "MOVIMENTO"
+     ],
+     "clip": "costura_maos_maquina",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "TÚNEL",
+      "DO CARPO"
+     ],
+     "clip": "enfaixando_punho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Não espere perder a força.",
+   "blocos": [
+    {
+     "linhas": [
+      "NÃO ESPERE"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Conte ao médico o que você faz, quantas horas e com que pausas.",
+   "blocos": [
+    {
+     "linhas": [
+      "CONTE AO",
+      "MÉDICO"
+     ],
+     "clip": "medico_consulta",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    },
+    {
+     "linhas": [
+      "HORAS E",
+      "PAUSAS"
+     ],
+     "clip": "relogio_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sem diagnóstico não há direito.",
+   "blocos": [
+    {
+     "linhas": [
+      "SEM LAUDO",
+      "NÃO TEM DIREITO"
+     ],
+     "clip": "medica_duvida",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Mão formigando por causa do trabalho é doença ocupacional? Advogado em BH, interior de MG e todo o Brasil\nPode ser, quando o trabalho causou ou agravou a lesão.\n⚠️ Requisitos: Precisa de diagnóstico e ligação com a atividade. Formigamento por causa sem relação com o serviço não conta.\n❓ Quem confirma a ligação? O médico e, no processo, o perito.\n❓ Já saí da empresa, ainda dá? Pode dar, mas existe prazo.\nBase: Lei 8.213/91, art. 20.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadodoencaocupacional #ler #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/06-mao-formigando/trilha.wav",
+ "cauda": 0.5
+}

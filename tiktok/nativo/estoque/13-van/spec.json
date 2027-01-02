@@ -1,0 +1,167 @@
+{
+ "tema": "Acidente na van da empresa, quem responde?",
+ "base_legal": "Código Civil, arts. 734 a 736",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "A van ou o ônibus da empresa bateu com você dentro?",
+   "blocos": [
+    {
+     "linhas": [
+      "A VAN DA",
+      "EMPRESA",
+      "BATEU?"
+     ],
+     "clip": "onibus_passageiros_sombra",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "AQUI MUDA TUDO",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Aqui muda tudo.",
+   "blocos": [
+    {
+     "linhas": [
+      "MUDA TUDO"
+     ],
+     "clip": "COR:#0f1624",
+     "ini": 1.0,
+     "zoom": [
+      1,
+      1
+     ],
+     "destaque": 0,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "fala": "Quem transporta responde pela segurança do passageiro.",
+   "blocos": [
+    {
+     "linhas": [
+      "QUEM LEVA",
+      "RESPONDE"
+     ],
+     "clip": "onibus_corredor",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Em regra, dá para cobrar indenização, mesmo que o motorista seja de outra firma.",
+   "blocos": [
+    {
+     "linhas": [
+      "PODE COBRAR",
+      "INDENIZAÇÃO"
+     ],
+     "clip": "martelo_juiz_batendo",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "MESMO SENDO",
+      "TERCEIRIZADO"
+     ],
+     "clip": "caminhao_branco_manobra",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Guarde o boletim, o atendimento e o nome dos colegas que estavam lá.",
+   "blocos": [
+    {
+     "linhas": [
+      "BOLETIM E",
+      "ATENDIMENTO"
+     ],
+     "clip": "ambulancia_lateral",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "E OS COLEGAS"
+     ],
+     "clip": "onibus_lotado_escuro",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Acidente na van da empresa, quem responde? Advogado em BH, interior de MG e todo o Brasil\nEm regra a empresa pode responder, além de ser acidente de trabalho.\n⚠️ Requisitos: Precisa de lesão comprovada e transporte fornecido pela empresa. Susto sem lesão nem doença não gera indenização.\n❓ Vale carona de colega por conta própria? Não é a mesma situação.\n❓ Precisa de CAT? Sim.\nBase: Código Civil, arts. 734 a 736.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadoacidentedetrabalho #acidentedetrajeto #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/13-van/trilha.wav",
+ "cauda": 0.5
+}

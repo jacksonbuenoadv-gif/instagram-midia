@@ -1,0 +1,165 @@
+{
+ "tema": "Zumbido no ouvido por barulho no trabalho dá direito?",
+ "base_legal": "Lei 8.213/91, art. 20; NR-7",
+ "voz": "Gemini Daro (AI Studio, sintética)",
+ "frases": [
+  {
+   "fala": "Deita e escuta um apito que ninguém mais escuta?",
+   "blocos": [
+    {
+     "linhas": [
+      "ZUMBIDO",
+      "NO",
+      "OUVIDO?"
+     ],
+     "clip": "britadeira_close",
+     "ini": 1.0,
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "estilo": "capa",
+     "destaque": 0,
+     "kicker": "VOCÊ OUVE APITO?",
+     "tam": 150,
+     "y": 1090
+    }
+   ]
+  },
+  {
+   "fala": "Se você trabalha no barulho, peça a cópia das suas audiometrias, desde a admissão.",
+   "blocos": [
+    {
+     "linhas": [
+      "TRABALHA NO",
+      "BARULHO?"
+     ],
+     "clip": "esmerilhadeira_faiscas",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    },
+    {
+     "linhas": [
+      "PEÇA SUAS",
+      "AUDIOMETRIAS"
+     ],
+     "clip": "medica_exames_papel",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Compare a primeira com a última.",
+   "blocos": [
+    {
+     "linhas": [
+      "COMPARE"
+     ],
+     "clip": "organizando_papeis_trabalho",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Se piorou, pode ser perda auditiva do trabalho, mesmo tendo recebido protetor.",
+   "blocos": [
+    {
+     "linhas": [
+      "PIOROU?"
+     ],
+     "clip": "atendente_headset_cansado",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "MESMO COM",
+      "PROTETOR"
+     ],
+     "clip": "soldador_oficina",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Um médico precisa confirmar.",
+   "blocos": [
+    {
+     "linhas": [
+      "MÉDICO",
+      "CONFIRMA"
+     ],
+     "clip": "medico_consulta",
+     "ini": 1.0,
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "destaque": 1
+    }
+   ]
+  },
+  {
+   "fala": "Sou advogado de acidente e doença do trabalho. Me segue.",
+   "blocos": [
+    {
+     "linhas": [
+      "ADVOGADO DE",
+      "ACIDENTE E DOENÇA",
+      "DO TRABALHO"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 80,
+     "destaque": 0
+    },
+    {
+     "linhas": [
+      "ME SEGUE"
+     ],
+     "clip": "FOTO:jackson-gravata-olhar-camera_vertical.jpg",
+     "zoom": [
+      1.12,
+      1.18
+     ],
+     "centro": [
+      0.5,
+      0.35
+     ],
+     "tam": 120,
+     "destaque": 0
+    }
+   ]
+  }
+ ],
+ "legenda": "Zumbido no ouvido por barulho no trabalho dá direito? Advogado em BH, interior de MG e todo o Brasil\nPode dar, se a perda auditiva tiver ligação com o ruído do serviço.\n⚠️ Requisitos: Precisa de exames e ligação com o trabalho. Zumbido sem perda ou com causa alheia ao serviço exige avaliação e pode não gerar direito.\n❓ A empresa tem que me dar os exames? Você pode pedir cópia do seu prontuário ocupacional.\n❓ Protetor tira a responsabilidade? Nem sempre: ele precisa ser adequado, trocado e fiscalizado.\nBase: Lei 8.213/91, art. 20; NR-7.\nSe é o seu caso, me chama no WhatsApp.\n👨‍⚖️ Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br\n#advogadodoencaocupacional #perdaauditiva #acidentedetrabalho #direitodotrabalhador",
+ "trilha": "tiktok/nativo/estoque/10-zumbido/trilha.wav",
+ "cauda": 0.5
+}
