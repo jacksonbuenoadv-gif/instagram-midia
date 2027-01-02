@@ -155,3 +155,10 @@ Para ampliar o banco: `python3 ferramentas/reels/baixar_clip.py <link do Pexels>
 sem isso, baixe pelo navegador do app desktop e reduza com
 ffmpeg -vf "fps=30,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280" -an -crf 25.
 Regra de uso (14/11/2026): nenhum clipe repetido no mesmo Reels; um clipe só volta 90 dias depois do último uso — ver COMO_FAZER.md, seção 3.1.
+| carregando_sofa_sala | dois carregadores levantando um sofá pesado dentro de casa | carregar peso, coluna, mudança | 7464106 |
+| carregando_sofa_rua | carregador levando sofá pela calçada | carregar peso, coluna, esforço | 7463964 |
+| carregando_sofa_porta | carregadores passando o sofá pela porta | peso, esforço, coluna | 7464134 |
+| carrinho_de_mao_obra | operário de colete empurrando carrinho de mão (de costas) | obra, peso, coluna | 41120509 |
+| idoso_cama_sentado_dor | homem sentado na beira da cama, mão no colchão, de lado | dor ao levantar, coluna, cansaço | 9645554 |
+| costas_nuas_maos_atras | costas de um homem com as mãos atrás, fundo claro | dor nas costas, coluna (capa de dor) | 7117963 |
+| homem_costas_janela | homem de costas em pé perto da janela | coluna, dor, postura | 8313064 |
