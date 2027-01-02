@@ -34,3 +34,4 @@ Só vídeos (01/01/2027): 1 vídeo novo por dia às 20h (5 nativos e 2 gravados 
 - Vão para o TikTok (terça e quinta, 20h) **e** para o Reels do Instagram. São os únicos daqui que vão para o Instagram; os nativos do TikTok não vão.
 - A programação do Instagram fica exatamente como está.
 - Guardar em `gravados/<data>/` (não em `reels/`), para a tarefa de repostagem não duplicar no TikTok nem a contagem de Reels tradicionais mudar.
+- **Fluxo (02/01/2027):** o titular manda o vídeo bruto SÓ na conversa do TikTok. Salvar em `gravados/AAAA-MM-DD/bruto.mp4` e dar commit/push: a tarefa do Instagram busca dali. TikTok às 20h; Instagram publica o mesmo vídeo às **19h** do mesmo dia. Ver `gravados/README.md`. O que o titular fala no vídeo sobre prazo não se corrige.

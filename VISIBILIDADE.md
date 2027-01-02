@@ -13,6 +13,7 @@ Em acidente de trabalho e doença ocupacional é comum haver ações dentro de 5
 - **Opção segura (preferida na NARRAÇÃO):** não citar número. Dizer que existe prazo na Justiça e que, se ele passar, a pessoa pode perder o direito de pedir. Ex.: "Existe prazo para entrar na Justiça. Se passar, você pode perder o direito. Procure um advogado logo."
 - **Se citar número (só em legenda, post ou artigo, nunca como fala solta):** dizer que é a *regra geral* (Constituição, art. 7º, XXIX: 5 anos durante o contrato, até 2 anos depois de sair da empresa), que *há exceções* e que o caso deve ser consultado. Ex.: "A regra geral é de até 2 anos depois de sair da empresa, mas há exceções e cada caso é diferente: consulte logo."
 - Nunca prometer que "ainda dá tempo" nem que "perdeu o prazo": isso só se sabe analisando o caso.
+- Exceção (02/01/2027): o que o titular FALA nos vídeos gravados por ele não se corrige nem se questiona; a regra vale para o que a Claude escreve e para a voz sintética.
 - Conferir esta regra em todo roteiro, legenda, cartela, texto de tela, comentário, story e anúncio ANTES de gerar a voz.
 
 ## Quem aparecer (sempre os mesmos dados, escritos do mesmo jeito)
