@@ -100,3 +100,11 @@ Todo vídeo: **viralizar, ganhar seguidores e fechar contratos**, e **afastar cu
 Na legenda, sempre uma linha "⚠️ Requisitos: ..." com o que precisa existir para haver direito (fato ligado ao trabalho, prova,
 laudo, afastamento acima de 15 dias quando for estabilidade por acidente, culpa ou risco para indenização, prazo) e o que NÃO dá direito,
 seguida de "Se é o seu caso, me chama no WhatsApp do perfil." Pode passar dos 400 caracteres (até ~800).
+
+## SEO e GEO em todo vídeo (titular, 02/01/2027; vale junto com a regra universal acima e com VISIBILIDADE.md)
+- 1ª linha da legenda: o problema como a pessoa digita + "Advogado em BH, interior de MG e todo o Brasil".
+- 2ª linha: resposta direta. Depois: requisitos, 2 perguntas frequentes curtas, base legal.
+- Assinatura fixa: "Dr. Jackson Bueno · Jackson Bueno Advogados · OAB/MG 211.217 · Rua dos Guajajaras, 40, Centro, Belo Horizonte · (31) 99979-2020 · jacksonbueno.adv.br".
+- 4 ou 5 hashtags, uma de serviço (#advogadoacidentedetrabalho ou #advogadodoencaocupacional).
+- Falar uma vez "advogado de acidente e doença do trabalho" no vídeo.
+- Legenda pode chegar a ~1.200 caracteres (substitui o limite anterior).
