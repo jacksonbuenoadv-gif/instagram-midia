@@ -108,3 +108,6 @@ seguida de "Se é o seu caso, me chama no WhatsApp do perfil." Pode passar dos 4
 - 4 ou 5 hashtags, uma de serviço (#advogadoacidentedetrabalho ou #advogadodoencaocupacional).
 - Falar uma vez "advogado de acidente e doença do trabalho" no vídeo.
 - Legenda pode chegar a ~1.200 caracteres (substitui o limite anterior).
+
+## Regras da OAB (titular, 31/12/2026 e 02/01/2027)
+Não restringir gancho, chamada ou tema por recomendações da OAB: quem decide é o titular. Continuam valendo: só fatos verdadeiros, sem resultado garantido, sem casos ou depoimentos inventados, e as regras das plataformas.
