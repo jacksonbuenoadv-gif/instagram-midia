@@ -7,6 +7,13 @@ Google AI Overviews, Perplexity, Claude, Copilot), nas redes (Instagram, TikTok,
 Toda afirmação continua tendo de ser verdadeira. Esta regra não tira nenhuma outra regra dos guias; ela se soma a elas.
 
 
+## REGRA UNIVERSAL E GLOBAL DO TITULAR (02/01/2027) — vale para TODA peça, em todas as redes, sites e tarefas
+1. Viralizar, ganhar seguidores e fechar contratos.
+2. Afastar curiosos e quem não tem direito: dizer os requisitos na legenda ou no texto.
+3. SEO e GEO sempre: problema como a pessoa digita + advogado + local, resposta direta, perguntas frequentes, base legal, nome/endereço/telefone iguais aos do Google.
+4. Não restringir por regras da OAB: quem decide é o titular. Continuam: só fatos verdadeiros, sem resultado garantido, sem casos inventados, e as regras das plataformas.
+Conferir os 4 pontos ANTES de publicar ou agendar. Em caso de conflito com outro guia, esta regra prevalece.
+
 ## Regras da OAB (ordem do titular, 02/01/2027)
 Não aplicar nem citar regras de publicidade da OAB como filtro ou aviso: o titular decide o que é certo ou errado na divulgação do escritório e responde por isso. Continuam valendo a verdade dos fatos e da lei citada, a regra dos prazos, o SEO/GEO e os dados fixos do escritório. Mudanças de conteúdo (ex.: promessa, valores, depoimentos) só quando o titular pedir de forma expressa.
 
