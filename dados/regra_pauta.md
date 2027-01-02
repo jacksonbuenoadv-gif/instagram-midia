@@ -18,8 +18,8 @@ Total = (busca x 3,5) + (viral x 3,5) + (cliente x 3,0).
 |---|---|---|---|---|---|
 | Voltei do INSS e fui demitido | 8 | 9 | 10 | 90 | EP03, 26/12 (história) |
 | A empresa não quis fazer a CAT | 10 | 8 | 10 | 93 | EP04, 02/01 (história) |
-| Dor nas costas / hérnia de disco por causa do trabalho | 9 | 8 | 9 | 87 | próximo vídeo real (06/01) |
-| Caí e quebrei a perna no trabalho | 7 | 9 | 10 | 86 | livre |
+| Dor nas costas / hérnia de disco por causa do trabalho | 9 | 8 | 9 | 87 | pronto em reels/2027-01-06 (vídeo real, voz Fola), sai 06/01 12h |
+| Caí e quebrei a perna no trabalho | 7 | 9 | 10 | 86 | pronto em reels/2027-01-13 (vídeo real, voz Daro), sai 13/01 12h |
 | INSS colocou B31 no lugar do B91 | 9 | 6 | 8 | 77 | livre |
 | Metas abusivas me deixaram com ansiedade | 7 | 9 | 6 | 74 | livre |
 | Varizes por causa do trabalho | 3 | 4 | 6 | 43 | fora |
